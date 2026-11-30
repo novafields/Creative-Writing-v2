@@ -59,7 +59,13 @@ Each model name links to its story. Every judge's reader scores, brief check and
 
 1. **One prompt, every story attached.** Each judge reads all 31 stories, then ranks them. The forced ranking is the result.
 2. **Six reader scores, 1 to 10.** Pull, Picture, Care, Surprise, Trust and Afterglow. They are reported with the ranking but do not set it.
-3. **Brief check is pass/fail.** Reported separately and kept out of the ranking.
+   - **Pull:** how much the judge wanted to keep reading.
+   - **Picture:** how vividly the judge could see and hear the story.
+   - **Care:** how much the judge cared what happened to the characters.
+   - **Surprise:** whether the story went somewhere the judge didn't predict but that still felt right.
+   - **Trust:** whether it let the judge work things out, leaving the right things unsaid without confusing them about what happened.
+   - **Afterglow:** how much the ending stayed with the judge.
+3. **Brief check is pass/fail.** PASS means the story includes the required events and details from the brief, such as the hospital stop, the ticking heater, Carla's radio calls and Dale's choice at the garage. FAIL means it leaves some out or gets them wrong. Judges are told not to let it affect their scores or ranking, and the leaderboard shows it only as a count, such as 4/5.
 4. **No self-judging.** Each judge's own story is dropped and its remaining ranks are recounted.
 
 The full prompt is in [judge_prompt.txt](judge_prompt.txt). Length is not scored, and judges are asked to rank by how much they wanted to keep reading.
