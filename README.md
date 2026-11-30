@@ -1,6 +1,6 @@
 # One brief, 31 stories: a reader-ranking comparison
 
-Five judges each read all 31 stories in one prompt and ranked them from 1 to 31. The leaderboard uses each story's median rank across the judges. Each judge's own story is left out, and its ranks are recounted.
+Five judges each read all 31 stories in one prompt and ranked them from 1 to 31. The leaderboard uses each story's median rank across the judges. Each judge's own story is left out, and its ranks are recounted. The first comparison, with seven judges, 29 stories and a 22-trait rubric, is in [Creative-Writing-V1](https://github.com/novafields/Creative-Writing-V1).
 
 - **Judges:** Qwen 4 Max, Opus 5.5, Gemini Hydrogen, GLM 5.3 and Grok 4.7.
 - **Agreement:** the judges' orders correlate at 0.90 on average (Spearman).
@@ -66,6 +66,7 @@ The full prompt is in [judge_prompt.txt](judge_prompt.txt). Length is not scored
 
 - **Five judges, one run each.** A second run or a different panel could move stories around.
 - **Judges are AI.** They may favour polish or their own style. A human check is still needed.
+- **Quotes.** A few quotes in the judges' notes differ slightly from the stories, in wording or punctuation. The notes are kept as submitted.
 - **The human check is planned, not done.** The [pairwise prompt](pairwise_prompt.txt) is kept for a head-to-head vote with readers.
 
 ## Files
