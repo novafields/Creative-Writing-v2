@@ -88,6 +88,10 @@ The full prompt is in [judge_prompt.txt](judge_prompt.txt). Length is not scored
 
 All 31 stories together come to about 68,000 words, or roughly 88,000 tokens with the prompt. A judge needs a context window of at least 128,000 tokens.
 
+## License
+
+Stories, judge notes and data: [CC BY 4.0](LICENSE-DATA.md). Scripts: [MIT](LICENSE).
+
 ## Rebuilding
 
 Run `python3 scripts/build_leaderboard.py`, then `python3 scripts/check_links.py`.
