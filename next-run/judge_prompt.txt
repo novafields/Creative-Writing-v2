@@ -27,6 +27,7 @@ STEP 3: Score your reading experience on each item from 1 to 7.
 - World: How much did you feel you were inside the story's world?
 - Picture: How vividly could you see and hear it?
 - Feeling: How strongly did you feel what the characters felt?
+- Drive: How much did the main character want something and act on it, so the story turned on their choices rather than them watching it happen?
 - Suspense: How much did you want to find out how it would turn out?
 - Curiosity: How much did it hold something back that you wanted to work out, without confusing you about what happened?
 - Surprise: Did something happen that you didn't expect, but that, looking back, followed from what came before? Score 1 if nothing surprised you, or if the surprise felt random.
@@ -45,6 +46,6 @@ RULES
 - Base every score on what happened while you read. The quotes in Step 2 should support your scores.
 
 OUTPUT
-1. CSV: Story, Attention, World, Picture, Feeling, Suspense, Curiosity, Surprise, Striking, Afterglow, Enjoyment, Brief, Rank
+1. CSV: Story, Attention, World, Picture, Feeling, Drive, Suspense, Curiosity, Surprise, Striking, Afterglow, Enjoyment, Brief, Rank
 2. For each story, three lines: Absorbed, Skim and Surprise, each with its short quote or NONE.
 No other commentary.

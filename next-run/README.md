@@ -9,6 +9,7 @@ This is a draft for the next round of judging. It doesn't change the current lea
 | Attention, World | Absorption: being caught up in the story | Story World Absorption Scale (Kuijpers et al., 2014); Transportation Scale (Green & Brock, 2000; short form, Appel et al., 2015) |
 | Picture | Mental imagery | Imagery is a facet of both scales above |
 | Feeling | Emotional engagement with the characters | Emotional engagement dimension of the Story World Absorption Scale |
+| Drive | A protagonist who wants something and acts, rather than observing | Craft teaching (want versus need, an active viewpoint character). Not yet tested as a reader scale |
 | Suspense, Curiosity, Surprise | The three reader feelings that make stories entertaining | Structural-affect theory (Brewer & Lichtenstein, 1982) |
 | Surprise (scoring rule) | Unexpected, yet following from what came before | Aristotle, *Poetics* |
 | Striking | Language that makes a reader slow down and feel | Foregrounding studies (Miall & Kuiken, 1994) |
@@ -21,7 +22,7 @@ The 1-to-7 scale matches the format the absorption and transportation scales use
 - **Pull** is split into **Attention** and **World**, the two absorption dimensions.
 - **Care** becomes **Feeling**: feeling what the characters feel, as the absorption scale measures it.
 - **Trust** becomes **Curiosity**: withholding information the reader knows is missing, without confusing them (Brewer & Lichtenstein).
-- **New: Suspense** and **Striking** (striking language).
+- **New: Suspense**, **Striking** (striking language) and **Drive** (an active main character who wants something).
 - **New: Enjoyment**, an overall score to test the other scores against.
 - **New: quotes first.** Judges record the most absorbing moment, the skim point and the surprise before scoring, so each score is tied to a moment in the text.
 - **The scale changes** from 1–10 to 1–7, as above.
