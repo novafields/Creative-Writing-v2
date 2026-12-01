@@ -28,3 +28,18 @@ Each judge's ranking and notes for the research-based prompt, as submitted.
 - No own story in the set, so no rows are dropped.
 - Quotes: 76 quoted passages checked with quote marks and apostrophes ignored; all 76 match the story text.
 - Weak evidence: for CSCE, 7GRG and C4P6 the Surprise line repeats the Absorbed quote, and for 3HGA the Surprise line repeats the Skim line. Those Surprise scores have less support in the notes.
+
+## GLM 5.3
+
+- `glm_5_3_raw.csv`, `glm_5_3_notes.md`. All 31 codes present, ranks 1 to 31 unique, scores within 1 to 7, brief flags PASS or FAIL.
+- Its own story, V2QP, is ranked 4th in the raw ranking and must be dropped before counting.
+- Quotes: 89 quoted passages checked, 79 match. Ten do not match exactly:
+  - PRFK: "And Varga?" / "Don't hit anything." is correct, but the story has "Yeah." between the two lines, so the check failed on the joined quote.
+  - CSCE, 3C0G, 3HGA: correct lines joined across the story's text, or with a word dropped.
+  - QGGU, RJYZ, CQT8, ERZS: small changes (a pronoun such as "her" for "his mother's", "he" for "Dale", a dropped phrase, or an added tag).
+  - 3CKN: "leaving a wet ring of road salt on the ribbed rubber floor" is a paraphrase stitched from two sentences of the story ("smelling of road salt and exhaust" and "setting the boy down on the ribbed rubber floor"). Treat that Skim line as a paraphrase.
+- The notes are kept as submitted.
+
+## Grok 4.7
+
+Not used in the next run.
