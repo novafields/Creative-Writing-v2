@@ -1,13 +1,13 @@
 # One brief, 31 stories: a reader-ranking comparison
 
-This repo holds the stories and the judging for the next round. The previous reader-ranking results have been removed, because the rubric has changed. Those results included Grok 4.7's judgments. There is no leaderboard until the next run is counted.
+This repo holds the stories and the judging for the next round. The previous reader-ranking results have been removed, because the rubric has changed. Those results included Grok 4.7's judgments. A first, preliminary leaderboard from the five new judgments is in [next-run/leaderboard.md](next-run/leaderboard.md).
 
 The first comparison, with seven judges, 29 stories and a 22-trait rubric, is in [Creative-Writing-V1](https://github.com/novafields/Creative-Writing-V1).
 
 ## Status
 
 - **Previous results:** removed. The old judgments were scored with the previous prompt, [judge_prompt.txt](judge_prompt.txt), which this repo no longer uses for ranking.
-- **Next run:** a research-based rubric, with a fixed protocol. Judgments are collected in [next-run/](next-run/README.md). No ranking is published until they are counted.
+- **Next run:** a research-based rubric, with a fixed protocol. Five judges have ranked the stories so far. The leaderboard is preliminary: one run per judge, not shuffled, and no second run yet. See [next-run/leaderboard.md](next-run/leaderboard.md).
 
 ## Stories
 
@@ -54,6 +54,7 @@ Each model's story, from [stories/](stories/):
 ## Files
 
 - [next-run/](next-run/README.md): the research-based rubric, its protocol and the judgments collected so far
+- [next-run/leaderboard.md](next-run/leaderboard.md): the preliminary leaderboard, built by [next-run/build_leaderboard.py](next-run/build_leaderboard.py)
 - [judge_prompt.txt](judge_prompt.txt): the previous prompt, kept for reference
 - [pairwise_prompt.txt](pairwise_prompt.txt): the head-to-head prompt
 - [stories/](stories/): each story's text, named by model
