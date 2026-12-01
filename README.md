@@ -7,7 +7,7 @@ The first comparison, with seven judges, 29 stories and a 22-trait rubric, is in
 ## Status
 
 - **Previous results:** removed. The old judgments were scored with the previous prompt, [archive/previous_judge_prompt.txt](archive/previous_judge_prompt.txt), which this repo no longer uses for ranking.
-- **Current rubric:** a research-based rubric, with a fixed protocol. Five judges have ranked the stories so far. The leaderboard is preliminary: one run per judge, not shuffled, and no second run yet. See [judging/leaderboard.md](judging/leaderboard.md).
+- **Current rubric:** the [reader rubric](judging/rubric.md), a research-based set of twelve reader traits, with a fixed protocol. Five judges have ranked the stories so far. The leaderboard is preliminary: one run per judge, not shuffled, and no second run yet. See [judging/leaderboard.md](judging/leaderboard.md).
 
 ## Preliminary leaderboard
 
@@ -108,7 +108,8 @@ Each judge's score for each of the 12 reader traits (1 to 7), averaged over the 
 
 ## Files
 
-- [judging/](judging/README.md): the research-based rubric, its protocol and the judgments collected so far
+- [judging/rubric.md](judging/rubric.md): the twelve reader traits and the brief check, as the judges see them
+- [judging/](judging/README.md): the protocol, the research behind each trait and the judgments collected so far
 - [judging/leaderboard.md](judging/leaderboard.md): the preliminary leaderboard, built by [judging/build_leaderboard.py](judging/build_leaderboard.py)
 - [archive/previous_judge_prompt.txt](archive/previous_judge_prompt.txt): the previous prompt, kept for reference
 - [archive/pairwise_prompt.txt](archive/pairwise_prompt.txt): the head-to-head prompt, for a planned human vote
