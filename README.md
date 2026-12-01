@@ -60,6 +60,39 @@ How to read the table:
 
 Each story's average in every category is in [category averages](judging/category-averages.md). Every individual score is in [judging/scores.csv](judging/scores.csv).
 
+## The twelve reader traits
+
+Each judge scores every story from 1 to 7 on these traits. The scores don't set the rank. The rank comes from the judge's ordering of all 31 stories. Each trait comes from one of three sources: reading-absorption research, reader-feeling research, or craft teaching. The craft-teaching traits haven't been tested as reader scales.
+
+**Absorption** (Story World Absorption Scale, Kuijpers et al. 2014; Transportation Scale, Green & Brock 2000)
+
+- **Attention:** how completely the story held the reader's attention. Attention is the first thing these scales measure, and it's the base for the rest of the absorption experience.
+- **World:** how much the reader felt inside the story's world. The scales treat being drawn into a story's world as its own dimension, separate from attention.
+- **Picture:** how vividly the reader could see and hear the story. Mental imagery is one of the four dimensions of the Story World Absorption Scale.
+- **Feeling:** how strongly the reader felt what the characters felt. Emotional engagement is another dimension of the same scale.
+
+**Reader feelings** (Brewer & Lichtenstein 1982, structural-affect theory)
+
+- **Suspense:** how much the reader wanted to find out how the story would turn out. The theory says stories entertain through suspense, curiosity and surprise.
+- **Curiosity:** how much the story held something back that the reader wanted to work out, without leaving them confused about what happened. The theory separates this kind of withholding from surprise.
+- **Surprise:** something unexpected that still followed from what came before. A score of 1 means nothing surprised the reader, or the surprise felt random. Aristotle makes the same point in the *Poetics*: the best surprises feel inevitable in hindsight.
+
+**Language** (foregrounding research, Miall & Kuiken 1994)
+
+- **Striking:** how often the wording made the reader slow down and feel something. In their studies, readers read unusual language more slowly and rated it as more striking and more emotional.
+
+**Story craft** (craft teaching, not yet tested as reader scales)
+
+- **Drive:** whether the main character wanted something and acted on it, so the story turned on their choices instead of the character watching events happen. Viewpoint problems like this are a common failure in new fiction, so we wanted a way to measure it.
+- **Progress:** how clearly the reader sensed where the story was heading. In version 1, Meandering was one of the few traits that didn't just track the overall score (correlation 0.68, compared with 0.9 or more for most traits), so direction may be a separate quality.
+- **Afterglow:** how much the ending stayed with the reader. It's a proxy for the impact the absorption research describes, not a validated item. Judges read all 31 stories in one pass, so this measures how strongly the ending registers while reading, not how well it's remembered later.
+
+**Overall**
+
+- **Enjoyment:** how much the reader enjoyed the story overall. Kuijpers et al. (2014) found that absorption predicts enjoyment, so this is the direct check on whether the other traits are measuring something readers care about. A trait that tracks enjoyment almost exactly adds little on its own.
+
+For the full wording the judges see, see [the rubric](judging/rubric.md).
+
 ## Reader trait scores
 
 Each judge's score for each of the 12 reader traits (1 to 7), averaged over the judges counted for each story. Trait averages aren't used for the rank. Every individual score is in [judging/scores.csv](judging/scores.csv).
