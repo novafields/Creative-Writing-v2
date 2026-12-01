@@ -14,12 +14,13 @@ JUDGES = {"Qwen 4 Max": "qwen_4_max", "Opus 5.5": "opus_5_5", "Meta Muse Spark 1
 SCORES = ["Attention", "World", "Picture", "Feeling", "Drive", "Suspense", "Progress",
           "Curiosity", "Surprise", "Striking", "Afterglow", "Enjoyment"]
 
-data, own = {}, {}
+data, own, data_all = {}, {}, {}
 for judge, slug in JUDGES.items():
     rows = list(csv.DictReader((ROOT / f"next-run/judgments/{slug}_raw.csv").open(encoding="utf-8"), skipinitialspace=True))
     d = {r["Story"].strip(): {"rank": int(r["Rank"]), "brief": r["Brief"].strip(),
                               "scores": {c: int(r[c]) for c in SCORES}} for r in rows}
     assert len(d) == 31 and set(d) == set(KEY), judge
+    data_all[judge] = {c: dict(v) for c, v in d.items()}
     own[judge] = [c for c, n in KEY.items() if n == judge]
     for c in own[judge]:
         del d[c]
@@ -80,6 +81,16 @@ with (ROOT / "next-run/leaderboard.csv").open("w", encoding="utf-8", newline="")
     for s in stories:
         w.writerow([s["rank"], s["code"], s["model"], fmt(s["median"]), f"{s['mean']:.2f}", s["lo"], s["hi"], s["n"], s["pass"], f"{s['enjoy']:.2f}"]
                    + [data[j][s["code"]]["counted"] if s["code"] in data[j] else "" for j in names])
+# Every score in one long-format file: one row per judge, story and category.
+with (ROOT / "next-run/scores.csv").open("w", encoding="utf-8", newline="") as f:
+    w = csv.writer(f)
+    w.writerow(["judge", "story_code", "model", "category", "score"])
+    for judge in JUDGES:
+        for c, r in sorted(data_all[judge].items(), key=lambda kv: KEY[kv[0]]):
+            for cat in SCORES:
+                w.writerow([judge, c, KEY[c], cat, r["scores"][cat]])
+            w.writerow([judge, c, KEY[c], "Brief (PASS/FAIL)", r["brief"]])
+            w.writerow([judge, c, KEY[c], "Rank given (all 31)", r["rank"]])
 print("own stories dropped:", {j: v for j, v in own.items() if v})
 print("agreement:", round(agree, 2))
 print(table)
