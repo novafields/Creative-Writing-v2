@@ -60,41 +60,45 @@ How to read the table:
 
 Each story's average in every category is in [category averages](judging/category-averages.md). Every individual score is in [judging/scores.csv](judging/scores.csv).
 
-## Stories
+## Reader trait scores
 
-Each model's story, from [stories/](stories/):
+Each judge's score for each of the 12 reader traits (1 to 7), averaged over the judges counted for each story. Trait averages aren't used for the rank. Every individual score is in [judging/scores.csv](judging/scores.csv).
 
-- [6.2 Sol](stories/6-2-sol.txt)
-- [Astra 6.2](stories/astra-6-2.txt)
-- [DeepSeek 4.1 Flash](stories/deepseek-4-1-flash.txt)
-- [Fable 5.1](stories/fable-5-1.txt)
-- [Fable 5.2](stories/fable-5-2.txt)
-- [Gemini Argon](stories/gemini-argon.txt)
-- [Gemini Neon](stories/gemini-neon.txt)
-- [GLM 5.3](stories/glm-5-3.txt)
-- [GPT 5.5](stories/gpt-5-5.txt)
-- [GPT 5.6 Sol](stories/gpt-5-6-sol.txt)
-- [GPT 6 Sol](stories/gpt-6-sol.txt)
-- [GPT 6.1 Sol](stories/gpt-6-1-sol.txt)
-- [GPT-4o (2024-11-20 build)](stories/gpt-4o-2024-11-20-build.txt)
-- [GPT-6 Astra](stories/gpt-6-astra.txt)
-- [Grok 4.2](stories/grok-4-2.txt)
-- [Hemingway1 AI](stories/hemingway1-ai.txt)
-- [Hemmingway 1.5](stories/hemmingway-1-5.txt)
-- [Kimi K3.1 Pro](stories/kimi-k3-1-pro.txt)
-- [Luna 6](stories/luna-6.txt)
-- [Meta Ember](stories/meta-ember.txt)
-- [Meta Wonder](stories/meta-wonder.txt)
-- [Mistral Large 4](stories/mistral-large-4.txt)
-- [Mistral Small 4](stories/mistral-small-4.txt)
-- [Opus 4.6 Max](stories/opus-4-6-max.txt)
-- [Opus 5](stories/opus-5.txt)
-- [Opus 5.5](stories/opus-5-5.txt)
-- [Qwen 3.8 27B](stories/qwen-3-8-27b.txt)
-- [Qwen 3.8 27B Trained (fiction craft skill)](stories/qwen-3-8-27b-trained-fiction-craft-skill.txt)
-- [Qwen 4 Max](stories/qwen-4-max.txt)
-- [Sonnet 4.5](stories/sonnet-4-5.txt)
-- [Sonnet 5.5](stories/sonnet-5-5.txt)
+<!-- traits:start -->
+| Rank | Model | Attention | World | Picture | Feeling | Drive | Suspense | Progress | Curiosity | Surprise | Striking language | Afterglow | Enjoyment |
+|--:|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| 1 | [Qwen 4 Max](stories/qwen-4-max.txt) | 6.8 | 6.5 | 6.5 | 5.8 | 6.2 | 6.0 | 6.2 | 6.0 | 5.5 | 6.2 | 6.8 | 6.8 |
+| 2 | [Astra 6.2](stories/astra-6-2.txt) | 6.4 | 6.8 | 6.8 | 6.0 | 5.2 | 5.2 | 5.6 | 5.8 | 5.0 | 6.8 | 6.4 | 6.4 |
+| 3 | [Opus 5.5](stories/opus-5-5.txt) | 6.0 | 6.0 | 6.0 | 5.8 | 5.8 | 5.5 | 6.0 | 5.5 | 5.8 | 5.5 | 5.8 | 6.0 |
+| 4 | [6.2 Sol](stories/6-2-sol.txt) | 6.0 | 6.4 | 6.4 | 5.8 | 5.2 | 5.2 | 5.4 | 5.6 | 5.2 | 6.2 | 6.0 | 6.2 |
+| 5 | [Opus 5](stories/opus-5.txt) | 6.0 | 6.4 | 5.8 | 6.0 | 5.8 | 5.4 | 5.4 | 5.8 | 5.4 | 6.2 | 5.2 | 6.0 |
+| 6 | [Meta Wonder](stories/meta-wonder.txt) | 5.2 | 6.4 | 6.0 | 5.6 | 5.4 | 5.4 | 5.2 | 5.2 | 5.0 | 5.6 | 5.6 | 5.6 |
+| 7 | [Kimi K3.1 Pro](stories/kimi-k3-1-pro.txt) | 5.6 | 5.6 | 5.2 | 5.8 | 5.8 | 5.0 | 5.6 | 5.0 | 5.4 | 4.6 | 6.0 | 5.8 |
+| 8 | [GLM 5.3](stories/glm-5-3.txt) | 6.0 | 6.8 | 6.0 | 6.0 | 5.5 | 5.2 | 5.8 | 5.5 | 5.2 | 6.0 | 6.2 | 6.2 |
+| 9 | [Sonnet 5.5](stories/sonnet-5-5.txt) | 5.8 | 6.0 | 6.0 | 5.8 | 5.4 | 5.2 | 5.4 | 5.4 | 5.4 | 6.0 | 5.8 | 6.0 |
+| 10 | [Fable 5.2](stories/fable-5-2.txt) | 5.8 | 6.0 | 6.0 | 5.8 | 4.8 | 5.0 | 5.4 | 5.6 | 5.0 | 5.6 | 5.8 | 6.0 |
+| 11 | [Fable 5.1](stories/fable-5-1.txt) | 5.6 | 6.2 | 5.6 | 5.6 | 5.2 | 4.8 | 5.2 | 5.2 | 5.4 | 5.6 | 5.6 | 5.6 |
+| 12 | [DeepSeek 4.1 Flash](stories/deepseek-4-1-flash.txt) | 5.6 | 5.6 | 5.6 | 5.8 | 6.2 | 5.2 | 5.4 | 5.0 | 5.8 | 5.2 | 5.8 | 5.8 |
+| 13 | [Gemini Argon](stories/gemini-argon.txt) | 5.6 | 6.4 | 6.6 | 5.4 | 6.0 | 5.4 | 5.4 | 5.8 | 6.2 | 5.0 | 5.2 | 5.0 |
+| 14 | [GPT 5.5](stories/gpt-5-5.txt) | 5.2 | 5.6 | 5.4 | 5.4 | 6.4 | 5.2 | 5.6 | 4.8 | 5.2 | 4.8 | 5.2 | 5.4 |
+| 15 | [Gemini Neon](stories/gemini-neon.txt) | 5.4 | 6.2 | 6.2 | 5.2 | 5.6 | 5.2 | 5.0 | 5.0 | 4.6 | 5.2 | 5.4 | 5.2 |
+| 16 | [GPT-6 Astra](stories/gpt-6-astra.txt) | 4.8 | 5.4 | 5.2 | 4.8 | 4.8 | 4.4 | 4.8 | 4.6 | 4.4 | 5.0 | 5.0 | 4.8 |
+| 17 | [GPT 6.1 Sol](stories/gpt-6-1-sol.txt) | 4.6 | 5.0 | 4.8 | 4.8 | 4.8 | 4.2 | 4.6 | 4.2 | 4.0 | 4.4 | 4.6 | 4.6 |
+| 18 | [Luna 6](stories/luna-6.txt) | 4.2 | 5.0 | 4.8 | 4.6 | 4.0 | 4.2 | 4.2 | 4.6 | 4.2 | 3.8 | 4.4 | 4.2 |
+| 19 | [GPT 5.6 Sol](stories/gpt-5-6-sol.txt) | 4.4 | 5.0 | 4.6 | 4.2 | 4.6 | 4.4 | 4.4 | 4.2 | 4.0 | 4.2 | 4.4 | 4.4 |
+| 20 | [Opus 4.6 Max](stories/opus-4-6-max.txt) | 4.6 | 4.6 | 4.6 | 4.4 | 4.4 | 3.8 | 4.6 | 3.6 | 2.8 | 4.0 | 4.2 | 4.4 |
+| 21 | [Grok 4.2](stories/grok-4-2.txt) | 4.6 | 4.4 | 4.4 | 4.2 | 5.0 | 5.4 | 4.4 | 4.4 | 4.8 | 3.4 | 3.8 | 4.4 |
+| 22 | [Meta Ember](stories/meta-ember.txt) | 3.8 | 4.6 | 4.4 | 3.4 | 4.0 | 3.2 | 4.2 | 4.0 | 3.6 | 3.8 | 3.8 | 3.8 |
+| 23 | [GPT 6 Sol](stories/gpt-6-sol.txt) | 4.2 | 4.4 | 4.4 | 3.6 | 4.2 | 3.6 | 4.2 | 3.6 | 2.6 | 3.8 | 3.6 | 3.8 |
+| 24 | [Mistral Large 4](stories/mistral-large-4.txt) | 3.4 | 3.4 | 3.2 | 3.6 | 3.6 | 3.2 | 3.6 | 3.0 | 2.6 | 2.6 | 3.2 | 3.0 |
+| 25 | [Hemingway1 AI](stories/hemingway1-ai.txt) | 3.2 | 3.4 | 3.6 | 2.8 | 3.8 | 2.6 | 2.6 | 2.8 | 2.6 | 3.4 | 3.2 | 2.6 |
+| 26 | [Sonnet 4.5](stories/sonnet-4-5.txt) | 3.4 | 3.6 | 3.6 | 3.2 | 3.8 | 3.0 | 4.0 | 3.0 | 2.2 | 2.6 | 2.4 | 3.0 |
+| 27 | [Qwen 3.8 27B](stories/qwen-3-8-27b.txt) | 2.8 | 3.6 | 3.8 | 2.8 | 2.6 | 2.6 | 2.4 | 2.8 | 1.8 | 3.0 | 2.4 | 2.8 |
+| 28 | [Mistral Small 4](stories/mistral-small-4.txt) | 2.4 | 2.6 | 2.8 | 2.4 | 3.0 | 2.4 | 2.4 | 2.2 | 1.8 | 1.8 | 1.8 | 2.2 |
+| 29 | [GPT-4o (2024-11-20 build)](stories/gpt-4o-2024-11-20-build.txt) | 2.6 | 3.0 | 3.0 | 2.4 | 2.2 | 2.0 | 2.8 | 2.2 | 1.6 | 2.0 | 1.8 | 2.2 |
+| 30 | [Qwen 3.8 27B Trained (fiction craft skill)](stories/qwen-3-8-27b-trained-fiction-craft-skill.txt) | 2.0 | 3.2 | 3.2 | 2.4 | 1.6 | 2.2 | 1.6 | 2.6 | 1.2 | 2.6 | 1.6 | 1.8 |
+| 31 | [Hemmingway 1.5](stories/hemmingway-1-5.txt) | 1.8 | 1.8 | 1.8 | 1.8 | 2.6 | 1.6 | 2.6 | 1.6 | 1.6 | 1.4 | 1.4 | 1.6 |
+<!-- traits:end -->
 
 ## Limits
 

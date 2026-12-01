@@ -74,6 +74,17 @@ text = readme.read_text(encoding="utf-8")
 assert text.count("<!-- leaderboard:start -->") == 1 and text.count("<!-- leaderboard:end -->") == 1
 text = re.sub(r"<!-- leaderboard:start -->.*?<!-- leaderboard:end -->",
               lambda m: "<!-- leaderboard:start -->\n" + root_table + "\n<!-- leaderboard:end -->", text, flags=re.S)
+FULL = ["Attention", "World", "Picture", "Feeling", "Drive", "Suspense", "Progress",
+        "Curiosity", "Surprise", "Striking language", "Afterglow", "Enjoyment"]
+trait_lines = ["| Rank | Model | " + " | ".join(FULL) + " |", "|--:|---|" + "--:|" * len(FULL)]
+for s_ in stories:
+    js = [j for j in data if s_["code"] in data[j]]
+    avgs = [sum(data[j][s_["code"]]["scores"][c] for j in js) / len(js) for c in SCORES]
+    slug = re.sub(r"[^a-z0-9]+", "-", s_["model"].lower()).strip("-")
+    trait_lines.append(f"| {s_['rank']} | [{s_['model']}](stories/{slug}.txt) | " + " | ".join(f"{a:.1f}" for a in avgs) + " |")
+trait_table = "\n".join(trait_lines)
+text = re.sub(r"<!-- traits:start -->.*?<!-- traits:end -->",
+              lambda m: "<!-- traits:start -->\n" + trait_table + "\n<!-- traits:end -->", text, flags=re.S)
 readme.write_text(text, encoding="utf-8")
 with (ROOT / "judging/leaderboard.csv").open("w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
