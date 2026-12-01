@@ -2,7 +2,7 @@
 
 Each judge's own story is dropped and its ranks are recounted 1..n. Stories are
 ordered by median counted rank, then mean counted rank. Stories tied on both share
-a rank. Writes next-run/leaderboard.md and next-run/leaderboard.csv.
+a rank. Writes next-run/leaderboard.md, next-run/leaderboard.csv, and the table in README.md.
 """
 import csv, re, statistics as st
 from pathlib import Path
@@ -67,6 +67,13 @@ table = "\n".join(lines)
     "Ranked by median counted rank. Each judge's own story is left out and its ranks are recounted. Ties on the median go to the "
     f"mean rank. Average agreement between judges (Pearson on ranks, pairwise): {agree:.2f}.\n\n"
     + table + "\n\n[Back to the next-run README](README.md)\n", encoding="utf-8")
+root_table = table.replace("](../stories/", "](stories/")
+readme = ROOT / "README.md"
+text = readme.read_text(encoding="utf-8")
+assert text.count("<!-- leaderboard:start -->") == 1 and text.count("<!-- leaderboard:end -->") == 1
+text = re.sub(r"<!-- leaderboard:start -->.*?<!-- leaderboard:end -->",
+              lambda m: "<!-- leaderboard:start -->\n" + root_table + "\n<!-- leaderboard:end -->", text, flags=re.S)
+readme.write_text(text, encoding="utf-8")
 with (ROOT / "next-run/leaderboard.csv").open("w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
     w.writerow(["rank", "code", "model", "median_rank", "mean_rank", "min_rank", "max_rank", "judges", "brief_pass", "enjoyment_avg"] + names)
