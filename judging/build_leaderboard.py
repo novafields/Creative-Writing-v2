@@ -81,6 +81,23 @@ with (ROOT / "judging/leaderboard.csv").open("w", encoding="utf-8", newline="") 
     for s in stories:
         w.writerow([s["rank"], s["code"], s["model"], fmt(s["median"]), f"{s['mean']:.2f}", s["lo"], s["hi"], s["n"], s["pass"], f"{s['enjoy']:.2f}"]
                    + [data[j][s["code"]]["counted"] if s["code"] in data[j] else "" for j in names])
+# Category averages: each story's mean score per category, over the judges counted in the leaderboard.
+short = {"Attention": "Attn", "World": "World", "Picture": "Pic", "Feeling": "Feel", "Drive": "Drive", "Suspense": "Susp",
+         "Progress": "Prog", "Curiosity": "Cur", "Surprise": "Surp", "Striking": "Strk", "Afterglow": "Glow", "Enjoyment": "Enjoy"}
+cat_lines = ["| Rank | Model | " + " | ".join(short[c] for c in SCORES) + " |", "|--:|---|" + "--:|" * len(SCORES)]
+for s_ in stories:
+    js = [j for j in data if s_["code"] in data[j]]
+    avgs = [sum(data[j][s_["code"]]["scores"][c] for j in js) / len(js) for c in SCORES]
+    slug = re.sub(r"[^a-z0-9]+", "-", s_["model"].lower()).strip("-")
+    cat_lines.append(f"| {s_['rank']} | [{s_['model']}](../stories/{slug}.txt) | " + " | ".join(f"{a:.1f}" for a in avgs) + " |")
+(ROOT / "judging/category-averages.md").write_text(
+    "# Category averages\n\n"
+    "Each story's average score in each category, from 1 to 7, over the judges counted in the [leaderboard](leaderboard.md). "
+    "A judge's score for its own story is left out. Stories are in leaderboard order.\n\n"
+    "Key: Attn = Attention, Pic = Picture, Feel = Feeling, Susp = Suspense, Prog = Progress, Cur = Curiosity, "
+    "Surp = Surprise, Strk = Striking, Glow = Afterglow, Enjoy = Enjoyment. What each category asks is in the [judge prompt](judge_prompt.txt).\n\n"
+    + "\n".join(cat_lines) + "\n\n[Back to the README](../README.md)\n", encoding="utf-8")
+
 # Every score in one long-format file: one row per judge, story and category.
 with (ROOT / "judging/scores.csv").open("w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)

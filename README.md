@@ -49,6 +49,17 @@ Five judges, one run each, using the research-based prompt. Ranked by median ran
 | 31 | [Hemmingway 1.5](stories/hemmingway-1-5.txt) | 3HGA | 30 | 29–31 | 5 | 2/5 | 1.6 |
 <!-- leaderboard:end -->
 
+How to read the table:
+
+- **Rank** orders stories by median rank across the judges. Ties on the median go to the mean rank.
+- **Median rank** is the middle of the ranks the judges gave, after each judge's own story is left out and its other ranks are recounted. Lower is better.
+- **Range** is the best and worst rank any judge gave. A wide range means the judges disagreed.
+- **Judges** is how many judges counted: 4 where one of them wrote the story, otherwise 5.
+- **Brief PASS** is how many judges said the story includes the brief's required events and details. It doesn't affect the rank.
+- **Enjoyment avg** is the judges' average overall enjoyment, from 1 to 7.
+
+Each story's average in every category is in [category averages](judging/category-averages.md). Every individual score is in [judging/scores.csv](judging/scores.csv).
+
 ## Stories
 
 Each model's story, from [stories/](stories/):
@@ -98,6 +109,7 @@ Each model's story, from [stories/](stories/):
 - [archive/previous_judge_prompt.txt](archive/previous_judge_prompt.txt): the previous prompt, kept for reference
 - [archive/pairwise_prompt.txt](archive/pairwise_prompt.txt): the head-to-head prompt, for a planned human vote
 - [judging/scores.csv](judging/scores.csv): every judge's score in every category for every story
+- [judging/category-averages.md](judging/category-averages.md): each story's average in every category
 - [stories/](stories/): each story's text, named by model
 - [source/](source/): the story key and the anonymized stories
 - [scripts/check_links.py](scripts/check_links.py): checks every link in the repo
