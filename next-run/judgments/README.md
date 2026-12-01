@@ -15,3 +15,9 @@ Each judge's ranking and notes for the research-based prompt, as submitted.
 - `opus_5_5_raw.csv`, `opus_5_5_notes.md`. All 31 codes present, ranks 1 to 31 unique, scores within 1 to 7, brief flags PASS or FAIL.
 - Its own story, 3PS6, is ranked 2nd in the raw ranking and must be dropped before counting.
 - Quotes: 83 quoted passages checked with quote marks ignored; all 83 match the story text.
+
+## Meta Muse Spark 1.3
+
+- `muse_spark_1_3_raw.csv`, `muse_spark_1_3_notes.md`. All 31 codes present, ranks 1 to 31 unique, scores within 1 to 7, brief flags PASS or FAIL.
+- No own story in the set, so no rows are dropped.
+- Quotes: 81 quoted passages checked with quote marks ignored; all 81 match the story text.
