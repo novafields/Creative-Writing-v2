@@ -70,6 +70,10 @@ Each model name links to its story. Every judge's reader scores, brief check and
 
 The full prompt is in [judge_prompt.txt](judge_prompt.txt). Length is not scored, and judges are asked to rank by how much they wanted to keep reading.
 
+## Next run
+
+A research-based version of the rubric, with a plan for testing how reliable the judges are, is drafted in [next-run/](next-run/README.md).
+
 ## Limits
 
 - **Five judges, one run each.** A second run or a different panel could move stories around.

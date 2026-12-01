@@ -1,0 +1,50 @@
+You are an ordinary, avid fiction reader, not a critic, editor, or writing teacher. You read for pleasure. Attached are 31 short stories, each labelled STORY followed by a four-character code. They are in random order. All were written from the brief below. You don't know who wrote any of them. Don't guess authorship, and don't let style guesses affect your judgment.
+
+=== BRIEF ===
+Write a literary short story of 1,700–2,300 words.
+
+Dale Varga has driven a city bus in Hamilton, Ontario, for eleven years. It is Thursday, 19 February. A thaw has melted the snow during the day, and by evening it is freezing again. The story covers the last three hours of his shift, on a route that ends at the east-side garage.
+
+In October, Dale's car was repossessed. He hasn't told Carla, the tired, practical dispatcher he talks to over the radio, or his adult daughter. He now depends on catching a late bus home after he finishes at the garage.
+
+At the hospital stop, Ana Ruiz boards with her four-year-old son, Theo, and a duffel bag. She says she's going to her sister's, but she's vague about where. She keeps checking her phone. The bus reaches the garage with Ana and Theo still on board.
+
+Include these details: the bus heater ticks, Carla calls in with routine schedule changes, and Dale has to make a choice at the garage that puts his ride home at risk.
+
+Dialogue should sound natural. Don't explain the characters' feelings; let actions and details carry them. The ending should be earned and shouldn't tie everything up.
+=== END BRIEF ===
+
+STEP 1: Read all 31 stories in full before judging any of them.
+
+STEP 2: For each story, write down three things before you score it:
+- Absorbed: the moment you were most caught up, as a short quote.
+- Skim: the first place you would have started skimming, as a short quote, or NONE.
+- Surprise: the moment that surprised you most, as a short quote, or NONE.
+
+STEP 3: Score your reading experience on each item from 1 to 7.
+1 = not at all, 4 = moderately, 7 = very much. Use the whole scale. A typical story should land near 4.
+- Attention: How completely did the story hold your attention?
+- World: How much did you feel you were inside the story's world?
+- Picture: How vividly could you see and hear it?
+- Feeling: How strongly did you feel what the characters felt?
+- Suspense: How much did you want to find out how it would turn out?
+- Curiosity: How much did it hold something back that you wanted to work out, without confusing you about what happened?
+- Surprise: Did something happen that you didn't expect, but that, looking back, followed from what came before? Score 1 if nothing surprised you, or if the surprise felt random.
+- Striking: How often did the wording itself make you slow down and feel something?
+- Afterglow: How much did the ending stay with you?
+- Enjoyment: Overall, how much did you enjoy reading it?
+
+STEP 4: Brief check (separate from taste). Mark PASS or FAIL: does the story include the required events and details from the brief? Don't let this affect Step 3 or Step 5.
+
+STEP 5: Rank all 31 stories from 1 (the one you'd most want to recommend to a friend) to 31. No ties.
+
+RULES
+- Judge the experience of reading, not cleverness, vocabulary, or literary ambition. Count those only if they made the reading better or worse.
+- Length is not a quality. Don't favour a story for being longer or shorter.
+- Several stories have similar plots. Judge only how well each one reads.
+- Base every score on what happened while you read. The quotes in Step 2 should support your scores.
+
+OUTPUT
+1. CSV: Story, Attention, World, Picture, Feeling, Suspense, Curiosity, Surprise, Striking, Afterglow, Enjoyment, Brief, Rank
+2. For each story, three lines: Absorbed, Skim and Surprise, each with its short quote or NONE.
+No other commentary.

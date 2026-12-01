@@ -1,0 +1,56 @@
+# Next run: research-based reader rubric (draft)
+
+This is a draft for the next round of judging. It doesn't change the current leaderboard, which used [the version 2 prompt](../judge_prompt.txt).
+
+## What each score is based on
+
+| Score | What it measures | Research basis |
+|---|---|---|
+| Attention, World | Absorption: being caught up in the story | Story World Absorption Scale (Kuijpers et al., 2014); Transportation Scale (Green & Brock, 2000; short form, Appel et al., 2015) |
+| Picture | Mental imagery | Imagery is a facet of both scales above |
+| Feeling | Emotional engagement with the characters | Emotional engagement dimension of the Story World Absorption Scale |
+| Suspense, Curiosity, Surprise | The three reader feelings that make stories entertaining | Structural-affect theory (Brewer & Lichtenstein, 1982) |
+| Surprise (scoring rule) | Unexpected, yet following from what came before | Aristotle, *Poetics* |
+| Striking | Language that makes a reader slow down and feel | Foregrounding studies (Miall & Kuiken, 1994) |
+| Afterglow, Enjoyment | The outcomes absorption predicts: impact and enjoyment | Kuijpers et al. (2014) |
+
+The 1-to-7 scale matches the format the absorption and transportation scales use. The forced ranking stays the headline result. The scores explain the ranking but don't set it.
+
+## Changes from the current prompt
+
+- **Pull** is split into **Attention** and **World**, the two absorption dimensions.
+- **Care** becomes **Feeling**: feeling what the characters feel, as the absorption scale measures it.
+- **Trust** becomes **Curiosity**: withholding information the reader knows is missing, without confusing them (Brewer & Lichtenstein).
+- **New: Suspense** and **Striking** (striking language).
+- **New: Enjoyment**, an overall score to test the other scores against.
+- **New: quotes first.** Judges record the most absorbing moment, the skim point and the surprise before scoring, so each score is tied to a moment in the text.
+- **The scale changes** from 1–10 to 1–7, as above.
+
+## How the run should be done
+
+1. **Random order per judge.** Each judge gets the stories in a different shuffled order, recorded with the results. In the current run all judges read the same order, and stories later in the file ranked somewhat worse (Spearman 0.28 among the first 28; not significant).
+2. **Two runs per judge**, in separate sessions with different orders, to measure how stable each judge is.
+3. **No self-judging.** A judge's score for its own story, or a story by the same model, is dropped.
+4. **Fix the plan before collecting results.** Commit this prompt and the analysis below before any judge runs, so the commit date shows the plan came first.
+
+## What to report
+
+- **Agreement between judges:** Kendall's W across all judges, plus pairwise Spearman correlations.
+- **Stability:** Spearman correlation between each judge's two runs.
+- **Uncertainty:** a confidence range for each story's rank, by resampling judges.
+- **Bias checks:** how rank relates to position in the reading order and to word count.
+- **Whether each score adds anything:** how each score relates to Enjoyment and rank, and whether Attention and World agree (Cronbach's alpha). A score that only repeats the overall impression can be dropped.
+- **Human check:** blind head-to-head votes from readers on 10 to 15 pairs, compared with the judges' order.
+
+## Limits
+
+These scales were built and tested on human readers. AI judges can answer the same questions, but nobody has shown that their answers measure the same experience. The human check is how to test that.
+
+## Sources
+
+- Green, M. C., & Brock, T. C. (2000). The role of transportation in the persuasiveness of public narratives. *Journal of Personality and Social Psychology*, 79(5), 701–721.
+- Appel, M., Gnambs, T., Richter, T., & Green, M. C. (2015). The Transportation Scale–Short Form (TS–SF). *Media Psychology*, 18(2), 243–266.
+- Kuijpers, M. M., Hakemulder, F., Tan, E. S., & Doicaru, M. M. (2014). Exploring absorbing reading experiences. *Scientific Study of Literature*, 4(1), 89–122.
+- Brewer, W. F., & Lichtenstein, E. H. (1982). Stories are to entertain: A structural-affect theory of stories. *Journal of Pragmatics*, 6, 473–486.
+- Miall, D. S., & Kuiken, D. (1994). Foregrounding, defamiliarization, and affect: Response to literary stories. *Poetics*, 22, 389–407.
+- Aristotle, *Poetics*.
