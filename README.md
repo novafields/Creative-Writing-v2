@@ -1,17 +1,17 @@
 # One brief, 31 stories: a reader-ranking comparison
 
-This repo holds the stories and the judging for the next round. The previous reader-ranking results have been removed, because the rubric has changed. Those results included Grok 4.7's judgments. A first, preliminary leaderboard from the five new judgments is in [next-run/leaderboard.md](next-run/leaderboard.md).
+This repo holds the stories and the judging. The previous reader-ranking results have been removed, because the rubric has changed. Those results included Grok 4.7's judgments. A first, preliminary leaderboard from the five new judgments is in [judging/leaderboard.md](judging/leaderboard.md).
 
 The first comparison, with seven judges, 29 stories and a 22-trait rubric, is in [Creative-Writing-V1](https://github.com/novafields/Creative-Writing-V1).
 
 ## Status
 
-- **Previous results:** removed. The old judgments were scored with the previous prompt, [judge_prompt.txt](judge_prompt.txt), which this repo no longer uses for ranking.
-- **Next run:** a research-based rubric, with a fixed protocol. Five judges have ranked the stories so far. The leaderboard is preliminary: one run per judge, not shuffled, and no second run yet. See [next-run/leaderboard.md](next-run/leaderboard.md).
+- **Previous results:** removed. The old judgments were scored with the previous prompt, [archive/previous_judge_prompt.txt](archive/previous_judge_prompt.txt), which this repo no longer uses for ranking.
+- **Current rubric:** a research-based rubric, with a fixed protocol. Five judges have ranked the stories so far. The leaderboard is preliminary: one run per judge, not shuffled, and no second run yet. See [judging/leaderboard.md](judging/leaderboard.md).
 
 ## Preliminary leaderboard
 
-Five judges, one run each, using the research-based prompt. Ranked by median rank, with each judge's own story left out. This is a first result: the stories were not shuffled, and there is no second run yet. Full details are in [next-run/leaderboard.md](next-run/leaderboard.md).
+Five judges, one run each, using the research-based prompt. Ranked by median rank, with each judge's own story left out. This is a first result: the stories were not shuffled, and there is no second run yet. Full details are in [judging/leaderboard.md](judging/leaderboard.md).
 
 <!-- leaderboard:start -->
 | Rank | Model | Story | Median rank | Range | Judges | Brief PASS | Enjoyment avg (/7) |
@@ -89,14 +89,15 @@ Each model's story, from [stories/](stories/):
 
 - **Judges are AI.** They may favour polish or their own style. A human check is still needed.
 - **Quotes.** A few quotes in the judges' notes differ slightly from the stories, in wording or punctuation. The notes are kept as submitted.
-- **The human check is planned, not done.** The [pairwise prompt](pairwise_prompt.txt) is kept for a head-to-head vote with readers.
+- **The human check is planned, not done.** The [pairwise prompt](archive/pairwise_prompt.txt) is kept for a head-to-head vote with readers.
 
 ## Files
 
-- [next-run/](next-run/README.md): the research-based rubric, its protocol and the judgments collected so far
-- [next-run/leaderboard.md](next-run/leaderboard.md): the preliminary leaderboard, built by [next-run/build_leaderboard.py](next-run/build_leaderboard.py)
-- [judge_prompt.txt](judge_prompt.txt): the previous prompt, kept for reference
-- [pairwise_prompt.txt](pairwise_prompt.txt): the head-to-head prompt
+- [judging/](judging/README.md): the research-based rubric, its protocol and the judgments collected so far
+- [judging/leaderboard.md](judging/leaderboard.md): the preliminary leaderboard, built by [judging/build_leaderboard.py](judging/build_leaderboard.py)
+- [archive/previous_judge_prompt.txt](archive/previous_judge_prompt.txt): the previous prompt, kept for reference
+- [archive/pairwise_prompt.txt](archive/pairwise_prompt.txt): the head-to-head prompt, for a planned human vote
+- [judging/scores.csv](judging/scores.csv): every judge's score in every category for every story
 - [stories/](stories/): each story's text, named by model
 - [source/](source/): the story key and the anonymized stories
 - [scripts/check_links.py](scripts/check_links.py): checks every link in the repo

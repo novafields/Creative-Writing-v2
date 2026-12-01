@@ -1,8 +1,8 @@
-"""Build the next-run leaderboard from next-run/judgments/*_raw.csv.
+"""Build the leaderboard from judging/judgments/*_raw.csv.
 
 Each judge's own story is dropped and its ranks are recounted 1..n. Stories are
 ordered by median counted rank, then mean counted rank. Stories tied on both share
-a rank. Writes next-run/leaderboard.md, next-run/leaderboard.csv, and the table in README.md.
+a rank. Writes judging/leaderboard.md, judging/leaderboard.csv, judging/scores.csv, and the table in README.md.
 """
 import csv, re, statistics as st
 from pathlib import Path
@@ -16,7 +16,7 @@ SCORES = ["Attention", "World", "Picture", "Feeling", "Drive", "Suspense", "Prog
 
 data, own, data_all = {}, {}, {}
 for judge, slug in JUDGES.items():
-    rows = list(csv.DictReader((ROOT / f"next-run/judgments/{slug}_raw.csv").open(encoding="utf-8"), skipinitialspace=True))
+    rows = list(csv.DictReader((ROOT / f"judging/judgments/{slug}_raw.csv").open(encoding="utf-8"), skipinitialspace=True))
     d = {r["Story"].strip(): {"rank": int(r["Rank"]), "brief": r["Brief"].strip(),
                               "scores": {c: int(r[c]) for c in SCORES}} for r in rows}
     assert len(d) == 31 and set(d) == set(KEY), judge
@@ -61,13 +61,13 @@ lines = ["| Rank | Model | Story | Median rank | Range | Judges | Brief PASS | E
 for s in stories:
     lines.append(f"| {s['rank']} | [{s['model']}](../stories/{re.sub(r'[^a-z0-9]+', '-', s['model'].lower()).strip('-')}.txt) | {s['code']} | {fmt(s['median'])} | {s['lo']}–{s['hi']} | {s['n']} | {s['pass']}/{s['n']} | {s['enjoy']:.1f} |")
 table = "\n".join(lines)
-(ROOT / "next-run/leaderboard.md").write_text(
-    "# Next-run leaderboard (preliminary)\n\n"
+(ROOT / "judging/leaderboard.md").write_text(
+    "# Leaderboard (preliminary)\n\n"
     "Five judges, one run each, using the research-based prompt. The stories were not shuffled per judge, and the second run "
     "for stability has not been done, so treat this as a first result.\n\n"
     "Ranked by median counted rank. Each judge's own story is left out and its ranks are recounted. Ties on the median go to the "
     f"mean rank. Average agreement between judges (Pearson on ranks, pairwise): {agree:.2f}.\n\n"
-    + table + "\n\n[Back to the next-run README](README.md)\n", encoding="utf-8")
+    + table + "\n\n[Back to the judging README](README.md)\n", encoding="utf-8")
 root_table = table.replace("](../stories/", "](stories/")
 readme = ROOT / "README.md"
 text = readme.read_text(encoding="utf-8")
@@ -75,14 +75,14 @@ assert text.count("<!-- leaderboard:start -->") == 1 and text.count("<!-- leader
 text = re.sub(r"<!-- leaderboard:start -->.*?<!-- leaderboard:end -->",
               lambda m: "<!-- leaderboard:start -->\n" + root_table + "\n<!-- leaderboard:end -->", text, flags=re.S)
 readme.write_text(text, encoding="utf-8")
-with (ROOT / "next-run/leaderboard.csv").open("w", encoding="utf-8", newline="") as f:
+with (ROOT / "judging/leaderboard.csv").open("w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
     w.writerow(["rank", "code", "model", "median_rank", "mean_rank", "min_rank", "max_rank", "judges", "brief_pass", "enjoyment_avg"] + names)
     for s in stories:
         w.writerow([s["rank"], s["code"], s["model"], fmt(s["median"]), f"{s['mean']:.2f}", s["lo"], s["hi"], s["n"], s["pass"], f"{s['enjoy']:.2f}"]
                    + [data[j][s["code"]]["counted"] if s["code"] in data[j] else "" for j in names])
 # Every score in one long-format file: one row per judge, story and category.
-with (ROOT / "next-run/scores.csv").open("w", encoding="utf-8", newline="") as f:
+with (ROOT / "judging/scores.csv").open("w", encoding="utf-8", newline="") as f:
     w = csv.writer(f)
     w.writerow(["judge", "story_code", "model", "category", "score"])
     for judge in JUDGES:

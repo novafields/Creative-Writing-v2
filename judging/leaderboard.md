@@ -1,4 +1,4 @@
-# Next-run leaderboard (preliminary)
+# Leaderboard (preliminary)
 
 Five judges, one run each, using the research-based prompt. The stories were not shuffled per judge, and the second run for stability has not been done, so treat this as a first result.
 
@@ -38,4 +38,4 @@ Ranked by median counted rank. Each judge's own story is left out and its ranks 
 | 30 | [Qwen 3.8 27B Trained (fiction craft skill)](../stories/qwen-3-8-27b-trained-fiction-craft-skill.txt) | OC3L | 29 | 25–30 | 5 | 1/5 | 1.8 |
 | 31 | [Hemmingway 1.5](../stories/hemmingway-1-5.txt) | 3HGA | 30 | 29–31 | 5 | 2/5 | 1.6 |
 
-[Back to the next-run README](README.md)
+[Back to the judging README](README.md)

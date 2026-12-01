@@ -1,4 +1,4 @@
-# Next-run judgments
+# Judgments
 
 Each judge's ranking and notes for the research-based prompt, as submitted.
 
@@ -42,4 +42,4 @@ Each judge's ranking and notes for the research-based prompt, as submitted.
 
 ## Grok 4.7
 
-Not used in the next run.
+Not used as a judge.

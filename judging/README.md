@@ -1,6 +1,6 @@
-# Next run: research-based reader rubric (draft)
+# Judging: research-based reader rubric
 
-This is a draft for the next round of judging. It doesn't change the current leaderboard, which used [the version 2 prompt](../judge_prompt.txt).
+This is the rubric and protocol used for the current leaderboard. The previous prompt is kept in [archive/](../archive/previous_judge_prompt.txt).
 
 ## What each score is based on
 
