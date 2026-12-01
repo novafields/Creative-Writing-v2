@@ -21,3 +21,10 @@ Each judge's ranking and notes for the research-based prompt, as submitted.
 - `muse_spark_1_3_raw.csv`, `muse_spark_1_3_notes.md`. All 31 codes present, ranks 1 to 31 unique, scores within 1 to 7, brief flags PASS or FAIL.
 - No own story in the set, so no rows are dropped.
 - Quotes: 81 quoted passages checked with quote marks ignored; all 81 match the story text.
+
+## Gemini Hydrogen
+
+- `gemini_hydrogen_raw.csv`, `gemini_hydrogen_raw_notes.md` (as submitted, STORY-block format) and `gemini_hydrogen_notes.md` (converted to the one-line format the other judges use). All 31 codes present, ranks 1 to 31 unique, scores within 1 to 7, brief flags PASS or FAIL.
+- No own story in the set, so no rows are dropped.
+- Quotes: 76 quoted passages checked with quote marks and apostrophes ignored; all 76 match the story text.
+- Weak evidence: for CSCE, 7GRG and C4P6 the Surprise line repeats the Absorbed quote, and for 3HGA the Surprise line repeats the Skim line. Those Surprise scores have less support in the notes.
