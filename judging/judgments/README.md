@@ -49,3 +49,9 @@ Not used as a judge.
 - `glm_5_3_run2_raw.csv`, `glm_5_3_run2_notes.md`: GLM 5.3's second run, using the 32-story set (including S0YJ). The leaderboard still uses its first run (`glm_5_3_raw.csv`), so this run is only used to check stability.
 - Its own story, V2QP, is ranked 8th and is dropped from the counts, as in the first run.
 - Quotes: 91 quoted passages checked. Four don't match exactly. D4DR and 3HGA are close, with small punctuation or phrase changes. OC3L's skim line is a composite of two sentences with some words changed. G4O1's skim line changes "Dale" to "He".
+
+## Gemini Hydrogen, second run
+
+- `gemini_hydrogen_run2_raw.csv`, `gemini_hydrogen_run2_notes.md`: the second run on the 32-story set, including S0YJ. The leaderboard still uses the first run (`gemini_hydrogen_raw.csv`).
+- No own story in the set, so no rows are dropped.
+- Quotes: 72 quoted passages checked, all 72 match the story text, with quote marks and apostrophes ignored.
