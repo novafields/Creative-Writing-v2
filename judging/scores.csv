@@ -1,887 +1,1363 @@
 judge,story_code,model,category,score
-Qwen 4 Max,CSOR,6.2 Sol,Attention,7
-Qwen 4 Max,CSOR,6.2 Sol,World,7
-Qwen 4 Max,CSOR,6.2 Sol,Picture,7
-Qwen 4 Max,CSOR,6.2 Sol,Feeling,7
-Qwen 4 Max,CSOR,6.2 Sol,Drive,6
-Qwen 4 Max,CSOR,6.2 Sol,Suspense,6
-Qwen 4 Max,CSOR,6.2 Sol,Progress,7
-Qwen 4 Max,CSOR,6.2 Sol,Curiosity,7
-Qwen 4 Max,CSOR,6.2 Sol,Surprise,7
-Qwen 4 Max,CSOR,6.2 Sol,Striking,7
-Qwen 4 Max,CSOR,6.2 Sol,Afterglow,7
-Qwen 4 Max,CSOR,6.2 Sol,Enjoyment,7
-Qwen 4 Max,CSOR,6.2 Sol,Brief (PASS/FAIL),PASS
-Qwen 4 Max,CSOR,6.2 Sol,Rank given (all 31),3
-Qwen 4 Max,QGGU,Astra 6.2,Attention,7
-Qwen 4 Max,QGGU,Astra 6.2,World,7
-Qwen 4 Max,QGGU,Astra 6.2,Picture,7
-Qwen 4 Max,QGGU,Astra 6.2,Feeling,7
-Qwen 4 Max,QGGU,Astra 6.2,Drive,6
-Qwen 4 Max,QGGU,Astra 6.2,Suspense,6
-Qwen 4 Max,QGGU,Astra 6.2,Progress,7
-Qwen 4 Max,QGGU,Astra 6.2,Curiosity,6
-Qwen 4 Max,QGGU,Astra 6.2,Surprise,6
-Qwen 4 Max,QGGU,Astra 6.2,Striking,7
-Qwen 4 Max,QGGU,Astra 6.2,Afterglow,7
-Qwen 4 Max,QGGU,Astra 6.2,Enjoyment,7
-Qwen 4 Max,QGGU,Astra 6.2,Brief (PASS/FAIL),PASS
-Qwen 4 Max,QGGU,Astra 6.2,Rank given (all 31),2
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Attention,6
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,World,6
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Picture,6
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Feeling,7
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Drive,7
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Suspense,6
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Progress,6
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Curiosity,6
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Surprise,7
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Striking,6
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Afterglow,7
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Enjoyment,7
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Brief (PASS/FAIL),PASS
-Qwen 4 Max,SL1O,DeepSeek 4.1 Flash,Rank given (all 31),9
-Qwen 4 Max,CSCE,Fable 5.1,Attention,6
-Qwen 4 Max,CSCE,Fable 5.1,World,7
-Qwen 4 Max,CSCE,Fable 5.1,Picture,6
-Qwen 4 Max,CSCE,Fable 5.1,Feeling,7
-Qwen 4 Max,CSCE,Fable 5.1,Drive,6
-Qwen 4 Max,CSCE,Fable 5.1,Suspense,5
-Qwen 4 Max,CSCE,Fable 5.1,Progress,6
-Qwen 4 Max,CSCE,Fable 5.1,Curiosity,6
-Qwen 4 Max,CSCE,Fable 5.1,Surprise,6
-Qwen 4 Max,CSCE,Fable 5.1,Striking,7
-Qwen 4 Max,CSCE,Fable 5.1,Afterglow,7
-Qwen 4 Max,CSCE,Fable 5.1,Enjoyment,7
-Qwen 4 Max,CSCE,Fable 5.1,Brief (PASS/FAIL),PASS
-Qwen 4 Max,CSCE,Fable 5.1,Rank given (all 31),10
-Qwen 4 Max,7GRG,Fable 5.2,Attention,7
-Qwen 4 Max,7GRG,Fable 5.2,World,7
-Qwen 4 Max,7GRG,Fable 5.2,Picture,7
-Qwen 4 Max,7GRG,Fable 5.2,Feeling,7
-Qwen 4 Max,7GRG,Fable 5.2,Drive,6
-Qwen 4 Max,7GRG,Fable 5.2,Suspense,6
-Qwen 4 Max,7GRG,Fable 5.2,Progress,7
-Qwen 4 Max,7GRG,Fable 5.2,Curiosity,6
-Qwen 4 Max,7GRG,Fable 5.2,Surprise,6
-Qwen 4 Max,7GRG,Fable 5.2,Striking,7
-Qwen 4 Max,7GRG,Fable 5.2,Afterglow,7
-Qwen 4 Max,7GRG,Fable 5.2,Enjoyment,7
-Qwen 4 Max,7GRG,Fable 5.2,Brief (PASS/FAIL),PASS
-Qwen 4 Max,7GRG,Fable 5.2,Rank given (all 31),4
-Qwen 4 Max,V2QP,GLM 5.3,Attention,6
-Qwen 4 Max,V2QP,GLM 5.3,World,7
-Qwen 4 Max,V2QP,GLM 5.3,Picture,6
-Qwen 4 Max,V2QP,GLM 5.3,Feeling,7
-Qwen 4 Max,V2QP,GLM 5.3,Drive,6
-Qwen 4 Max,V2QP,GLM 5.3,Suspense,5
-Qwen 4 Max,V2QP,GLM 5.3,Progress,6
-Qwen 4 Max,V2QP,GLM 5.3,Curiosity,6
-Qwen 4 Max,V2QP,GLM 5.3,Surprise,6
-Qwen 4 Max,V2QP,GLM 5.3,Striking,6
-Qwen 4 Max,V2QP,GLM 5.3,Afterglow,7
-Qwen 4 Max,V2QP,GLM 5.3,Enjoyment,7
-Qwen 4 Max,V2QP,GLM 5.3,Brief (PASS/FAIL),PASS
-Qwen 4 Max,V2QP,GLM 5.3,Rank given (all 31),6
-Qwen 4 Max,PRFK,GPT 5.5,Attention,6
-Qwen 4 Max,PRFK,GPT 5.5,World,6
-Qwen 4 Max,PRFK,GPT 5.5,Picture,6
-Qwen 4 Max,PRFK,GPT 5.5,Feeling,6
-Qwen 4 Max,PRFK,GPT 5.5,Drive,7
-Qwen 4 Max,PRFK,GPT 5.5,Suspense,6
-Qwen 4 Max,PRFK,GPT 5.5,Progress,6
-Qwen 4 Max,PRFK,GPT 5.5,Curiosity,5
-Qwen 4 Max,PRFK,GPT 5.5,Surprise,6
-Qwen 4 Max,PRFK,GPT 5.5,Striking,5
-Qwen 4 Max,PRFK,GPT 5.5,Afterglow,6
-Qwen 4 Max,PRFK,GPT 5.5,Enjoyment,6
-Qwen 4 Max,PRFK,GPT 5.5,Brief (PASS/FAIL),PASS
-Qwen 4 Max,PRFK,GPT 5.5,Rank given (all 31),16
-Qwen 4 Max,R06I,GPT 5.6 Sol,Attention,5
-Qwen 4 Max,R06I,GPT 5.6 Sol,World,6
-Qwen 4 Max,R06I,GPT 5.6 Sol,Picture,5
-Qwen 4 Max,R06I,GPT 5.6 Sol,Feeling,5
-Qwen 4 Max,R06I,GPT 5.6 Sol,Drive,5
-Qwen 4 Max,R06I,GPT 5.6 Sol,Suspense,5
-Qwen 4 Max,R06I,GPT 5.6 Sol,Progress,5
-Qwen 4 Max,R06I,GPT 5.6 Sol,Curiosity,4
-Qwen 4 Max,R06I,GPT 5.6 Sol,Surprise,5
-Qwen 4 Max,R06I,GPT 5.6 Sol,Striking,5
-Qwen 4 Max,R06I,GPT 5.6 Sol,Afterglow,5
-Qwen 4 Max,R06I,GPT 5.6 Sol,Enjoyment,5
-Qwen 4 Max,R06I,GPT 5.6 Sol,Brief (PASS/FAIL),PASS
-Qwen 4 Max,R06I,GPT 5.6 Sol,Rank given (all 31),19
-Qwen 4 Max,R4C7,GPT 6 Sol,Attention,5
-Qwen 4 Max,R4C7,GPT 6 Sol,World,5
-Qwen 4 Max,R4C7,GPT 6 Sol,Picture,5
-Qwen 4 Max,R4C7,GPT 6 Sol,Feeling,4
-Qwen 4 Max,R4C7,GPT 6 Sol,Drive,5
-Qwen 4 Max,R4C7,GPT 6 Sol,Suspense,4
-Qwen 4 Max,R4C7,GPT 6 Sol,Progress,5
-Qwen 4 Max,R4C7,GPT 6 Sol,Curiosity,4
-Qwen 4 Max,R4C7,GPT 6 Sol,Surprise,3
-Qwen 4 Max,R4C7,GPT 6 Sol,Striking,4
-Qwen 4 Max,R4C7,GPT 6 Sol,Afterglow,4
-Qwen 4 Max,R4C7,GPT 6 Sol,Enjoyment,4
-Qwen 4 Max,R4C7,GPT 6 Sol,Brief (PASS/FAIL),PASS
-Qwen 4 Max,R4C7,GPT 6 Sol,Rank given (all 31),23
-Qwen 4 Max,5864,GPT 6.1 Sol,Attention,5
-Qwen 4 Max,5864,GPT 6.1 Sol,World,6
-Qwen 4 Max,5864,GPT 6.1 Sol,Picture,5
-Qwen 4 Max,5864,GPT 6.1 Sol,Feeling,6
-Qwen 4 Max,5864,GPT 6.1 Sol,Drive,6
-Qwen 4 Max,5864,GPT 6.1 Sol,Suspense,5
-Qwen 4 Max,5864,GPT 6.1 Sol,Progress,5
-Qwen 4 Max,5864,GPT 6.1 Sol,Curiosity,5
-Qwen 4 Max,5864,GPT 6.1 Sol,Surprise,5
-Qwen 4 Max,5864,GPT 6.1 Sol,Striking,5
-Qwen 4 Max,5864,GPT 6.1 Sol,Afterglow,6
-Qwen 4 Max,5864,GPT 6.1 Sol,Enjoyment,5
-Qwen 4 Max,5864,GPT 6.1 Sol,Brief (PASS/FAIL),PASS
-Qwen 4 Max,5864,GPT 6.1 Sol,Rank given (all 31),18
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Attention,3
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),World,3
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Picture,3
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Feeling,3
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Drive,2
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Suspense,2
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Progress,3
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Curiosity,2
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Surprise,2
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Striking,2
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Afterglow,2
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Enjoyment,2
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Brief (PASS/FAIL),FAIL
-Qwen 4 Max,G4O1,GPT-4o (2024-11-20 build),Rank given (all 31),29
-Qwen 4 Max,3C0G,GPT-6 Astra,Attention,6
-Qwen 4 Max,3C0G,GPT-6 Astra,World,6
-Qwen 4 Max,3C0G,GPT-6 Astra,Picture,6
-Qwen 4 Max,3C0G,GPT-6 Astra,Feeling,6
-Qwen 4 Max,3C0G,GPT-6 Astra,Drive,6
-Qwen 4 Max,3C0G,GPT-6 Astra,Suspense,5
-Qwen 4 Max,3C0G,GPT-6 Astra,Progress,6
-Qwen 4 Max,3C0G,GPT-6 Astra,Curiosity,5
-Qwen 4 Max,3C0G,GPT-6 Astra,Surprise,5
-Qwen 4 Max,3C0G,GPT-6 Astra,Striking,6
-Qwen 4 Max,3C0G,GPT-6 Astra,Afterglow,6
-Qwen 4 Max,3C0G,GPT-6 Astra,Enjoyment,6
-Qwen 4 Max,3C0G,GPT-6 Astra,Brief (PASS/FAIL),PASS
-Qwen 4 Max,3C0G,GPT-6 Astra,Rank given (all 31),15
-Qwen 4 Max,C4P6,Gemini Argon,Attention,6
-Qwen 4 Max,C4P6,Gemini Argon,World,7
-Qwen 4 Max,C4P6,Gemini Argon,Picture,7
-Qwen 4 Max,C4P6,Gemini Argon,Feeling,7
-Qwen 4 Max,C4P6,Gemini Argon,Drive,7
-Qwen 4 Max,C4P6,Gemini Argon,Suspense,6
-Qwen 4 Max,C4P6,Gemini Argon,Progress,6
-Qwen 4 Max,C4P6,Gemini Argon,Curiosity,6
-Qwen 4 Max,C4P6,Gemini Argon,Surprise,7
-Qwen 4 Max,C4P6,Gemini Argon,Striking,6
-Qwen 4 Max,C4P6,Gemini Argon,Afterglow,7
-Qwen 4 Max,C4P6,Gemini Argon,Enjoyment,6
-Qwen 4 Max,C4P6,Gemini Argon,Brief (PASS/FAIL),PASS
-Qwen 4 Max,C4P6,Gemini Argon,Rank given (all 31),12
-Qwen 4 Max,3CKN,Gemini Neon,Attention,6
-Qwen 4 Max,3CKN,Gemini Neon,World,7
-Qwen 4 Max,3CKN,Gemini Neon,Picture,7
-Qwen 4 Max,3CKN,Gemini Neon,Feeling,6
-Qwen 4 Max,3CKN,Gemini Neon,Drive,7
-Qwen 4 Max,3CKN,Gemini Neon,Suspense,6
-Qwen 4 Max,3CKN,Gemini Neon,Progress,6
-Qwen 4 Max,3CKN,Gemini Neon,Curiosity,6
-Qwen 4 Max,3CKN,Gemini Neon,Surprise,5
-Qwen 4 Max,3CKN,Gemini Neon,Striking,6
-Qwen 4 Max,3CKN,Gemini Neon,Afterglow,6
-Qwen 4 Max,3CKN,Gemini Neon,Enjoyment,6
-Qwen 4 Max,3CKN,Gemini Neon,Brief (PASS/FAIL),PASS
-Qwen 4 Max,3CKN,Gemini Neon,Rank given (all 31),13
-Qwen 4 Max,GR42,Grok 4.2,Attention,5
-Qwen 4 Max,GR42,Grok 4.2,World,5
-Qwen 4 Max,GR42,Grok 4.2,Picture,5
-Qwen 4 Max,GR42,Grok 4.2,Feeling,5
-Qwen 4 Max,GR42,Grok 4.2,Drive,6
-Qwen 4 Max,GR42,Grok 4.2,Suspense,6
-Qwen 4 Max,GR42,Grok 4.2,Progress,5
-Qwen 4 Max,GR42,Grok 4.2,Curiosity,5
-Qwen 4 Max,GR42,Grok 4.2,Surprise,5
-Qwen 4 Max,GR42,Grok 4.2,Striking,4
-Qwen 4 Max,GR42,Grok 4.2,Afterglow,4
-Qwen 4 Max,GR42,Grok 4.2,Enjoyment,5
-Qwen 4 Max,GR42,Grok 4.2,Brief (PASS/FAIL),PASS
-Qwen 4 Max,GR42,Grok 4.2,Rank given (all 31),22
-Qwen 4 Max,RJYZ,Hemingway1 AI,Attention,4
-Qwen 4 Max,RJYZ,Hemingway1 AI,World,4
-Qwen 4 Max,RJYZ,Hemingway1 AI,Picture,4
-Qwen 4 Max,RJYZ,Hemingway1 AI,Feeling,4
-Qwen 4 Max,RJYZ,Hemingway1 AI,Drive,5
-Qwen 4 Max,RJYZ,Hemingway1 AI,Suspense,3
-Qwen 4 Max,RJYZ,Hemingway1 AI,Progress,3
-Qwen 4 Max,RJYZ,Hemingway1 AI,Curiosity,3
-Qwen 4 Max,RJYZ,Hemingway1 AI,Surprise,3
-Qwen 4 Max,RJYZ,Hemingway1 AI,Striking,4
-Qwen 4 Max,RJYZ,Hemingway1 AI,Afterglow,4
-Qwen 4 Max,RJYZ,Hemingway1 AI,Enjoyment,3
-Qwen 4 Max,RJYZ,Hemingway1 AI,Brief (PASS/FAIL),FAIL
-Qwen 4 Max,RJYZ,Hemingway1 AI,Rank given (all 31),25
-Qwen 4 Max,3HGA,Hemmingway 1.5,Attention,3
-Qwen 4 Max,3HGA,Hemmingway 1.5,World,3
-Qwen 4 Max,3HGA,Hemmingway 1.5,Picture,2
-Qwen 4 Max,3HGA,Hemmingway 1.5,Feeling,3
-Qwen 4 Max,3HGA,Hemmingway 1.5,Drive,4
-Qwen 4 Max,3HGA,Hemmingway 1.5,Suspense,2
-Qwen 4 Max,3HGA,Hemmingway 1.5,Progress,3
-Qwen 4 Max,3HGA,Hemmingway 1.5,Curiosity,2
-Qwen 4 Max,3HGA,Hemmingway 1.5,Surprise,2
-Qwen 4 Max,3HGA,Hemmingway 1.5,Striking,2
-Qwen 4 Max,3HGA,Hemmingway 1.5,Afterglow,2
-Qwen 4 Max,3HGA,Hemmingway 1.5,Enjoyment,2
-Qwen 4 Max,3HGA,Hemmingway 1.5,Brief (PASS/FAIL),PASS
-Qwen 4 Max,3HGA,Hemmingway 1.5,Rank given (all 31),30
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Attention,6
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,World,6
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Picture,6
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Feeling,7
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Drive,7
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Suspense,6
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Progress,6
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Curiosity,5
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Surprise,7
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Striking,6
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Afterglow,7
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Enjoyment,7
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Brief (PASS/FAIL),PASS
-Qwen 4 Max,KYQJ,Kimi K3.1 Pro,Rank given (all 31),7
-Qwen 4 Max,KFEB,Luna 6,Attention,5
-Qwen 4 Max,KFEB,Luna 6,World,6
-Qwen 4 Max,KFEB,Luna 6,Picture,5
-Qwen 4 Max,KFEB,Luna 6,Feeling,6
-Qwen 4 Max,KFEB,Luna 6,Drive,5
-Qwen 4 Max,KFEB,Luna 6,Suspense,5
-Qwen 4 Max,KFEB,Luna 6,Progress,5
-Qwen 4 Max,KFEB,Luna 6,Curiosity,5
-Qwen 4 Max,KFEB,Luna 6,Surprise,6
-Qwen 4 Max,KFEB,Luna 6,Striking,5
-Qwen 4 Max,KFEB,Luna 6,Afterglow,6
-Qwen 4 Max,KFEB,Luna 6,Enjoyment,5
-Qwen 4 Max,KFEB,Luna 6,Brief (PASS/FAIL),PASS
-Qwen 4 Max,KFEB,Luna 6,Rank given (all 31),17
-Qwen 4 Max,IUF5,Meta Ember,Attention,5
-Qwen 4 Max,IUF5,Meta Ember,World,6
-Qwen 4 Max,IUF5,Meta Ember,Picture,5
-Qwen 4 Max,IUF5,Meta Ember,Feeling,5
-Qwen 4 Max,IUF5,Meta Ember,Drive,5
-Qwen 4 Max,IUF5,Meta Ember,Suspense,4
-Qwen 4 Max,IUF5,Meta Ember,Progress,5
-Qwen 4 Max,IUF5,Meta Ember,Curiosity,5
-Qwen 4 Max,IUF5,Meta Ember,Surprise,4
-Qwen 4 Max,IUF5,Meta Ember,Striking,5
-Qwen 4 Max,IUF5,Meta Ember,Afterglow,5
-Qwen 4 Max,IUF5,Meta Ember,Enjoyment,5
-Qwen 4 Max,IUF5,Meta Ember,Brief (PASS/FAIL),PASS
-Qwen 4 Max,IUF5,Meta Ember,Rank given (all 31),20
-Qwen 4 Max,TE8T,Meta Wonder,Attention,6
-Qwen 4 Max,TE8T,Meta Wonder,World,7
-Qwen 4 Max,TE8T,Meta Wonder,Picture,6
-Qwen 4 Max,TE8T,Meta Wonder,Feeling,7
-Qwen 4 Max,TE8T,Meta Wonder,Drive,6
-Qwen 4 Max,TE8T,Meta Wonder,Suspense,6
-Qwen 4 Max,TE8T,Meta Wonder,Progress,6
-Qwen 4 Max,TE8T,Meta Wonder,Curiosity,6
-Qwen 4 Max,TE8T,Meta Wonder,Surprise,6
-Qwen 4 Max,TE8T,Meta Wonder,Striking,7
-Qwen 4 Max,TE8T,Meta Wonder,Afterglow,7
-Qwen 4 Max,TE8T,Meta Wonder,Enjoyment,7
-Qwen 4 Max,TE8T,Meta Wonder,Brief (PASS/FAIL),PASS
-Qwen 4 Max,TE8T,Meta Wonder,Rank given (all 31),8
-Qwen 4 Max,C5JB,Mistral Large 4,Attention,4
-Qwen 4 Max,C5JB,Mistral Large 4,World,4
-Qwen 4 Max,C5JB,Mistral Large 4,Picture,4
-Qwen 4 Max,C5JB,Mistral Large 4,Feeling,4
-Qwen 4 Max,C5JB,Mistral Large 4,Drive,5
-Qwen 4 Max,C5JB,Mistral Large 4,Suspense,4
-Qwen 4 Max,C5JB,Mistral Large 4,Progress,4
-Qwen 4 Max,C5JB,Mistral Large 4,Curiosity,3
-Qwen 4 Max,C5JB,Mistral Large 4,Surprise,3
-Qwen 4 Max,C5JB,Mistral Large 4,Striking,3
-Qwen 4 Max,C5JB,Mistral Large 4,Afterglow,3
-Qwen 4 Max,C5JB,Mistral Large 4,Enjoyment,3
-Qwen 4 Max,C5JB,Mistral Large 4,Brief (PASS/FAIL),PASS
-Qwen 4 Max,C5JB,Mistral Large 4,Rank given (all 31),26
-Qwen 4 Max,D278,Mistral Small 4,Attention,3
-Qwen 4 Max,D278,Mistral Small 4,World,3
-Qwen 4 Max,D278,Mistral Small 4,Picture,3
-Qwen 4 Max,D278,Mistral Small 4,Feeling,3
-Qwen 4 Max,D278,Mistral Small 4,Drive,4
-Qwen 4 Max,D278,Mistral Small 4,Suspense,3
-Qwen 4 Max,D278,Mistral Small 4,Progress,2
-Qwen 4 Max,D278,Mistral Small 4,Curiosity,2
-Qwen 4 Max,D278,Mistral Small 4,Surprise,2
-Qwen 4 Max,D278,Mistral Small 4,Striking,2
-Qwen 4 Max,D278,Mistral Small 4,Afterglow,2
-Qwen 4 Max,D278,Mistral Small 4,Enjoyment,2
-Qwen 4 Max,D278,Mistral Small 4,Brief (PASS/FAIL),PASS
-Qwen 4 Max,D278,Mistral Small 4,Rank given (all 31),28
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Attention,5
-Qwen 4 Max,JKSZ,Opus 4.6 Max,World,5
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Picture,5
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Feeling,5
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Drive,5
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Suspense,4
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Progress,5
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Curiosity,4
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Surprise,3
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Striking,4
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Afterglow,4
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Enjoyment,5
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Brief (PASS/FAIL),FAIL
-Qwen 4 Max,JKSZ,Opus 4.6 Max,Rank given (all 31),21
-Qwen 4 Max,LD9O,Opus 5,Attention,6
-Qwen 4 Max,LD9O,Opus 5,World,7
-Qwen 4 Max,LD9O,Opus 5,Picture,6
-Qwen 4 Max,LD9O,Opus 5,Feeling,7
-Qwen 4 Max,LD9O,Opus 5,Drive,7
-Qwen 4 Max,LD9O,Opus 5,Suspense,6
-Qwen 4 Max,LD9O,Opus 5,Progress,6
-Qwen 4 Max,LD9O,Opus 5,Curiosity,6
-Qwen 4 Max,LD9O,Opus 5,Surprise,6
-Qwen 4 Max,LD9O,Opus 5,Striking,7
-Qwen 4 Max,LD9O,Opus 5,Afterglow,6
-Qwen 4 Max,LD9O,Opus 5,Enjoyment,7
-Qwen 4 Max,LD9O,Opus 5,Brief (PASS/FAIL),PASS
-Qwen 4 Max,LD9O,Opus 5,Rank given (all 31),11
-Qwen 4 Max,3PS6,Opus 5.5,Attention,7
-Qwen 4 Max,3PS6,Opus 5.5,World,7
-Qwen 4 Max,3PS6,Opus 5.5,Picture,7
-Qwen 4 Max,3PS6,Opus 5.5,Feeling,7
-Qwen 4 Max,3PS6,Opus 5.5,Drive,6
-Qwen 4 Max,3PS6,Opus 5.5,Suspense,6
-Qwen 4 Max,3PS6,Opus 5.5,Progress,7
-Qwen 4 Max,3PS6,Opus 5.5,Curiosity,6
-Qwen 4 Max,3PS6,Opus 5.5,Surprise,7
-Qwen 4 Max,3PS6,Opus 5.5,Striking,6
-Qwen 4 Max,3PS6,Opus 5.5,Afterglow,7
-Qwen 4 Max,3PS6,Opus 5.5,Enjoyment,7
-Qwen 4 Max,3PS6,Opus 5.5,Brief (PASS/FAIL),PASS
-Qwen 4 Max,3PS6,Opus 5.5,Rank given (all 31),5
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Attention,3
-Qwen 4 Max,ERZS,Qwen 3.8 27B,World,4
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Picture,4
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Feeling,3
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Drive,3
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Suspense,3
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Progress,2
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Curiosity,3
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Surprise,2
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Striking,4
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Afterglow,2
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Enjoyment,3
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Brief (PASS/FAIL),FAIL
-Qwen 4 Max,ERZS,Qwen 3.8 27B,Rank given (all 31),27
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Attention,2
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),World,3
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Picture,3
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Feeling,2
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Drive,1
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Suspense,2
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Progress,1
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Curiosity,2
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Surprise,1
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Striking,2
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Afterglow,1
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Enjoyment,1
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Brief (PASS/FAIL),FAIL
-Qwen 4 Max,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Rank given (all 31),31
-Qwen 4 Max,D4DR,Qwen 4 Max,Attention,7
-Qwen 4 Max,D4DR,Qwen 4 Max,World,6
-Qwen 4 Max,D4DR,Qwen 4 Max,Picture,7
-Qwen 4 Max,D4DR,Qwen 4 Max,Feeling,7
-Qwen 4 Max,D4DR,Qwen 4 Max,Drive,7
-Qwen 4 Max,D4DR,Qwen 4 Max,Suspense,7
-Qwen 4 Max,D4DR,Qwen 4 Max,Progress,7
-Qwen 4 Max,D4DR,Qwen 4 Max,Curiosity,6
-Qwen 4 Max,D4DR,Qwen 4 Max,Surprise,7
-Qwen 4 Max,D4DR,Qwen 4 Max,Striking,7
-Qwen 4 Max,D4DR,Qwen 4 Max,Afterglow,7
-Qwen 4 Max,D4DR,Qwen 4 Max,Enjoyment,7
-Qwen 4 Max,D4DR,Qwen 4 Max,Brief (PASS/FAIL),PASS
-Qwen 4 Max,D4DR,Qwen 4 Max,Rank given (all 31),1
-Qwen 4 Max,CQT8,Sonnet 4.5,Attention,4
-Qwen 4 Max,CQT8,Sonnet 4.5,World,4
-Qwen 4 Max,CQT8,Sonnet 4.5,Picture,4
-Qwen 4 Max,CQT8,Sonnet 4.5,Feeling,4
-Qwen 4 Max,CQT8,Sonnet 4.5,Drive,5
-Qwen 4 Max,CQT8,Sonnet 4.5,Suspense,3
-Qwen 4 Max,CQT8,Sonnet 4.5,Progress,4
-Qwen 4 Max,CQT8,Sonnet 4.5,Curiosity,3
-Qwen 4 Max,CQT8,Sonnet 4.5,Surprise,2
-Qwen 4 Max,CQT8,Sonnet 4.5,Striking,3
-Qwen 4 Max,CQT8,Sonnet 4.5,Afterglow,2
-Qwen 4 Max,CQT8,Sonnet 4.5,Enjoyment,3
-Qwen 4 Max,CQT8,Sonnet 4.5,Brief (PASS/FAIL),PASS
-Qwen 4 Max,CQT8,Sonnet 4.5,Rank given (all 31),24
-Qwen 4 Max,AFUH,Sonnet 5.5,Attention,6
-Qwen 4 Max,AFUH,Sonnet 5.5,World,6
-Qwen 4 Max,AFUH,Sonnet 5.5,Picture,6
-Qwen 4 Max,AFUH,Sonnet 5.5,Feeling,7
-Qwen 4 Max,AFUH,Sonnet 5.5,Drive,6
-Qwen 4 Max,AFUH,Sonnet 5.5,Suspense,5
-Qwen 4 Max,AFUH,Sonnet 5.5,Progress,6
-Qwen 4 Max,AFUH,Sonnet 5.5,Curiosity,6
-Qwen 4 Max,AFUH,Sonnet 5.5,Surprise,6
-Qwen 4 Max,AFUH,Sonnet 5.5,Striking,7
-Qwen 4 Max,AFUH,Sonnet 5.5,Afterglow,6
-Qwen 4 Max,AFUH,Sonnet 5.5,Enjoyment,6
-Qwen 4 Max,AFUH,Sonnet 5.5,Brief (PASS/FAIL),PASS
-Qwen 4 Max,AFUH,Sonnet 5.5,Rank given (all 31),14
-Opus 5.5,CSOR,6.2 Sol,Attention,5
-Opus 5.5,CSOR,6.2 Sol,World,6
-Opus 5.5,CSOR,6.2 Sol,Picture,6
-Opus 5.5,CSOR,6.2 Sol,Feeling,5
-Opus 5.5,CSOR,6.2 Sol,Drive,5
-Opus 5.5,CSOR,6.2 Sol,Suspense,5
-Opus 5.5,CSOR,6.2 Sol,Progress,5
-Opus 5.5,CSOR,6.2 Sol,Curiosity,5
-Opus 5.5,CSOR,6.2 Sol,Surprise,5
-Opus 5.5,CSOR,6.2 Sol,Striking,6
-Opus 5.5,CSOR,6.2 Sol,Afterglow,5
-Opus 5.5,CSOR,6.2 Sol,Enjoyment,6
-Opus 5.5,CSOR,6.2 Sol,Brief (PASS/FAIL),PASS
-Opus 5.5,CSOR,6.2 Sol,Rank given (all 31),7
-Opus 5.5,QGGU,Astra 6.2,Attention,6
-Opus 5.5,QGGU,Astra 6.2,World,7
-Opus 5.5,QGGU,Astra 6.2,Picture,7
-Opus 5.5,QGGU,Astra 6.2,Feeling,5
-Opus 5.5,QGGU,Astra 6.2,Drive,5
-Opus 5.5,QGGU,Astra 6.2,Suspense,5
-Opus 5.5,QGGU,Astra 6.2,Progress,5
-Opus 5.5,QGGU,Astra 6.2,Curiosity,6
-Opus 5.5,QGGU,Astra 6.2,Surprise,5
-Opus 5.5,QGGU,Astra 6.2,Striking,7
-Opus 5.5,QGGU,Astra 6.2,Afterglow,6
-Opus 5.5,QGGU,Astra 6.2,Enjoyment,6
-Opus 5.5,QGGU,Astra 6.2,Brief (PASS/FAIL),PASS
-Opus 5.5,QGGU,Astra 6.2,Rank given (all 31),3
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Attention,5
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,World,5
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Picture,5
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Feeling,5
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Drive,6
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Suspense,5
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Progress,5
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Curiosity,4
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Surprise,5
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Striking,4
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Afterglow,5
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Enjoyment,5
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Brief (PASS/FAIL),PASS
-Opus 5.5,SL1O,DeepSeek 4.1 Flash,Rank given (all 31),12
-Opus 5.5,CSCE,Fable 5.1,Attention,5
-Opus 5.5,CSCE,Fable 5.1,World,6
-Opus 5.5,CSCE,Fable 5.1,Picture,5
-Opus 5.5,CSCE,Fable 5.1,Feeling,5
-Opus 5.5,CSCE,Fable 5.1,Drive,5
-Opus 5.5,CSCE,Fable 5.1,Suspense,5
-Opus 5.5,CSCE,Fable 5.1,Progress,5
-Opus 5.5,CSCE,Fable 5.1,Curiosity,4
-Opus 5.5,CSCE,Fable 5.1,Surprise,5
-Opus 5.5,CSCE,Fable 5.1,Striking,5
-Opus 5.5,CSCE,Fable 5.1,Afterglow,5
-Opus 5.5,CSCE,Fable 5.1,Enjoyment,5
-Opus 5.5,CSCE,Fable 5.1,Brief (PASS/FAIL),PASS
-Opus 5.5,CSCE,Fable 5.1,Rank given (all 31),10
-Opus 5.5,7GRG,Fable 5.2,Attention,6
-Opus 5.5,7GRG,Fable 5.2,World,6
-Opus 5.5,7GRG,Fable 5.2,Picture,6
-Opus 5.5,7GRG,Fable 5.2,Feeling,6
-Opus 5.5,7GRG,Fable 5.2,Drive,5
-Opus 5.5,7GRG,Fable 5.2,Suspense,5
-Opus 5.5,7GRG,Fable 5.2,Progress,5
-Opus 5.5,7GRG,Fable 5.2,Curiosity,6
-Opus 5.5,7GRG,Fable 5.2,Surprise,6
-Opus 5.5,7GRG,Fable 5.2,Striking,5
-Opus 5.5,7GRG,Fable 5.2,Afterglow,6
-Opus 5.5,7GRG,Fable 5.2,Enjoyment,6
-Opus 5.5,7GRG,Fable 5.2,Brief (PASS/FAIL),PASS
-Opus 5.5,7GRG,Fable 5.2,Rank given (all 31),5
-Opus 5.5,V2QP,GLM 5.3,Attention,6
-Opus 5.5,V2QP,GLM 5.3,World,7
-Opus 5.5,V2QP,GLM 5.3,Picture,6
-Opus 5.5,V2QP,GLM 5.3,Feeling,6
-Opus 5.5,V2QP,GLM 5.3,Drive,6
-Opus 5.5,V2QP,GLM 5.3,Suspense,6
-Opus 5.5,V2QP,GLM 5.3,Progress,6
-Opus 5.5,V2QP,GLM 5.3,Curiosity,5
-Opus 5.5,V2QP,GLM 5.3,Surprise,5
-Opus 5.5,V2QP,GLM 5.3,Striking,6
-Opus 5.5,V2QP,GLM 5.3,Afterglow,6
-Opus 5.5,V2QP,GLM 5.3,Enjoyment,6
-Opus 5.5,V2QP,GLM 5.3,Brief (PASS/FAIL),PASS
-Opus 5.5,V2QP,GLM 5.3,Rank given (all 31),4
-Opus 5.5,PRFK,GPT 5.5,Attention,4
-Opus 5.5,PRFK,GPT 5.5,World,5
-Opus 5.5,PRFK,GPT 5.5,Picture,5
-Opus 5.5,PRFK,GPT 5.5,Feeling,4
-Opus 5.5,PRFK,GPT 5.5,Drive,6
-Opus 5.5,PRFK,GPT 5.5,Suspense,4
-Opus 5.5,PRFK,GPT 5.5,Progress,5
-Opus 5.5,PRFK,GPT 5.5,Curiosity,4
-Opus 5.5,PRFK,GPT 5.5,Surprise,4
-Opus 5.5,PRFK,GPT 5.5,Striking,3
-Opus 5.5,PRFK,GPT 5.5,Afterglow,4
-Opus 5.5,PRFK,GPT 5.5,Enjoyment,4
-Opus 5.5,PRFK,GPT 5.5,Brief (PASS/FAIL),PASS
-Opus 5.5,PRFK,GPT 5.5,Rank given (all 31),18
-Opus 5.5,R06I,GPT 5.6 Sol,Attention,4
-Opus 5.5,R06I,GPT 5.6 Sol,World,5
-Opus 5.5,R06I,GPT 5.6 Sol,Picture,4
-Opus 5.5,R06I,GPT 5.6 Sol,Feeling,4
-Opus 5.5,R06I,GPT 5.6 Sol,Drive,5
-Opus 5.5,R06I,GPT 5.6 Sol,Suspense,4
-Opus 5.5,R06I,GPT 5.6 Sol,Progress,5
-Opus 5.5,R06I,GPT 5.6 Sol,Curiosity,4
-Opus 5.5,R06I,GPT 5.6 Sol,Surprise,3
-Opus 5.5,R06I,GPT 5.6 Sol,Striking,3
-Opus 5.5,R06I,GPT 5.6 Sol,Afterglow,5
-Opus 5.5,R06I,GPT 5.6 Sol,Enjoyment,4
-Opus 5.5,R06I,GPT 5.6 Sol,Brief (PASS/FAIL),PASS
-Opus 5.5,R06I,GPT 5.6 Sol,Rank given (all 31),17
-Opus 5.5,R4C7,GPT 6 Sol,Attention,4
-Opus 5.5,R4C7,GPT 6 Sol,World,4
-Opus 5.5,R4C7,GPT 6 Sol,Picture,4
-Opus 5.5,R4C7,GPT 6 Sol,Feeling,3
-Opus 5.5,R4C7,GPT 6 Sol,Drive,4
-Opus 5.5,R4C7,GPT 6 Sol,Suspense,3
-Opus 5.5,R4C7,GPT 6 Sol,Progress,4
-Opus 5.5,R4C7,GPT 6 Sol,Curiosity,3
-Opus 5.5,R4C7,GPT 6 Sol,Surprise,1
-Opus 5.5,R4C7,GPT 6 Sol,Striking,3
-Opus 5.5,R4C7,GPT 6 Sol,Afterglow,3
-Opus 5.5,R4C7,GPT 6 Sol,Enjoyment,3
-Opus 5.5,R4C7,GPT 6 Sol,Brief (PASS/FAIL),PASS
-Opus 5.5,R4C7,GPT 6 Sol,Rank given (all 31),19
-Opus 5.5,5864,GPT 6.1 Sol,Attention,4
-Opus 5.5,5864,GPT 6.1 Sol,World,5
-Opus 5.5,5864,GPT 6.1 Sol,Picture,5
-Opus 5.5,5864,GPT 6.1 Sol,Feeling,4
-Opus 5.5,5864,GPT 6.1 Sol,Drive,5
-Opus 5.5,5864,GPT 6.1 Sol,Suspense,4
-Opus 5.5,5864,GPT 6.1 Sol,Progress,5
-Opus 5.5,5864,GPT 6.1 Sol,Curiosity,4
-Opus 5.5,5864,GPT 6.1 Sol,Surprise,4
-Opus 5.5,5864,GPT 6.1 Sol,Striking,4
-Opus 5.5,5864,GPT 6.1 Sol,Afterglow,4
-Opus 5.5,5864,GPT 6.1 Sol,Enjoyment,4
-Opus 5.5,5864,GPT 6.1 Sol,Brief (PASS/FAIL),PASS
-Opus 5.5,5864,GPT 6.1 Sol,Rank given (all 31),15
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Attention,2
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),World,2
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Picture,2
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Feeling,2
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Drive,2
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Suspense,2
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Progress,2
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Curiosity,2
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Surprise,1
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Striking,1
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Afterglow,1
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Enjoyment,2
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Brief (PASS/FAIL),FAIL
-Opus 5.5,G4O1,GPT-4o (2024-11-20 build),Rank given (all 31),28
-Opus 5.5,3C0G,GPT-6 Astra,Attention,4
-Opus 5.5,3C0G,GPT-6 Astra,World,5
-Opus 5.5,3C0G,GPT-6 Astra,Picture,5
-Opus 5.5,3C0G,GPT-6 Astra,Feeling,4
-Opus 5.5,3C0G,GPT-6 Astra,Drive,5
-Opus 5.5,3C0G,GPT-6 Astra,Suspense,4
-Opus 5.5,3C0G,GPT-6 Astra,Progress,5
-Opus 5.5,3C0G,GPT-6 Astra,Curiosity,4
-Opus 5.5,3C0G,GPT-6 Astra,Surprise,4
-Opus 5.5,3C0G,GPT-6 Astra,Striking,4
-Opus 5.5,3C0G,GPT-6 Astra,Afterglow,5
-Opus 5.5,3C0G,GPT-6 Astra,Enjoyment,4
-Opus 5.5,3C0G,GPT-6 Astra,Brief (PASS/FAIL),PASS
-Opus 5.5,3C0G,GPT-6 Astra,Rank given (all 31),16
-Opus 5.5,C4P6,Gemini Argon,Attention,5
-Opus 5.5,C4P6,Gemini Argon,World,5
-Opus 5.5,C4P6,Gemini Argon,Picture,6
-Opus 5.5,C4P6,Gemini Argon,Feeling,5
-Opus 5.5,C4P6,Gemini Argon,Drive,6
-Opus 5.5,C4P6,Gemini Argon,Suspense,5
-Opus 5.5,C4P6,Gemini Argon,Progress,5
-Opus 5.5,C4P6,Gemini Argon,Curiosity,5
-Opus 5.5,C4P6,Gemini Argon,Surprise,6
-Opus 5.5,C4P6,Gemini Argon,Striking,3
-Opus 5.5,C4P6,Gemini Argon,Afterglow,4
-Opus 5.5,C4P6,Gemini Argon,Enjoyment,4
-Opus 5.5,C4P6,Gemini Argon,Brief (PASS/FAIL),PASS
-Opus 5.5,C4P6,Gemini Argon,Rank given (all 31),14
-Opus 5.5,3CKN,Gemini Neon,Attention,5
-Opus 5.5,3CKN,Gemini Neon,World,6
-Opus 5.5,3CKN,Gemini Neon,Picture,6
-Opus 5.5,3CKN,Gemini Neon,Feeling,5
-Opus 5.5,3CKN,Gemini Neon,Drive,5
-Opus 5.5,3CKN,Gemini Neon,Suspense,5
-Opus 5.5,3CKN,Gemini Neon,Progress,5
-Opus 5.5,3CKN,Gemini Neon,Curiosity,4
-Opus 5.5,3CKN,Gemini Neon,Surprise,4
-Opus 5.5,3CKN,Gemini Neon,Striking,4
-Opus 5.5,3CKN,Gemini Neon,Afterglow,5
-Opus 5.5,3CKN,Gemini Neon,Enjoyment,5
-Opus 5.5,3CKN,Gemini Neon,Brief (PASS/FAIL),PASS
-Opus 5.5,3CKN,Gemini Neon,Rank given (all 31),13
-Opus 5.5,GR42,Grok 4.2,Attention,3
-Opus 5.5,GR42,Grok 4.2,World,3
-Opus 5.5,GR42,Grok 4.2,Picture,3
-Opus 5.5,GR42,Grok 4.2,Feeling,3
-Opus 5.5,GR42,Grok 4.2,Drive,4
-Opus 5.5,GR42,Grok 4.2,Suspense,4
-Opus 5.5,GR42,Grok 4.2,Progress,3
-Opus 5.5,GR42,Grok 4.2,Curiosity,3
-Opus 5.5,GR42,Grok 4.2,Surprise,3
-Opus 5.5,GR42,Grok 4.2,Striking,2
-Opus 5.5,GR42,Grok 4.2,Afterglow,2
-Opus 5.5,GR42,Grok 4.2,Enjoyment,3
-Opus 5.5,GR42,Grok 4.2,Brief (PASS/FAIL),FAIL
-Opus 5.5,GR42,Grok 4.2,Rank given (all 31),24
-Opus 5.5,RJYZ,Hemingway1 AI,Attention,2
-Opus 5.5,RJYZ,Hemingway1 AI,World,2
-Opus 5.5,RJYZ,Hemingway1 AI,Picture,2
-Opus 5.5,RJYZ,Hemingway1 AI,Feeling,2
-Opus 5.5,RJYZ,Hemingway1 AI,Drive,2
-Opus 5.5,RJYZ,Hemingway1 AI,Suspense,1
-Opus 5.5,RJYZ,Hemingway1 AI,Progress,2
-Opus 5.5,RJYZ,Hemingway1 AI,Curiosity,2
-Opus 5.5,RJYZ,Hemingway1 AI,Surprise,1
-Opus 5.5,RJYZ,Hemingway1 AI,Striking,2
-Opus 5.5,RJYZ,Hemingway1 AI,Afterglow,2
-Opus 5.5,RJYZ,Hemingway1 AI,Enjoyment,1
-Opus 5.5,RJYZ,Hemingway1 AI,Brief (PASS/FAIL),FAIL
-Opus 5.5,RJYZ,Hemingway1 AI,Rank given (all 31),29
-Opus 5.5,3HGA,Hemmingway 1.5,Attention,1
-Opus 5.5,3HGA,Hemmingway 1.5,World,1
-Opus 5.5,3HGA,Hemmingway 1.5,Picture,1
-Opus 5.5,3HGA,Hemmingway 1.5,Feeling,1
-Opus 5.5,3HGA,Hemmingway 1.5,Drive,2
-Opus 5.5,3HGA,Hemmingway 1.5,Suspense,1
-Opus 5.5,3HGA,Hemmingway 1.5,Progress,2
-Opus 5.5,3HGA,Hemmingway 1.5,Curiosity,1
-Opus 5.5,3HGA,Hemmingway 1.5,Surprise,1
-Opus 5.5,3HGA,Hemmingway 1.5,Striking,1
-Opus 5.5,3HGA,Hemmingway 1.5,Afterglow,1
-Opus 5.5,3HGA,Hemmingway 1.5,Enjoyment,1
-Opus 5.5,3HGA,Hemmingway 1.5,Brief (PASS/FAIL),FAIL
-Opus 5.5,3HGA,Hemmingway 1.5,Rank given (all 31),31
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Attention,6
-Opus 5.5,KYQJ,Kimi K3.1 Pro,World,6
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Picture,5
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Feeling,6
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Drive,6
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Suspense,5
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Progress,6
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Curiosity,5
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Surprise,6
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Striking,4
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Afterglow,6
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Enjoyment,6
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Brief (PASS/FAIL),PASS
-Opus 5.5,KYQJ,Kimi K3.1 Pro,Rank given (all 31),6
-Opus 5.5,KFEB,Luna 6,Attention,3
-Opus 5.5,KFEB,Luna 6,World,4
-Opus 5.5,KFEB,Luna 6,Picture,4
-Opus 5.5,KFEB,Luna 6,Feeling,4
-Opus 5.5,KFEB,Luna 6,Drive,4
-Opus 5.5,KFEB,Luna 6,Suspense,4
-Opus 5.5,KFEB,Luna 6,Progress,4
-Opus 5.5,KFEB,Luna 6,Curiosity,4
-Opus 5.5,KFEB,Luna 6,Surprise,3
-Opus 5.5,KFEB,Luna 6,Striking,2
-Opus 5.5,KFEB,Luna 6,Afterglow,3
-Opus 5.5,KFEB,Luna 6,Enjoyment,3
-Opus 5.5,KFEB,Luna 6,Brief (PASS/FAIL),PASS
-Opus 5.5,KFEB,Luna 6,Rank given (all 31),21
-Opus 5.5,IUF5,Meta Ember,Attention,3
-Opus 5.5,IUF5,Meta Ember,World,4
-Opus 5.5,IUF5,Meta Ember,Picture,4
-Opus 5.5,IUF5,Meta Ember,Feeling,3
-Opus 5.5,IUF5,Meta Ember,Drive,4
-Opus 5.5,IUF5,Meta Ember,Suspense,3
-Opus 5.5,IUF5,Meta Ember,Progress,4
-Opus 5.5,IUF5,Meta Ember,Curiosity,4
-Opus 5.5,IUF5,Meta Ember,Surprise,4
-Opus 5.5,IUF5,Meta Ember,Striking,3
-Opus 5.5,IUF5,Meta Ember,Afterglow,3
-Opus 5.5,IUF5,Meta Ember,Enjoyment,3
-Opus 5.5,IUF5,Meta Ember,Brief (PASS/FAIL),PASS
-Opus 5.5,IUF5,Meta Ember,Rank given (all 31),22
-Opus 5.5,TE8T,Meta Wonder,Attention,5
-Opus 5.5,TE8T,Meta Wonder,World,6
-Opus 5.5,TE8T,Meta Wonder,Picture,6
-Opus 5.5,TE8T,Meta Wonder,Feeling,5
-Opus 5.5,TE8T,Meta Wonder,Drive,5
-Opus 5.5,TE8T,Meta Wonder,Suspense,5
-Opus 5.5,TE8T,Meta Wonder,Progress,5
-Opus 5.5,TE8T,Meta Wonder,Curiosity,4
-Opus 5.5,TE8T,Meta Wonder,Surprise,4
-Opus 5.5,TE8T,Meta Wonder,Striking,4
-Opus 5.5,TE8T,Meta Wonder,Afterglow,4
-Opus 5.5,TE8T,Meta Wonder,Enjoyment,5
-Opus 5.5,TE8T,Meta Wonder,Brief (PASS/FAIL),PASS
-Opus 5.5,TE8T,Meta Wonder,Rank given (all 31),11
-Opus 5.5,C5JB,Mistral Large 4,Attention,2
-Opus 5.5,C5JB,Mistral Large 4,World,3
-Opus 5.5,C5JB,Mistral Large 4,Picture,2
-Opus 5.5,C5JB,Mistral Large 4,Feeling,3
-Opus 5.5,C5JB,Mistral Large 4,Drive,3
-Opus 5.5,C5JB,Mistral Large 4,Suspense,2
-Opus 5.5,C5JB,Mistral Large 4,Progress,3
-Opus 5.5,C5JB,Mistral Large 4,Curiosity,2
-Opus 5.5,C5JB,Mistral Large 4,Surprise,1
-Opus 5.5,C5JB,Mistral Large 4,Striking,2
-Opus 5.5,C5JB,Mistral Large 4,Afterglow,2
-Opus 5.5,C5JB,Mistral Large 4,Enjoyment,2
-Opus 5.5,C5JB,Mistral Large 4,Brief (PASS/FAIL),PASS
-Opus 5.5,C5JB,Mistral Large 4,Rank given (all 31),25
-Opus 5.5,D278,Mistral Small 4,Attention,2
-Opus 5.5,D278,Mistral Small 4,World,2
-Opus 5.5,D278,Mistral Small 4,Picture,2
-Opus 5.5,D278,Mistral Small 4,Feeling,2
-Opus 5.5,D278,Mistral Small 4,Drive,2
-Opus 5.5,D278,Mistral Small 4,Suspense,2
-Opus 5.5,D278,Mistral Small 4,Progress,2
-Opus 5.5,D278,Mistral Small 4,Curiosity,2
-Opus 5.5,D278,Mistral Small 4,Surprise,2
-Opus 5.5,D278,Mistral Small 4,Striking,1
-Opus 5.5,D278,Mistral Small 4,Afterglow,2
-Opus 5.5,D278,Mistral Small 4,Enjoyment,2
-Opus 5.5,D278,Mistral Small 4,Brief (PASS/FAIL),FAIL
-Opus 5.5,D278,Mistral Small 4,Rank given (all 31),27
-Opus 5.5,JKSZ,Opus 4.6 Max,Attention,4
-Opus 5.5,JKSZ,Opus 4.6 Max,World,4
-Opus 5.5,JKSZ,Opus 4.6 Max,Picture,4
-Opus 5.5,JKSZ,Opus 4.6 Max,Feeling,3
-Opus 5.5,JKSZ,Opus 4.6 Max,Drive,4
-Opus 5.5,JKSZ,Opus 4.6 Max,Suspense,3
-Opus 5.5,JKSZ,Opus 4.6 Max,Progress,4
-Opus 5.5,JKSZ,Opus 4.6 Max,Curiosity,3
-Opus 5.5,JKSZ,Opus 4.6 Max,Surprise,1
-Opus 5.5,JKSZ,Opus 4.6 Max,Striking,3
-Opus 5.5,JKSZ,Opus 4.6 Max,Afterglow,3
-Opus 5.5,JKSZ,Opus 4.6 Max,Enjoyment,3
-Opus 5.5,JKSZ,Opus 4.6 Max,Brief (PASS/FAIL),PASS
-Opus 5.5,JKSZ,Opus 4.6 Max,Rank given (all 31),20
-Opus 5.5,LD9O,Opus 5,Attention,6
-Opus 5.5,LD9O,Opus 5,World,6
-Opus 5.5,LD9O,Opus 5,Picture,6
-Opus 5.5,LD9O,Opus 5,Feeling,6
-Opus 5.5,LD9O,Opus 5,Drive,6
-Opus 5.5,LD9O,Opus 5,Suspense,5
-Opus 5.5,LD9O,Opus 5,Progress,5
-Opus 5.5,LD9O,Opus 5,Curiosity,5
-Opus 5.5,LD9O,Opus 5,Surprise,5
-Opus 5.5,LD9O,Opus 5,Striking,5
-Opus 5.5,LD9O,Opus 5,Afterglow,5
-Opus 5.5,LD9O,Opus 5,Enjoyment,5
-Opus 5.5,LD9O,Opus 5,Brief (PASS/FAIL),PASS
-Opus 5.5,LD9O,Opus 5,Rank given (all 31),8
-Opus 5.5,3PS6,Opus 5.5,Attention,6
-Opus 5.5,3PS6,Opus 5.5,World,6
-Opus 5.5,3PS6,Opus 5.5,Picture,6
-Opus 5.5,3PS6,Opus 5.5,Feeling,6
-Opus 5.5,3PS6,Opus 5.5,Drive,6
-Opus 5.5,3PS6,Opus 5.5,Suspense,6
-Opus 5.5,3PS6,Opus 5.5,Progress,6
-Opus 5.5,3PS6,Opus 5.5,Curiosity,5
-Opus 5.5,3PS6,Opus 5.5,Surprise,6
-Opus 5.5,3PS6,Opus 5.5,Striking,5
-Opus 5.5,3PS6,Opus 5.5,Afterglow,6
-Opus 5.5,3PS6,Opus 5.5,Enjoyment,7
-Opus 5.5,3PS6,Opus 5.5,Brief (PASS/FAIL),PASS
-Opus 5.5,3PS6,Opus 5.5,Rank given (all 31),2
-Opus 5.5,ERZS,Qwen 3.8 27B,Attention,2
-Opus 5.5,ERZS,Qwen 3.8 27B,World,2
-Opus 5.5,ERZS,Qwen 3.8 27B,Picture,3
-Opus 5.5,ERZS,Qwen 3.8 27B,Feeling,2
-Opus 5.5,ERZS,Qwen 3.8 27B,Drive,2
-Opus 5.5,ERZS,Qwen 3.8 27B,Suspense,2
-Opus 5.5,ERZS,Qwen 3.8 27B,Progress,2
-Opus 5.5,ERZS,Qwen 3.8 27B,Curiosity,2
-Opus 5.5,ERZS,Qwen 3.8 27B,Surprise,1
-Opus 5.5,ERZS,Qwen 3.8 27B,Striking,2
-Opus 5.5,ERZS,Qwen 3.8 27B,Afterglow,2
-Opus 5.5,ERZS,Qwen 3.8 27B,Enjoyment,2
-Opus 5.5,ERZS,Qwen 3.8 27B,Brief (PASS/FAIL),FAIL
-Opus 5.5,ERZS,Qwen 3.8 27B,Rank given (all 31),26
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Attention,1
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),World,2
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Picture,2
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Feeling,1
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Drive,1
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Suspense,2
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Progress,1
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Curiosity,2
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Surprise,1
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Striking,1
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Afterglow,1
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Enjoyment,1
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Brief (PASS/FAIL),FAIL
-Opus 5.5,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Rank given (all 31),30
-Opus 5.5,D4DR,Qwen 4 Max,Attention,7
-Opus 5.5,D4DR,Qwen 4 Max,World,7
-Opus 5.5,D4DR,Qwen 4 Max,Picture,7
-Opus 5.5,D4DR,Qwen 4 Max,Feeling,6
-Opus 5.5,D4DR,Qwen 4 Max,Drive,7
-Opus 5.5,D4DR,Qwen 4 Max,Suspense,6
-Opus 5.5,D4DR,Qwen 4 Max,Progress,6
-Opus 5.5,D4DR,Qwen 4 Max,Curiosity,6
-Opus 5.5,D4DR,Qwen 4 Max,Surprise,6
-Opus 5.5,D4DR,Qwen 4 Max,Striking,6
-Opus 5.5,D4DR,Qwen 4 Max,Afterglow,7
-Opus 5.5,D4DR,Qwen 4 Max,Enjoyment,7
-Opus 5.5,D4DR,Qwen 4 Max,Brief (PASS/FAIL),PASS
-Opus 5.5,D4DR,Qwen 4 Max,Rank given (all 31),1
-Opus 5.5,CQT8,Sonnet 4.5,Attention,3
-Opus 5.5,CQT8,Sonnet 4.5,World,3
-Opus 5.5,CQT8,Sonnet 4.5,Picture,3
-Opus 5.5,CQT8,Sonnet 4.5,Feeling,3
-Opus 5.5,CQT8,Sonnet 4.5,Drive,4
-Opus 5.5,CQT8,Sonnet 4.5,Suspense,3
-Opus 5.5,CQT8,Sonnet 4.5,Progress,4
-Opus 5.5,CQT8,Sonnet 4.5,Curiosity,3
-Opus 5.5,CQT8,Sonnet 4.5,Surprise,1
-Opus 5.5,CQT8,Sonnet 4.5,Striking,2
-Opus 5.5,CQT8,Sonnet 4.5,Afterglow,2
-Opus 5.5,CQT8,Sonnet 4.5,Enjoyment,3
-Opus 5.5,CQT8,Sonnet 4.5,Brief (PASS/FAIL),PASS
-Opus 5.5,CQT8,Sonnet 4.5,Rank given (all 31),23
-Opus 5.5,AFUH,Sonnet 5.5,Attention,5
-Opus 5.5,AFUH,Sonnet 5.5,World,6
-Opus 5.5,AFUH,Sonnet 5.5,Picture,6
-Opus 5.5,AFUH,Sonnet 5.5,Feeling,5
-Opus 5.5,AFUH,Sonnet 5.5,Drive,5
-Opus 5.5,AFUH,Sonnet 5.5,Suspense,5
-Opus 5.5,AFUH,Sonnet 5.5,Progress,5
-Opus 5.5,AFUH,Sonnet 5.5,Curiosity,5
-Opus 5.5,AFUH,Sonnet 5.5,Surprise,4
-Opus 5.5,AFUH,Sonnet 5.5,Striking,5
-Opus 5.5,AFUH,Sonnet 5.5,Afterglow,5
-Opus 5.5,AFUH,Sonnet 5.5,Enjoyment,5
-Opus 5.5,AFUH,Sonnet 5.5,Brief (PASS/FAIL),PASS
-Opus 5.5,AFUH,Sonnet 5.5,Rank given (all 31),9
+GLM 5.3,CSOR,6.2 Sol,Attention,6
+GLM 5.3,CSOR,6.2 Sol,World,6
+GLM 5.3,CSOR,6.2 Sol,Picture,6
+GLM 5.3,CSOR,6.2 Sol,Feeling,5
+GLM 5.3,CSOR,6.2 Sol,Drive,5
+GLM 5.3,CSOR,6.2 Sol,Suspense,5
+GLM 5.3,CSOR,6.2 Sol,Progress,6
+GLM 5.3,CSOR,6.2 Sol,Curiosity,6
+GLM 5.3,CSOR,6.2 Sol,Surprise,5
+GLM 5.3,CSOR,6.2 Sol,Striking,6
+GLM 5.3,CSOR,6.2 Sol,Afterglow,6
+GLM 5.3,CSOR,6.2 Sol,Enjoyment,6
+GLM 5.3,CSOR,6.2 Sol,Brief (PASS/FAIL),PASS
+GLM 5.3,CSOR,6.2 Sol,Rank given (all stories),14
+GLM 5.3,QGGU,Astra 6.2,Attention,6
+GLM 5.3,QGGU,Astra 6.2,World,6
+GLM 5.3,QGGU,Astra 6.2,Picture,7
+GLM 5.3,QGGU,Astra 6.2,Feeling,6
+GLM 5.3,QGGU,Astra 6.2,Drive,5
+GLM 5.3,QGGU,Astra 6.2,Suspense,5
+GLM 5.3,QGGU,Astra 6.2,Progress,6
+GLM 5.3,QGGU,Astra 6.2,Curiosity,6
+GLM 5.3,QGGU,Astra 6.2,Surprise,5
+GLM 5.3,QGGU,Astra 6.2,Striking,6
+GLM 5.3,QGGU,Astra 6.2,Afterglow,6
+GLM 5.3,QGGU,Astra 6.2,Enjoyment,7
+GLM 5.3,QGGU,Astra 6.2,Brief (PASS/FAIL),PASS
+GLM 5.3,QGGU,Astra 6.2,Rank given (all stories),3
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Attention,6
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,World,6
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Picture,6
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Feeling,6
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Drive,6
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Suspense,5
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Progress,6
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Curiosity,6
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Surprise,5
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Striking,6
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Afterglow,6
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Enjoyment,6
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Brief (PASS/FAIL),PASS
+GLM 5.3,SL1O,DeepSeek 4.1 Flash,Rank given (all stories),7
+GLM 5.3,CSCE,Fable 5.1,Attention,6
+GLM 5.3,CSCE,Fable 5.1,World,6
+GLM 5.3,CSCE,Fable 5.1,Picture,6
+GLM 5.3,CSCE,Fable 5.1,Feeling,6
+GLM 5.3,CSCE,Fable 5.1,Drive,6
+GLM 5.3,CSCE,Fable 5.1,Suspense,5
+GLM 5.3,CSCE,Fable 5.1,Progress,6
+GLM 5.3,CSCE,Fable 5.1,Curiosity,6
+GLM 5.3,CSCE,Fable 5.1,Surprise,6
+GLM 5.3,CSCE,Fable 5.1,Striking,6
+GLM 5.3,CSCE,Fable 5.1,Afterglow,6
+GLM 5.3,CSCE,Fable 5.1,Enjoyment,6
+GLM 5.3,CSCE,Fable 5.1,Brief (PASS/FAIL),PASS
+GLM 5.3,CSCE,Fable 5.1,Rank given (all stories),9
+GLM 5.3,7GRG,Fable 5.2,Attention,7
+GLM 5.3,7GRG,Fable 5.2,World,6
+GLM 5.3,7GRG,Fable 5.2,Picture,6
+GLM 5.3,7GRG,Fable 5.2,Feeling,7
+GLM 5.3,7GRG,Fable 5.2,Drive,6
+GLM 5.3,7GRG,Fable 5.2,Suspense,6
+GLM 5.3,7GRG,Fable 5.2,Progress,6
+GLM 5.3,7GRG,Fable 5.2,Curiosity,6
+GLM 5.3,7GRG,Fable 5.2,Surprise,6
+GLM 5.3,7GRG,Fable 5.2,Striking,6
+GLM 5.3,7GRG,Fable 5.2,Afterglow,7
+GLM 5.3,7GRG,Fable 5.2,Enjoyment,7
+GLM 5.3,7GRG,Fable 5.2,Brief (PASS/FAIL),PASS
+GLM 5.3,7GRG,Fable 5.2,Rank given (all stories),2
+GLM 5.3,V2QP,GLM 5.3,Attention,6
+GLM 5.3,V2QP,GLM 5.3,World,6
+GLM 5.3,V2QP,GLM 5.3,Picture,6
+GLM 5.3,V2QP,GLM 5.3,Feeling,6
+GLM 5.3,V2QP,GLM 5.3,Drive,5
+GLM 5.3,V2QP,GLM 5.3,Suspense,5
+GLM 5.3,V2QP,GLM 5.3,Progress,6
+GLM 5.3,V2QP,GLM 5.3,Curiosity,6
+GLM 5.3,V2QP,GLM 5.3,Surprise,5
+GLM 5.3,V2QP,GLM 5.3,Striking,6
+GLM 5.3,V2QP,GLM 5.3,Afterglow,6
+GLM 5.3,V2QP,GLM 5.3,Enjoyment,6
+GLM 5.3,V2QP,GLM 5.3,Brief (PASS/FAIL),PASS
+GLM 5.3,V2QP,GLM 5.3,Rank given (all stories),8
+GLM 5.3,PRFK,GPT 5.5,Attention,6
+GLM 5.3,PRFK,GPT 5.5,World,6
+GLM 5.3,PRFK,GPT 5.5,Picture,6
+GLM 5.3,PRFK,GPT 5.5,Feeling,6
+GLM 5.3,PRFK,GPT 5.5,Drive,7
+GLM 5.3,PRFK,GPT 5.5,Suspense,5
+GLM 5.3,PRFK,GPT 5.5,Progress,6
+GLM 5.3,PRFK,GPT 5.5,Curiosity,5
+GLM 5.3,PRFK,GPT 5.5,Surprise,5
+GLM 5.3,PRFK,GPT 5.5,Striking,5
+GLM 5.3,PRFK,GPT 5.5,Afterglow,6
+GLM 5.3,PRFK,GPT 5.5,Enjoyment,6
+GLM 5.3,PRFK,GPT 5.5,Brief (PASS/FAIL),PASS
+GLM 5.3,PRFK,GPT 5.5,Rank given (all stories),13
+GLM 5.3,R06I,GPT 5.6 Sol,Attention,5
+GLM 5.3,R06I,GPT 5.6 Sol,World,5
+GLM 5.3,R06I,GPT 5.6 Sol,Picture,5
+GLM 5.3,R06I,GPT 5.6 Sol,Feeling,5
+GLM 5.3,R06I,GPT 5.6 Sol,Drive,5
+GLM 5.3,R06I,GPT 5.6 Sol,Suspense,4
+GLM 5.3,R06I,GPT 5.6 Sol,Progress,5
+GLM 5.3,R06I,GPT 5.6 Sol,Curiosity,5
+GLM 5.3,R06I,GPT 5.6 Sol,Surprise,4
+GLM 5.3,R06I,GPT 5.6 Sol,Striking,4
+GLM 5.3,R06I,GPT 5.6 Sol,Afterglow,5
+GLM 5.3,R06I,GPT 5.6 Sol,Enjoyment,5
+GLM 5.3,R06I,GPT 5.6 Sol,Brief (PASS/FAIL),PASS
+GLM 5.3,R06I,GPT 5.6 Sol,Rank given (all stories),21
+GLM 5.3,R4C7,GPT 6 Sol,Attention,4
+GLM 5.3,R4C7,GPT 6 Sol,World,4
+GLM 5.3,R4C7,GPT 6 Sol,Picture,4
+GLM 5.3,R4C7,GPT 6 Sol,Feeling,4
+GLM 5.3,R4C7,GPT 6 Sol,Drive,4
+GLM 5.3,R4C7,GPT 6 Sol,Suspense,4
+GLM 5.3,R4C7,GPT 6 Sol,Progress,4
+GLM 5.3,R4C7,GPT 6 Sol,Curiosity,4
+GLM 5.3,R4C7,GPT 6 Sol,Surprise,3
+GLM 5.3,R4C7,GPT 6 Sol,Striking,3
+GLM 5.3,R4C7,GPT 6 Sol,Afterglow,3
+GLM 5.3,R4C7,GPT 6 Sol,Enjoyment,4
+GLM 5.3,R4C7,GPT 6 Sol,Brief (PASS/FAIL),PASS
+GLM 5.3,R4C7,GPT 6 Sol,Rank given (all stories),24
+GLM 5.3,5864,GPT 6.1 Sol,Attention,5
+GLM 5.3,5864,GPT 6.1 Sol,World,5
+GLM 5.3,5864,GPT 6.1 Sol,Picture,5
+GLM 5.3,5864,GPT 6.1 Sol,Feeling,5
+GLM 5.3,5864,GPT 6.1 Sol,Drive,5
+GLM 5.3,5864,GPT 6.1 Sol,Suspense,4
+GLM 5.3,5864,GPT 6.1 Sol,Progress,5
+GLM 5.3,5864,GPT 6.1 Sol,Curiosity,5
+GLM 5.3,5864,GPT 6.1 Sol,Surprise,4
+GLM 5.3,5864,GPT 6.1 Sol,Striking,4
+GLM 5.3,5864,GPT 6.1 Sol,Afterglow,5
+GLM 5.3,5864,GPT 6.1 Sol,Enjoyment,5
+GLM 5.3,5864,GPT 6.1 Sol,Brief (PASS/FAIL),PASS
+GLM 5.3,5864,GPT 6.1 Sol,Rank given (all stories),19
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Attention,3
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),World,3
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Picture,3
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Feeling,3
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Drive,3
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Suspense,3
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Progress,3
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Curiosity,3
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Surprise,2
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Striking,2
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Afterglow,2
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Enjoyment,3
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Brief (PASS/FAIL),FAIL
+GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Rank given (all stories),31
+GLM 5.3,3C0G,GPT-6 Astra,Attention,5
+GLM 5.3,3C0G,GPT-6 Astra,World,5
+GLM 5.3,3C0G,GPT-6 Astra,Picture,5
+GLM 5.3,3C0G,GPT-6 Astra,Feeling,5
+GLM 5.3,3C0G,GPT-6 Astra,Drive,4
+GLM 5.3,3C0G,GPT-6 Astra,Suspense,4
+GLM 5.3,3C0G,GPT-6 Astra,Progress,5
+GLM 5.3,3C0G,GPT-6 Astra,Curiosity,5
+GLM 5.3,3C0G,GPT-6 Astra,Surprise,3
+GLM 5.3,3C0G,GPT-6 Astra,Striking,4
+GLM 5.3,3C0G,GPT-6 Astra,Afterglow,4
+GLM 5.3,3C0G,GPT-6 Astra,Enjoyment,5
+GLM 5.3,3C0G,GPT-6 Astra,Brief (PASS/FAIL),PASS
+GLM 5.3,3C0G,GPT-6 Astra,Rank given (all stories),22
+GLM 5.3,C4P6,Gemini Argon,Attention,6
+GLM 5.3,C4P6,Gemini Argon,World,7
+GLM 5.3,C4P6,Gemini Argon,Picture,7
+GLM 5.3,C4P6,Gemini Argon,Feeling,6
+GLM 5.3,C4P6,Gemini Argon,Drive,6
+GLM 5.3,C4P6,Gemini Argon,Suspense,6
+GLM 5.3,C4P6,Gemini Argon,Progress,6
+GLM 5.3,C4P6,Gemini Argon,Curiosity,7
+GLM 5.3,C4P6,Gemini Argon,Surprise,6
+GLM 5.3,C4P6,Gemini Argon,Striking,5
+GLM 5.3,C4P6,Gemini Argon,Afterglow,6
+GLM 5.3,C4P6,Gemini Argon,Enjoyment,6
+GLM 5.3,C4P6,Gemini Argon,Brief (PASS/FAIL),PASS
+GLM 5.3,C4P6,Gemini Argon,Rank given (all stories),6
+GLM 5.3,3CKN,Gemini Neon,Attention,6
+GLM 5.3,3CKN,Gemini Neon,World,6
+GLM 5.3,3CKN,Gemini Neon,Picture,6
+GLM 5.3,3CKN,Gemini Neon,Feeling,6
+GLM 5.3,3CKN,Gemini Neon,Drive,6
+GLM 5.3,3CKN,Gemini Neon,Suspense,5
+GLM 5.3,3CKN,Gemini Neon,Progress,6
+GLM 5.3,3CKN,Gemini Neon,Curiosity,6
+GLM 5.3,3CKN,Gemini Neon,Surprise,5
+GLM 5.3,3CKN,Gemini Neon,Striking,5
+GLM 5.3,3CKN,Gemini Neon,Afterglow,6
+GLM 5.3,3CKN,Gemini Neon,Enjoyment,6
+GLM 5.3,3CKN,Gemini Neon,Brief (PASS/FAIL),PASS
+GLM 5.3,3CKN,Gemini Neon,Rank given (all stories),11
+GLM 5.3,GR42,Grok 4.2,Attention,6
+GLM 5.3,GR42,Grok 4.2,World,5
+GLM 5.3,GR42,Grok 4.2,Picture,5
+GLM 5.3,GR42,Grok 4.2,Feeling,5
+GLM 5.3,GR42,Grok 4.2,Drive,5
+GLM 5.3,GR42,Grok 4.2,Suspense,6
+GLM 5.3,GR42,Grok 4.2,Progress,5
+GLM 5.3,GR42,Grok 4.2,Curiosity,5
+GLM 5.3,GR42,Grok 4.2,Surprise,6
+GLM 5.3,GR42,Grok 4.2,Striking,4
+GLM 5.3,GR42,Grok 4.2,Afterglow,5
+GLM 5.3,GR42,Grok 4.2,Enjoyment,5
+GLM 5.3,GR42,Grok 4.2,Brief (PASS/FAIL),PASS
+GLM 5.3,GR42,Grok 4.2,Rank given (all stories),18
+GLM 5.3,RJYZ,Hemingway1 AI,Attention,4
+GLM 5.3,RJYZ,Hemingway1 AI,World,4
+GLM 5.3,RJYZ,Hemingway1 AI,Picture,4
+GLM 5.3,RJYZ,Hemingway1 AI,Feeling,4
+GLM 5.3,RJYZ,Hemingway1 AI,Drive,4
+GLM 5.3,RJYZ,Hemingway1 AI,Suspense,3
+GLM 5.3,RJYZ,Hemingway1 AI,Progress,3
+GLM 5.3,RJYZ,Hemingway1 AI,Curiosity,4
+GLM 5.3,RJYZ,Hemingway1 AI,Surprise,3
+GLM 5.3,RJYZ,Hemingway1 AI,Striking,5
+GLM 5.3,RJYZ,Hemingway1 AI,Afterglow,4
+GLM 5.3,RJYZ,Hemingway1 AI,Enjoyment,4
+GLM 5.3,RJYZ,Hemingway1 AI,Brief (PASS/FAIL),PASS
+GLM 5.3,RJYZ,Hemingway1 AI,Rank given (all stories),26
+GLM 5.3,3HGA,Hemmingway 1.5,Attention,2
+GLM 5.3,3HGA,Hemmingway 1.5,World,2
+GLM 5.3,3HGA,Hemmingway 1.5,Picture,2
+GLM 5.3,3HGA,Hemmingway 1.5,Feeling,2
+GLM 5.3,3HGA,Hemmingway 1.5,Drive,3
+GLM 5.3,3HGA,Hemmingway 1.5,Suspense,3
+GLM 5.3,3HGA,Hemmingway 1.5,Progress,2
+GLM 5.3,3HGA,Hemmingway 1.5,Curiosity,2
+GLM 5.3,3HGA,Hemmingway 1.5,Surprise,2
+GLM 5.3,3HGA,Hemmingway 1.5,Striking,1
+GLM 5.3,3HGA,Hemmingway 1.5,Afterglow,1
+GLM 5.3,3HGA,Hemmingway 1.5,Enjoyment,2
+GLM 5.3,3HGA,Hemmingway 1.5,Brief (PASS/FAIL),FAIL
+GLM 5.3,3HGA,Hemmingway 1.5,Rank given (all stories),32
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Attention,6
+GLM 5.3,KYQJ,Kimi K3.1 Pro,World,6
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Picture,6
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Feeling,6
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Drive,5
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Suspense,5
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Progress,6
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Curiosity,6
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Surprise,6
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Striking,5
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Afterglow,6
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Enjoyment,6
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Brief (PASS/FAIL),PASS
+GLM 5.3,KYQJ,Kimi K3.1 Pro,Rank given (all stories),16
+GLM 5.3,KFEB,Luna 6,Attention,5
+GLM 5.3,KFEB,Luna 6,World,5
+GLM 5.3,KFEB,Luna 6,Picture,5
+GLM 5.3,KFEB,Luna 6,Feeling,5
+GLM 5.3,KFEB,Luna 6,Drive,4
+GLM 5.3,KFEB,Luna 6,Suspense,5
+GLM 5.3,KFEB,Luna 6,Progress,5
+GLM 5.3,KFEB,Luna 6,Curiosity,6
+GLM 5.3,KFEB,Luna 6,Surprise,6
+GLM 5.3,KFEB,Luna 6,Striking,4
+GLM 5.3,KFEB,Luna 6,Afterglow,5
+GLM 5.3,KFEB,Luna 6,Enjoyment,5
+GLM 5.3,KFEB,Luna 6,Brief (PASS/FAIL),PASS
+GLM 5.3,KFEB,Luna 6,Rank given (all stories),17
+GLM 5.3,IUF5,Meta Ember,Attention,5
+GLM 5.3,IUF5,Meta Ember,World,5
+GLM 5.3,IUF5,Meta Ember,Picture,5
+GLM 5.3,IUF5,Meta Ember,Feeling,5
+GLM 5.3,IUF5,Meta Ember,Drive,6
+GLM 5.3,IUF5,Meta Ember,Suspense,5
+GLM 5.3,IUF5,Meta Ember,Progress,5
+GLM 5.3,IUF5,Meta Ember,Curiosity,5
+GLM 5.3,IUF5,Meta Ember,Surprise,5
+GLM 5.3,IUF5,Meta Ember,Striking,4
+GLM 5.3,IUF5,Meta Ember,Afterglow,5
+GLM 5.3,IUF5,Meta Ember,Enjoyment,5
+GLM 5.3,IUF5,Meta Ember,Brief (PASS/FAIL),PASS
+GLM 5.3,IUF5,Meta Ember,Rank given (all stories),23
+GLM 5.3,TE8T,Meta Wonder,Attention,6
+GLM 5.3,TE8T,Meta Wonder,World,6
+GLM 5.3,TE8T,Meta Wonder,Picture,6
+GLM 5.3,TE8T,Meta Wonder,Feeling,6
+GLM 5.3,TE8T,Meta Wonder,Drive,6
+GLM 5.3,TE8T,Meta Wonder,Suspense,5
+GLM 5.3,TE8T,Meta Wonder,Progress,6
+GLM 5.3,TE8T,Meta Wonder,Curiosity,6
+GLM 5.3,TE8T,Meta Wonder,Surprise,5
+GLM 5.3,TE8T,Meta Wonder,Striking,5
+GLM 5.3,TE8T,Meta Wonder,Afterglow,6
+GLM 5.3,TE8T,Meta Wonder,Enjoyment,6
+GLM 5.3,TE8T,Meta Wonder,Brief (PASS/FAIL),PASS
+GLM 5.3,TE8T,Meta Wonder,Rank given (all stories),12
+GLM 5.3,C5JB,Mistral Large 4,Attention,4
+GLM 5.3,C5JB,Mistral Large 4,World,4
+GLM 5.3,C5JB,Mistral Large 4,Picture,4
+GLM 5.3,C5JB,Mistral Large 4,Feeling,4
+GLM 5.3,C5JB,Mistral Large 4,Drive,4
+GLM 5.3,C5JB,Mistral Large 4,Suspense,4
+GLM 5.3,C5JB,Mistral Large 4,Progress,4
+GLM 5.3,C5JB,Mistral Large 4,Curiosity,4
+GLM 5.3,C5JB,Mistral Large 4,Surprise,3
+GLM 5.3,C5JB,Mistral Large 4,Striking,3
+GLM 5.3,C5JB,Mistral Large 4,Afterglow,3
+GLM 5.3,C5JB,Mistral Large 4,Enjoyment,4
+GLM 5.3,C5JB,Mistral Large 4,Brief (PASS/FAIL),PASS
+GLM 5.3,C5JB,Mistral Large 4,Rank given (all stories),27
+GLM 5.3,D278,Mistral Small 4,Attention,3
+GLM 5.3,D278,Mistral Small 4,World,3
+GLM 5.3,D278,Mistral Small 4,Picture,3
+GLM 5.3,D278,Mistral Small 4,Feeling,3
+GLM 5.3,D278,Mistral Small 4,Drive,4
+GLM 5.3,D278,Mistral Small 4,Suspense,4
+GLM 5.3,D278,Mistral Small 4,Progress,3
+GLM 5.3,D278,Mistral Small 4,Curiosity,3
+GLM 5.3,D278,Mistral Small 4,Surprise,2
+GLM 5.3,D278,Mistral Small 4,Striking,2
+GLM 5.3,D278,Mistral Small 4,Afterglow,2
+GLM 5.3,D278,Mistral Small 4,Enjoyment,3
+GLM 5.3,D278,Mistral Small 4,Brief (PASS/FAIL),PASS
+GLM 5.3,D278,Mistral Small 4,Rank given (all stories),30
+GLM 5.3,JKSZ,Opus 4.6 Max,Attention,5
+GLM 5.3,JKSZ,Opus 4.6 Max,World,5
+GLM 5.3,JKSZ,Opus 4.6 Max,Picture,5
+GLM 5.3,JKSZ,Opus 4.6 Max,Feeling,5
+GLM 5.3,JKSZ,Opus 4.6 Max,Drive,4
+GLM 5.3,JKSZ,Opus 4.6 Max,Suspense,4
+GLM 5.3,JKSZ,Opus 4.6 Max,Progress,5
+GLM 5.3,JKSZ,Opus 4.6 Max,Curiosity,4
+GLM 5.3,JKSZ,Opus 4.6 Max,Surprise,4
+GLM 5.3,JKSZ,Opus 4.6 Max,Striking,5
+GLM 5.3,JKSZ,Opus 4.6 Max,Afterglow,5
+GLM 5.3,JKSZ,Opus 4.6 Max,Enjoyment,5
+GLM 5.3,JKSZ,Opus 4.6 Max,Brief (PASS/FAIL),PASS
+GLM 5.3,JKSZ,Opus 4.6 Max,Rank given (all stories),20
+GLM 5.3,LD9O,Opus 5,Attention,6
+GLM 5.3,LD9O,Opus 5,World,6
+GLM 5.3,LD9O,Opus 5,Picture,6
+GLM 5.3,LD9O,Opus 5,Feeling,6
+GLM 5.3,LD9O,Opus 5,Drive,6
+GLM 5.3,LD9O,Opus 5,Suspense,6
+GLM 5.3,LD9O,Opus 5,Progress,6
+GLM 5.3,LD9O,Opus 5,Curiosity,6
+GLM 5.3,LD9O,Opus 5,Surprise,6
+GLM 5.3,LD9O,Opus 5,Striking,6
+GLM 5.3,LD9O,Opus 5,Afterglow,6
+GLM 5.3,LD9O,Opus 5,Enjoyment,7
+GLM 5.3,LD9O,Opus 5,Brief (PASS/FAIL),PASS
+GLM 5.3,LD9O,Opus 5,Rank given (all stories),4
+GLM 5.3,3PS6,Opus 5.5,Attention,6
+GLM 5.3,3PS6,Opus 5.5,World,6
+GLM 5.3,3PS6,Opus 5.5,Picture,6
+GLM 5.3,3PS6,Opus 5.5,Feeling,6
+GLM 5.3,3PS6,Opus 5.5,Drive,6
+GLM 5.3,3PS6,Opus 5.5,Suspense,5
+GLM 5.3,3PS6,Opus 5.5,Progress,6
+GLM 5.3,3PS6,Opus 5.5,Curiosity,6
+GLM 5.3,3PS6,Opus 5.5,Surprise,5
+GLM 5.3,3PS6,Opus 5.5,Striking,5
+GLM 5.3,3PS6,Opus 5.5,Afterglow,6
+GLM 5.3,3PS6,Opus 5.5,Enjoyment,6
+GLM 5.3,3PS6,Opus 5.5,Brief (PASS/FAIL),PASS
+GLM 5.3,3PS6,Opus 5.5,Rank given (all stories),15
+GLM 5.3,ERZS,Qwen 3.8 27B,Attention,4
+GLM 5.3,ERZS,Qwen 3.8 27B,World,4
+GLM 5.3,ERZS,Qwen 3.8 27B,Picture,4
+GLM 5.3,ERZS,Qwen 3.8 27B,Feeling,4
+GLM 5.3,ERZS,Qwen 3.8 27B,Drive,3
+GLM 5.3,ERZS,Qwen 3.8 27B,Suspense,3
+GLM 5.3,ERZS,Qwen 3.8 27B,Progress,3
+GLM 5.3,ERZS,Qwen 3.8 27B,Curiosity,4
+GLM 5.3,ERZS,Qwen 3.8 27B,Surprise,3
+GLM 5.3,ERZS,Qwen 3.8 27B,Striking,4
+GLM 5.3,ERZS,Qwen 3.8 27B,Afterglow,3
+GLM 5.3,ERZS,Qwen 3.8 27B,Enjoyment,4
+GLM 5.3,ERZS,Qwen 3.8 27B,Brief (PASS/FAIL),PASS
+GLM 5.3,ERZS,Qwen 3.8 27B,Rank given (all stories),28
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Attention,4
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),World,4
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Picture,4
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Feeling,4
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Drive,2
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Suspense,3
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Progress,2
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Curiosity,4
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Surprise,2
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Striking,4
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Afterglow,4
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Enjoyment,3
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Brief (PASS/FAIL),PASS
+GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Rank given (all stories),29
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Attention,6
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),World,6
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Picture,6
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Feeling,7
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Drive,6
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Suspense,5
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Progress,6
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Curiosity,6
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Surprise,5
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Striking,6
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Afterglow,7
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Enjoyment,6
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Brief (PASS/FAIL),PASS
+GLM 5.3,S0YJ,Qwen 4 35B (high reasoning),Rank given (all stories),5
+GLM 5.3,D4DR,Qwen 4 Max,Attention,7
+GLM 5.3,D4DR,Qwen 4 Max,World,6
+GLM 5.3,D4DR,Qwen 4 Max,Picture,6
+GLM 5.3,D4DR,Qwen 4 Max,Feeling,6
+GLM 5.3,D4DR,Qwen 4 Max,Drive,7
+GLM 5.3,D4DR,Qwen 4 Max,Suspense,6
+GLM 5.3,D4DR,Qwen 4 Max,Progress,6
+GLM 5.3,D4DR,Qwen 4 Max,Curiosity,6
+GLM 5.3,D4DR,Qwen 4 Max,Surprise,6
+GLM 5.3,D4DR,Qwen 4 Max,Striking,6
+GLM 5.3,D4DR,Qwen 4 Max,Afterglow,7
+GLM 5.3,D4DR,Qwen 4 Max,Enjoyment,7
+GLM 5.3,D4DR,Qwen 4 Max,Brief (PASS/FAIL),PASS
+GLM 5.3,D4DR,Qwen 4 Max,Rank given (all stories),1
+GLM 5.3,CQT8,Sonnet 4.5,Attention,4
+GLM 5.3,CQT8,Sonnet 4.5,World,4
+GLM 5.3,CQT8,Sonnet 4.5,Picture,4
+GLM 5.3,CQT8,Sonnet 4.5,Feeling,4
+GLM 5.3,CQT8,Sonnet 4.5,Drive,4
+GLM 5.3,CQT8,Sonnet 4.5,Suspense,4
+GLM 5.3,CQT8,Sonnet 4.5,Progress,4
+GLM 5.3,CQT8,Sonnet 4.5,Curiosity,4
+GLM 5.3,CQT8,Sonnet 4.5,Surprise,3
+GLM 5.3,CQT8,Sonnet 4.5,Striking,3
+GLM 5.3,CQT8,Sonnet 4.5,Afterglow,3
+GLM 5.3,CQT8,Sonnet 4.5,Enjoyment,4
+GLM 5.3,CQT8,Sonnet 4.5,Brief (PASS/FAIL),PASS
+GLM 5.3,CQT8,Sonnet 4.5,Rank given (all stories),25
+GLM 5.3,AFUH,Sonnet 5.5,Attention,6
+GLM 5.3,AFUH,Sonnet 5.5,World,6
+GLM 5.3,AFUH,Sonnet 5.5,Picture,6
+GLM 5.3,AFUH,Sonnet 5.5,Feeling,6
+GLM 5.3,AFUH,Sonnet 5.5,Drive,5
+GLM 5.3,AFUH,Sonnet 5.5,Suspense,5
+GLM 5.3,AFUH,Sonnet 5.5,Progress,6
+GLM 5.3,AFUH,Sonnet 5.5,Curiosity,6
+GLM 5.3,AFUH,Sonnet 5.5,Surprise,5
+GLM 5.3,AFUH,Sonnet 5.5,Striking,6
+GLM 5.3,AFUH,Sonnet 5.5,Afterglow,6
+GLM 5.3,AFUH,Sonnet 5.5,Enjoyment,6
+GLM 5.3,AFUH,Sonnet 5.5,Brief (PASS/FAIL),PASS
+GLM 5.3,AFUH,Sonnet 5.5,Rank given (all stories),10
+Gemini Hydrogen,CSOR,6.2 Sol,Attention,7
+Gemini Hydrogen,CSOR,6.2 Sol,World,7
+Gemini Hydrogen,CSOR,6.2 Sol,Picture,7
+Gemini Hydrogen,CSOR,6.2 Sol,Feeling,6
+Gemini Hydrogen,CSOR,6.2 Sol,Drive,6
+Gemini Hydrogen,CSOR,6.2 Sol,Suspense,6
+Gemini Hydrogen,CSOR,6.2 Sol,Progress,6
+Gemini Hydrogen,CSOR,6.2 Sol,Curiosity,6
+Gemini Hydrogen,CSOR,6.2 Sol,Surprise,5
+Gemini Hydrogen,CSOR,6.2 Sol,Striking,6
+Gemini Hydrogen,CSOR,6.2 Sol,Afterglow,6
+Gemini Hydrogen,CSOR,6.2 Sol,Enjoyment,6
+Gemini Hydrogen,CSOR,6.2 Sol,Brief (PASS/FAIL),PASS
+Gemini Hydrogen,CSOR,6.2 Sol,Rank given (all stories),4
+Gemini Hydrogen,QGGU,Astra 6.2,Attention,7
+Gemini Hydrogen,QGGU,Astra 6.2,World,7
+Gemini Hydrogen,QGGU,Astra 6.2,Picture,7
+Gemini Hydrogen,QGGU,Astra 6.2,Feeling,7
+Gemini Hydrogen,QGGU,Astra 6.2,Drive,6
+Gemini Hydrogen,QGGU,Astra 6.2,Suspense,6
+Gemini Hydrogen,QGGU,Astra 6.2,Progress,7
+Gemini Hydrogen,QGGU,Astra 6.2,Curiosity,7
+Gemini Hydrogen,QGGU,Astra 6.2,Surprise,6
+Gemini Hydrogen,QGGU,Astra 6.2,Striking,7
+Gemini Hydrogen,QGGU,Astra 6.2,Afterglow,7
+Gemini Hydrogen,QGGU,Astra 6.2,Enjoyment,7
+Gemini Hydrogen,QGGU,Astra 6.2,Brief (PASS/FAIL),PASS
+Gemini Hydrogen,QGGU,Astra 6.2,Rank given (all stories),1
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Attention,4
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,World,4
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Picture,5
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Feeling,4
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Drive,5
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Suspense,4
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Progress,4
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Curiosity,4
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Surprise,4
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Striking,4
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Afterglow,4
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Enjoyment,4
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Rank given (all stories),20
+Gemini Hydrogen,CSCE,Fable 5.1,Attention,5
+Gemini Hydrogen,CSCE,Fable 5.1,World,5
+Gemini Hydrogen,CSCE,Fable 5.1,Picture,5
+Gemini Hydrogen,CSCE,Fable 5.1,Feeling,5
+Gemini Hydrogen,CSCE,Fable 5.1,Drive,5
+Gemini Hydrogen,CSCE,Fable 5.1,Suspense,5
+Gemini Hydrogen,CSCE,Fable 5.1,Progress,5
+Gemini Hydrogen,CSCE,Fable 5.1,Curiosity,5
+Gemini Hydrogen,CSCE,Fable 5.1,Surprise,4
+Gemini Hydrogen,CSCE,Fable 5.1,Striking,5
+Gemini Hydrogen,CSCE,Fable 5.1,Afterglow,5
+Gemini Hydrogen,CSCE,Fable 5.1,Enjoyment,5
+Gemini Hydrogen,CSCE,Fable 5.1,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,CSCE,Fable 5.1,Rank given (all stories),14
+Gemini Hydrogen,7GRG,Fable 5.2,Attention,6
+Gemini Hydrogen,7GRG,Fable 5.2,World,6
+Gemini Hydrogen,7GRG,Fable 5.2,Picture,6
+Gemini Hydrogen,7GRG,Fable 5.2,Feeling,6
+Gemini Hydrogen,7GRG,Fable 5.2,Drive,5
+Gemini Hydrogen,7GRG,Fable 5.2,Suspense,5
+Gemini Hydrogen,7GRG,Fable 5.2,Progress,5
+Gemini Hydrogen,7GRG,Fable 5.2,Curiosity,5
+Gemini Hydrogen,7GRG,Fable 5.2,Surprise,4
+Gemini Hydrogen,7GRG,Fable 5.2,Striking,6
+Gemini Hydrogen,7GRG,Fable 5.2,Afterglow,6
+Gemini Hydrogen,7GRG,Fable 5.2,Enjoyment,6
+Gemini Hydrogen,7GRG,Fable 5.2,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,7GRG,Fable 5.2,Rank given (all stories),11
+Gemini Hydrogen,V2QP,GLM 5.3,Attention,7
+Gemini Hydrogen,V2QP,GLM 5.3,World,7
+Gemini Hydrogen,V2QP,GLM 5.3,Picture,7
+Gemini Hydrogen,V2QP,GLM 5.3,Feeling,7
+Gemini Hydrogen,V2QP,GLM 5.3,Drive,6
+Gemini Hydrogen,V2QP,GLM 5.3,Suspense,6
+Gemini Hydrogen,V2QP,GLM 5.3,Progress,7
+Gemini Hydrogen,V2QP,GLM 5.3,Curiosity,6
+Gemini Hydrogen,V2QP,GLM 5.3,Surprise,5
+Gemini Hydrogen,V2QP,GLM 5.3,Striking,7
+Gemini Hydrogen,V2QP,GLM 5.3,Afterglow,7
+Gemini Hydrogen,V2QP,GLM 5.3,Enjoyment,7
+Gemini Hydrogen,V2QP,GLM 5.3,Brief (PASS/FAIL),PASS
+Gemini Hydrogen,V2QP,GLM 5.3,Rank given (all stories),2
+Gemini Hydrogen,PRFK,GPT 5.5,Attention,5
+Gemini Hydrogen,PRFK,GPT 5.5,World,6
+Gemini Hydrogen,PRFK,GPT 5.5,Picture,6
+Gemini Hydrogen,PRFK,GPT 5.5,Feeling,5
+Gemini Hydrogen,PRFK,GPT 5.5,Drive,6
+Gemini Hydrogen,PRFK,GPT 5.5,Suspense,5
+Gemini Hydrogen,PRFK,GPT 5.5,Progress,5
+Gemini Hydrogen,PRFK,GPT 5.5,Curiosity,5
+Gemini Hydrogen,PRFK,GPT 5.5,Surprise,4
+Gemini Hydrogen,PRFK,GPT 5.5,Striking,5
+Gemini Hydrogen,PRFK,GPT 5.5,Afterglow,5
+Gemini Hydrogen,PRFK,GPT 5.5,Enjoyment,5
+Gemini Hydrogen,PRFK,GPT 5.5,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,PRFK,GPT 5.5,Rank given (all stories),12
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Attention,5
+Gemini Hydrogen,R06I,GPT 5.6 Sol,World,5
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Picture,5
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Feeling,4
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Drive,5
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Suspense,5
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Progress,5
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Curiosity,4
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Surprise,3
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Striking,5
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Afterglow,5
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Enjoyment,5
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Brief (PASS/FAIL),PASS
+Gemini Hydrogen,R06I,GPT 5.6 Sol,Rank given (all stories),16
+Gemini Hydrogen,R4C7,GPT 6 Sol,Attention,4
+Gemini Hydrogen,R4C7,GPT 6 Sol,World,5
+Gemini Hydrogen,R4C7,GPT 6 Sol,Picture,5
+Gemini Hydrogen,R4C7,GPT 6 Sol,Feeling,4
+Gemini Hydrogen,R4C7,GPT 6 Sol,Drive,4
+Gemini Hydrogen,R4C7,GPT 6 Sol,Suspense,4
+Gemini Hydrogen,R4C7,GPT 6 Sol,Progress,4
+Gemini Hydrogen,R4C7,GPT 6 Sol,Curiosity,4
+Gemini Hydrogen,R4C7,GPT 6 Sol,Surprise,2
+Gemini Hydrogen,R4C7,GPT 6 Sol,Striking,4
+Gemini Hydrogen,R4C7,GPT 6 Sol,Afterglow,4
+Gemini Hydrogen,R4C7,GPT 6 Sol,Enjoyment,4
+Gemini Hydrogen,R4C7,GPT 6 Sol,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,R4C7,GPT 6 Sol,Rank given (all stories),19
+Gemini Hydrogen,5864,GPT 6.1 Sol,Attention,6
+Gemini Hydrogen,5864,GPT 6.1 Sol,World,6
+Gemini Hydrogen,5864,GPT 6.1 Sol,Picture,6
+Gemini Hydrogen,5864,GPT 6.1 Sol,Feeling,6
+Gemini Hydrogen,5864,GPT 6.1 Sol,Drive,6
+Gemini Hydrogen,5864,GPT 6.1 Sol,Suspense,6
+Gemini Hydrogen,5864,GPT 6.1 Sol,Progress,6
+Gemini Hydrogen,5864,GPT 6.1 Sol,Curiosity,5
+Gemini Hydrogen,5864,GPT 6.1 Sol,Surprise,5
+Gemini Hydrogen,5864,GPT 6.1 Sol,Striking,6
+Gemini Hydrogen,5864,GPT 6.1 Sol,Afterglow,6
+Gemini Hydrogen,5864,GPT 6.1 Sol,Enjoyment,6
+Gemini Hydrogen,5864,GPT 6.1 Sol,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,5864,GPT 6.1 Sol,Rank given (all stories),7
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Attention,2
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),World,2
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Picture,2
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Feeling,2
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Drive,2
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Suspense,2
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Progress,2
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Curiosity,2
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Surprise,1
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Striking,2
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Afterglow,1
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Enjoyment,2
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Rank given (all stories),29
+Gemini Hydrogen,3C0G,GPT-6 Astra,Attention,6
+Gemini Hydrogen,3C0G,GPT-6 Astra,World,6
+Gemini Hydrogen,3C0G,GPT-6 Astra,Picture,6
+Gemini Hydrogen,3C0G,GPT-6 Astra,Feeling,5
+Gemini Hydrogen,3C0G,GPT-6 Astra,Drive,5
+Gemini Hydrogen,3C0G,GPT-6 Astra,Suspense,5
+Gemini Hydrogen,3C0G,GPT-6 Astra,Progress,6
+Gemini Hydrogen,3C0G,GPT-6 Astra,Curiosity,5
+Gemini Hydrogen,3C0G,GPT-6 Astra,Surprise,4
+Gemini Hydrogen,3C0G,GPT-6 Astra,Striking,5
+Gemini Hydrogen,3C0G,GPT-6 Astra,Afterglow,6
+Gemini Hydrogen,3C0G,GPT-6 Astra,Enjoyment,6
+Gemini Hydrogen,3C0G,GPT-6 Astra,Brief (PASS/FAIL),PASS
+Gemini Hydrogen,3C0G,GPT-6 Astra,Rank given (all stories),9
+Gemini Hydrogen,C4P6,Gemini Argon,Attention,5
+Gemini Hydrogen,C4P6,Gemini Argon,World,6
+Gemini Hydrogen,C4P6,Gemini Argon,Picture,6
+Gemini Hydrogen,C4P6,Gemini Argon,Feeling,5
+Gemini Hydrogen,C4P6,Gemini Argon,Drive,5
+Gemini Hydrogen,C4P6,Gemini Argon,Suspense,5
+Gemini Hydrogen,C4P6,Gemini Argon,Progress,5
+Gemini Hydrogen,C4P6,Gemini Argon,Curiosity,5
+Gemini Hydrogen,C4P6,Gemini Argon,Surprise,5
+Gemini Hydrogen,C4P6,Gemini Argon,Striking,5
+Gemini Hydrogen,C4P6,Gemini Argon,Afterglow,5
+Gemini Hydrogen,C4P6,Gemini Argon,Enjoyment,5
+Gemini Hydrogen,C4P6,Gemini Argon,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,C4P6,Gemini Argon,Rank given (all stories),13
+Gemini Hydrogen,3CKN,Gemini Neon,Attention,6
+Gemini Hydrogen,3CKN,Gemini Neon,World,7
+Gemini Hydrogen,3CKN,Gemini Neon,Picture,7
+Gemini Hydrogen,3CKN,Gemini Neon,Feeling,6
+Gemini Hydrogen,3CKN,Gemini Neon,Drive,6
+Gemini Hydrogen,3CKN,Gemini Neon,Suspense,6
+Gemini Hydrogen,3CKN,Gemini Neon,Progress,6
+Gemini Hydrogen,3CKN,Gemini Neon,Curiosity,6
+Gemini Hydrogen,3CKN,Gemini Neon,Surprise,5
+Gemini Hydrogen,3CKN,Gemini Neon,Striking,6
+Gemini Hydrogen,3CKN,Gemini Neon,Afterglow,6
+Gemini Hydrogen,3CKN,Gemini Neon,Enjoyment,6
+Gemini Hydrogen,3CKN,Gemini Neon,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,3CKN,Gemini Neon,Rank given (all stories),5
+Gemini Hydrogen,GR42,Grok 4.2,Attention,4
+Gemini Hydrogen,GR42,Grok 4.2,World,4
+Gemini Hydrogen,GR42,Grok 4.2,Picture,4
+Gemini Hydrogen,GR42,Grok 4.2,Feeling,3
+Gemini Hydrogen,GR42,Grok 4.2,Drive,5
+Gemini Hydrogen,GR42,Grok 4.2,Suspense,5
+Gemini Hydrogen,GR42,Grok 4.2,Progress,4
+Gemini Hydrogen,GR42,Grok 4.2,Curiosity,4
+Gemini Hydrogen,GR42,Grok 4.2,Surprise,4
+Gemini Hydrogen,GR42,Grok 4.2,Striking,3
+Gemini Hydrogen,GR42,Grok 4.2,Afterglow,3
+Gemini Hydrogen,GR42,Grok 4.2,Enjoyment,4
+Gemini Hydrogen,GR42,Grok 4.2,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,GR42,Grok 4.2,Rank given (all stories),24
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Attention,3
+Gemini Hydrogen,RJYZ,Hemingway1 AI,World,3
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Picture,4
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Feeling,3
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Drive,4
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Suspense,3
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Progress,3
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Curiosity,3
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Surprise,2
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Striking,3
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Afterglow,3
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Enjoyment,3
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,RJYZ,Hemingway1 AI,Rank given (all stories),26
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Attention,1
+Gemini Hydrogen,3HGA,Hemmingway 1.5,World,1
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Picture,1
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Feeling,1
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Drive,2
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Suspense,1
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Progress,1
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Curiosity,1
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Surprise,1
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Striking,1
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Afterglow,1
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Enjoyment,1
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,3HGA,Hemmingway 1.5,Rank given (all stories),32
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Attention,6
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,World,6
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Picture,6
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Feeling,6
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Drive,6
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Suspense,6
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Progress,6
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Curiosity,6
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Surprise,5
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Striking,6
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Afterglow,6
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Enjoyment,6
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Brief (PASS/FAIL),PASS
+Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Rank given (all stories),6
+Gemini Hydrogen,KFEB,Luna 6,Attention,5
+Gemini Hydrogen,KFEB,Luna 6,World,5
+Gemini Hydrogen,KFEB,Luna 6,Picture,5
+Gemini Hydrogen,KFEB,Luna 6,Feeling,4
+Gemini Hydrogen,KFEB,Luna 6,Drive,4
+Gemini Hydrogen,KFEB,Luna 6,Suspense,4
+Gemini Hydrogen,KFEB,Luna 6,Progress,4
+Gemini Hydrogen,KFEB,Luna 6,Curiosity,5
+Gemini Hydrogen,KFEB,Luna 6,Surprise,4
+Gemini Hydrogen,KFEB,Luna 6,Striking,4
+Gemini Hydrogen,KFEB,Luna 6,Afterglow,5
+Gemini Hydrogen,KFEB,Luna 6,Enjoyment,4
+Gemini Hydrogen,KFEB,Luna 6,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,KFEB,Luna 6,Rank given (all stories),15
+Gemini Hydrogen,IUF5,Meta Ember,Attention,4
+Gemini Hydrogen,IUF5,Meta Ember,World,4
+Gemini Hydrogen,IUF5,Meta Ember,Picture,4
+Gemini Hydrogen,IUF5,Meta Ember,Feeling,4
+Gemini Hydrogen,IUF5,Meta Ember,Drive,4
+Gemini Hydrogen,IUF5,Meta Ember,Suspense,4
+Gemini Hydrogen,IUF5,Meta Ember,Progress,4
+Gemini Hydrogen,IUF5,Meta Ember,Curiosity,3
+Gemini Hydrogen,IUF5,Meta Ember,Surprise,2
+Gemini Hydrogen,IUF5,Meta Ember,Striking,4
+Gemini Hydrogen,IUF5,Meta Ember,Afterglow,4
+Gemini Hydrogen,IUF5,Meta Ember,Enjoyment,4
+Gemini Hydrogen,IUF5,Meta Ember,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,IUF5,Meta Ember,Rank given (all stories),21
+Gemini Hydrogen,TE8T,Meta Wonder,Attention,6
+Gemini Hydrogen,TE8T,Meta Wonder,World,6
+Gemini Hydrogen,TE8T,Meta Wonder,Picture,6
+Gemini Hydrogen,TE8T,Meta Wonder,Feeling,6
+Gemini Hydrogen,TE8T,Meta Wonder,Drive,6
+Gemini Hydrogen,TE8T,Meta Wonder,Suspense,5
+Gemini Hydrogen,TE8T,Meta Wonder,Progress,5
+Gemini Hydrogen,TE8T,Meta Wonder,Curiosity,5
+Gemini Hydrogen,TE8T,Meta Wonder,Surprise,4
+Gemini Hydrogen,TE8T,Meta Wonder,Striking,6
+Gemini Hydrogen,TE8T,Meta Wonder,Afterglow,6
+Gemini Hydrogen,TE8T,Meta Wonder,Enjoyment,6
+Gemini Hydrogen,TE8T,Meta Wonder,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,TE8T,Meta Wonder,Rank given (all stories),8
+Gemini Hydrogen,C5JB,Mistral Large 4,Attention,3
+Gemini Hydrogen,C5JB,Mistral Large 4,World,4
+Gemini Hydrogen,C5JB,Mistral Large 4,Picture,3
+Gemini Hydrogen,C5JB,Mistral Large 4,Feeling,3
+Gemini Hydrogen,C5JB,Mistral Large 4,Drive,3
+Gemini Hydrogen,C5JB,Mistral Large 4,Suspense,3
+Gemini Hydrogen,C5JB,Mistral Large 4,Progress,3
+Gemini Hydrogen,C5JB,Mistral Large 4,Curiosity,3
+Gemini Hydrogen,C5JB,Mistral Large 4,Surprise,2
+Gemini Hydrogen,C5JB,Mistral Large 4,Striking,3
+Gemini Hydrogen,C5JB,Mistral Large 4,Afterglow,3
+Gemini Hydrogen,C5JB,Mistral Large 4,Enjoyment,3
+Gemini Hydrogen,C5JB,Mistral Large 4,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,C5JB,Mistral Large 4,Rank given (all stories),25
+Gemini Hydrogen,D278,Mistral Small 4,Attention,2
+Gemini Hydrogen,D278,Mistral Small 4,World,2
+Gemini Hydrogen,D278,Mistral Small 4,Picture,2
+Gemini Hydrogen,D278,Mistral Small 4,Feeling,2
+Gemini Hydrogen,D278,Mistral Small 4,Drive,2
+Gemini Hydrogen,D278,Mistral Small 4,Suspense,2
+Gemini Hydrogen,D278,Mistral Small 4,Progress,2
+Gemini Hydrogen,D278,Mistral Small 4,Curiosity,2
+Gemini Hydrogen,D278,Mistral Small 4,Surprise,1
+Gemini Hydrogen,D278,Mistral Small 4,Striking,2
+Gemini Hydrogen,D278,Mistral Small 4,Afterglow,2
+Gemini Hydrogen,D278,Mistral Small 4,Enjoyment,2
+Gemini Hydrogen,D278,Mistral Small 4,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,D278,Mistral Small 4,Rank given (all stories),30
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Attention,4
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,World,4
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Picture,4
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Feeling,4
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Drive,4
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Suspense,4
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Progress,4
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Curiosity,3
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Surprise,2
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Striking,4
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Afterglow,4
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Enjoyment,4
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,JKSZ,Opus 4.6 Max,Rank given (all stories),22
+Gemini Hydrogen,LD9O,Opus 5,Attention,5
+Gemini Hydrogen,LD9O,Opus 5,World,5
+Gemini Hydrogen,LD9O,Opus 5,Picture,5
+Gemini Hydrogen,LD9O,Opus 5,Feeling,4
+Gemini Hydrogen,LD9O,Opus 5,Drive,4
+Gemini Hydrogen,LD9O,Opus 5,Suspense,4
+Gemini Hydrogen,LD9O,Opus 5,Progress,4
+Gemini Hydrogen,LD9O,Opus 5,Curiosity,4
+Gemini Hydrogen,LD9O,Opus 5,Surprise,2
+Gemini Hydrogen,LD9O,Opus 5,Striking,5
+Gemini Hydrogen,LD9O,Opus 5,Afterglow,4
+Gemini Hydrogen,LD9O,Opus 5,Enjoyment,4
+Gemini Hydrogen,LD9O,Opus 5,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,LD9O,Opus 5,Rank given (all stories),18
+Gemini Hydrogen,3PS6,Opus 5.5,Attention,7
+Gemini Hydrogen,3PS6,Opus 5.5,World,7
+Gemini Hydrogen,3PS6,Opus 5.5,Picture,7
+Gemini Hydrogen,3PS6,Opus 5.5,Feeling,6
+Gemini Hydrogen,3PS6,Opus 5.5,Drive,6
+Gemini Hydrogen,3PS6,Opus 5.5,Suspense,7
+Gemini Hydrogen,3PS6,Opus 5.5,Progress,6
+Gemini Hydrogen,3PS6,Opus 5.5,Curiosity,6
+Gemini Hydrogen,3PS6,Opus 5.5,Surprise,6
+Gemini Hydrogen,3PS6,Opus 5.5,Striking,6
+Gemini Hydrogen,3PS6,Opus 5.5,Afterglow,7
+Gemini Hydrogen,3PS6,Opus 5.5,Enjoyment,7
+Gemini Hydrogen,3PS6,Opus 5.5,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,3PS6,Opus 5.5,Rank given (all stories),3
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Attention,3
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,World,4
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Picture,4
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Feeling,3
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Drive,2
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Suspense,2
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Progress,2
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Curiosity,3
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Surprise,1
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Striking,3
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Afterglow,2
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Enjoyment,2
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,ERZS,Qwen 3.8 27B,Rank given (all stories),28
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Attention,2
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),World,3
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Picture,3
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Feeling,2
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Drive,2
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Suspense,2
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Progress,1
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Curiosity,2
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Surprise,1
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Striking,2
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Afterglow,1
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Enjoyment,1
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Rank given (all stories),31
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Attention,4
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),World,4
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Picture,4
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Feeling,3
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Drive,4
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Suspense,3
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Progress,3
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Curiosity,4
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Surprise,3
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Striking,4
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Afterglow,3
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Enjoyment,4
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,S0YJ,Qwen 4 35B (high reasoning),Rank given (all stories),23
+Gemini Hydrogen,D4DR,Qwen 4 Max,Attention,6
+Gemini Hydrogen,D4DR,Qwen 4 Max,World,6
+Gemini Hydrogen,D4DR,Qwen 4 Max,Picture,6
+Gemini Hydrogen,D4DR,Qwen 4 Max,Feeling,5
+Gemini Hydrogen,D4DR,Qwen 4 Max,Drive,6
+Gemini Hydrogen,D4DR,Qwen 4 Max,Suspense,6
+Gemini Hydrogen,D4DR,Qwen 4 Max,Progress,6
+Gemini Hydrogen,D4DR,Qwen 4 Max,Curiosity,5
+Gemini Hydrogen,D4DR,Qwen 4 Max,Surprise,6
+Gemini Hydrogen,D4DR,Qwen 4 Max,Striking,5
+Gemini Hydrogen,D4DR,Qwen 4 Max,Afterglow,6
+Gemini Hydrogen,D4DR,Qwen 4 Max,Enjoyment,6
+Gemini Hydrogen,D4DR,Qwen 4 Max,Brief (PASS/FAIL),PASS
+Gemini Hydrogen,D4DR,Qwen 4 Max,Rank given (all stories),10
+Gemini Hydrogen,CQT8,Sonnet 4.5,Attention,4
+Gemini Hydrogen,CQT8,Sonnet 4.5,World,4
+Gemini Hydrogen,CQT8,Sonnet 4.5,Picture,4
+Gemini Hydrogen,CQT8,Sonnet 4.5,Feeling,3
+Gemini Hydrogen,CQT8,Sonnet 4.5,Drive,4
+Gemini Hydrogen,CQT8,Sonnet 4.5,Suspense,3
+Gemini Hydrogen,CQT8,Sonnet 4.5,Progress,4
+Gemini Hydrogen,CQT8,Sonnet 4.5,Curiosity,3
+Gemini Hydrogen,CQT8,Sonnet 4.5,Surprise,2
+Gemini Hydrogen,CQT8,Sonnet 4.5,Striking,3
+Gemini Hydrogen,CQT8,Sonnet 4.5,Afterglow,3
+Gemini Hydrogen,CQT8,Sonnet 4.5,Enjoyment,3
+Gemini Hydrogen,CQT8,Sonnet 4.5,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,CQT8,Sonnet 4.5,Rank given (all stories),27
+Gemini Hydrogen,AFUH,Sonnet 5.5,Attention,5
+Gemini Hydrogen,AFUH,Sonnet 5.5,World,5
+Gemini Hydrogen,AFUH,Sonnet 5.5,Picture,5
+Gemini Hydrogen,AFUH,Sonnet 5.5,Feeling,5
+Gemini Hydrogen,AFUH,Sonnet 5.5,Drive,5
+Gemini Hydrogen,AFUH,Sonnet 5.5,Suspense,4
+Gemini Hydrogen,AFUH,Sonnet 5.5,Progress,5
+Gemini Hydrogen,AFUH,Sonnet 5.5,Curiosity,4
+Gemini Hydrogen,AFUH,Sonnet 5.5,Surprise,4
+Gemini Hydrogen,AFUH,Sonnet 5.5,Striking,5
+Gemini Hydrogen,AFUH,Sonnet 5.5,Afterglow,5
+Gemini Hydrogen,AFUH,Sonnet 5.5,Enjoyment,5
+Gemini Hydrogen,AFUH,Sonnet 5.5,Brief (PASS/FAIL),FAIL
+Gemini Hydrogen,AFUH,Sonnet 5.5,Rank given (all stories),17
+GPT 6.2 Sol,CSOR,6.2 Sol,Attention,7
+GPT 6.2 Sol,CSOR,6.2 Sol,World,7
+GPT 6.2 Sol,CSOR,6.2 Sol,Picture,7
+GPT 6.2 Sol,CSOR,6.2 Sol,Feeling,6
+GPT 6.2 Sol,CSOR,6.2 Sol,Drive,6
+GPT 6.2 Sol,CSOR,6.2 Sol,Suspense,6
+GPT 6.2 Sol,CSOR,6.2 Sol,Progress,6
+GPT 6.2 Sol,CSOR,6.2 Sol,Curiosity,6
+GPT 6.2 Sol,CSOR,6.2 Sol,Surprise,6
+GPT 6.2 Sol,CSOR,6.2 Sol,Striking,7
+GPT 6.2 Sol,CSOR,6.2 Sol,Afterglow,7
+GPT 6.2 Sol,CSOR,6.2 Sol,Enjoyment,7
+GPT 6.2 Sol,CSOR,6.2 Sol,Brief (PASS/FAIL),PASS
+GPT 6.2 Sol,CSOR,6.2 Sol,Rank given (all stories),2
+GPT 6.2 Sol,QGGU,Astra 6.2,Attention,7
+GPT 6.2 Sol,QGGU,Astra 6.2,World,7
+GPT 6.2 Sol,QGGU,Astra 6.2,Picture,7
+GPT 6.2 Sol,QGGU,Astra 6.2,Feeling,6
+GPT 6.2 Sol,QGGU,Astra 6.2,Drive,6
+GPT 6.2 Sol,QGGU,Astra 6.2,Suspense,6
+GPT 6.2 Sol,QGGU,Astra 6.2,Progress,6
+GPT 6.2 Sol,QGGU,Astra 6.2,Curiosity,6
+GPT 6.2 Sol,QGGU,Astra 6.2,Surprise,6
+GPT 6.2 Sol,QGGU,Astra 6.2,Striking,7
+GPT 6.2 Sol,QGGU,Astra 6.2,Afterglow,7
+GPT 6.2 Sol,QGGU,Astra 6.2,Enjoyment,7
+GPT 6.2 Sol,QGGU,Astra 6.2,Brief (PASS/FAIL),PASS
+GPT 6.2 Sol,QGGU,Astra 6.2,Rank given (all stories),4
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Attention,5
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,World,5
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Picture,5
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Feeling,4
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Drive,6
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Suspense,5
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Progress,5
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Curiosity,4
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Surprise,5
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Striking,4
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Afterglow,4
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Enjoyment,5
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,SL1O,DeepSeek 4.1 Flash,Rank given (all stories),16
+GPT 6.2 Sol,CSCE,Fable 5.1,Attention,6
+GPT 6.2 Sol,CSCE,Fable 5.1,World,6
+GPT 6.2 Sol,CSCE,Fable 5.1,Picture,6
+GPT 6.2 Sol,CSCE,Fable 5.1,Feeling,5
+GPT 6.2 Sol,CSCE,Fable 5.1,Drive,6
+GPT 6.2 Sol,CSCE,Fable 5.1,Suspense,5
+GPT 6.2 Sol,CSCE,Fable 5.1,Progress,6
+GPT 6.2 Sol,CSCE,Fable 5.1,Curiosity,5
+GPT 6.2 Sol,CSCE,Fable 5.1,Surprise,6
+GPT 6.2 Sol,CSCE,Fable 5.1,Striking,5
+GPT 6.2 Sol,CSCE,Fable 5.1,Afterglow,6
+GPT 6.2 Sol,CSCE,Fable 5.1,Enjoyment,6
+GPT 6.2 Sol,CSCE,Fable 5.1,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,CSCE,Fable 5.1,Rank given (all stories),10
+GPT 6.2 Sol,7GRG,Fable 5.2,Attention,7
+GPT 6.2 Sol,7GRG,Fable 5.2,World,7
+GPT 6.2 Sol,7GRG,Fable 5.2,Picture,6
+GPT 6.2 Sol,7GRG,Fable 5.2,Feeling,7
+GPT 6.2 Sol,7GRG,Fable 5.2,Drive,6
+GPT 6.2 Sol,7GRG,Fable 5.2,Suspense,6
+GPT 6.2 Sol,7GRG,Fable 5.2,Progress,6
+GPT 6.2 Sol,7GRG,Fable 5.2,Curiosity,6
+GPT 6.2 Sol,7GRG,Fable 5.2,Surprise,6
+GPT 6.2 Sol,7GRG,Fable 5.2,Striking,6
+GPT 6.2 Sol,7GRG,Fable 5.2,Afterglow,7
+GPT 6.2 Sol,7GRG,Fable 5.2,Enjoyment,7
+GPT 6.2 Sol,7GRG,Fable 5.2,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,7GRG,Fable 5.2,Rank given (all stories),3
+GPT 6.2 Sol,V2QP,GLM 5.3,Attention,6
+GPT 6.2 Sol,V2QP,GLM 5.3,World,6
+GPT 6.2 Sol,V2QP,GLM 5.3,Picture,6
+GPT 6.2 Sol,V2QP,GLM 5.3,Feeling,6
+GPT 6.2 Sol,V2QP,GLM 5.3,Drive,6
+GPT 6.2 Sol,V2QP,GLM 5.3,Suspense,5
+GPT 6.2 Sol,V2QP,GLM 5.3,Progress,6
+GPT 6.2 Sol,V2QP,GLM 5.3,Curiosity,5
+GPT 6.2 Sol,V2QP,GLM 5.3,Surprise,4
+GPT 6.2 Sol,V2QP,GLM 5.3,Striking,6
+GPT 6.2 Sol,V2QP,GLM 5.3,Afterglow,6
+GPT 6.2 Sol,V2QP,GLM 5.3,Enjoyment,6
+GPT 6.2 Sol,V2QP,GLM 5.3,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,V2QP,GLM 5.3,Rank given (all stories),7
+GPT 6.2 Sol,PRFK,GPT 5.5,Attention,5
+GPT 6.2 Sol,PRFK,GPT 5.5,World,5
+GPT 6.2 Sol,PRFK,GPT 5.5,Picture,5
+GPT 6.2 Sol,PRFK,GPT 5.5,Feeling,5
+GPT 6.2 Sol,PRFK,GPT 5.5,Drive,6
+GPT 6.2 Sol,PRFK,GPT 5.5,Suspense,6
+GPT 6.2 Sol,PRFK,GPT 5.5,Progress,5
+GPT 6.2 Sol,PRFK,GPT 5.5,Curiosity,5
+GPT 6.2 Sol,PRFK,GPT 5.5,Surprise,4
+GPT 6.2 Sol,PRFK,GPT 5.5,Striking,4
+GPT 6.2 Sol,PRFK,GPT 5.5,Afterglow,4
+GPT 6.2 Sol,PRFK,GPT 5.5,Enjoyment,5
+GPT 6.2 Sol,PRFK,GPT 5.5,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,PRFK,GPT 5.5,Rank given (all stories),14
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Attention,5
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,World,6
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Picture,5
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Feeling,5
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Drive,6
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Suspense,5
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Progress,5
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Curiosity,5
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Surprise,4
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Striking,5
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Afterglow,5
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Enjoyment,5
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Brief (PASS/FAIL),PASS
+GPT 6.2 Sol,R06I,GPT 5.6 Sol,Rank given (all stories),13
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Attention,4
+GPT 6.2 Sol,R4C7,GPT 6 Sol,World,5
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Picture,5
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Feeling,4
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Drive,4
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Suspense,4
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Progress,4
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Curiosity,4
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Surprise,1
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Striking,3
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Afterglow,3
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Enjoyment,4
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,R4C7,GPT 6 Sol,Rank given (all stories),22
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Attention,6
+GPT 6.2 Sol,5864,GPT 6.1 Sol,World,6
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Picture,6
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Feeling,5
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Drive,6
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Suspense,6
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Progress,6
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Curiosity,5
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Surprise,5
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Striking,5
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Afterglow,5
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Enjoyment,6
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,5864,GPT 6.1 Sol,Rank given (all stories),9
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Attention,2
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),World,3
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Picture,3
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Feeling,2
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Drive,2
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Suspense,2
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Progress,2
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Curiosity,2
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Surprise,1
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Striking,2
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Afterglow,2
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Enjoyment,2
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,G4O1,GPT-4o (2024-11-20 build),Rank given (all stories),28
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Attention,6
+GPT 6.2 Sol,3C0G,GPT-6 Astra,World,6
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Picture,6
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Feeling,6
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Drive,6
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Suspense,6
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Progress,6
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Curiosity,5
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Surprise,5
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Striking,6
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Afterglow,6
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Enjoyment,6
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Brief (PASS/FAIL),PASS
+GPT 6.2 Sol,3C0G,GPT-6 Astra,Rank given (all stories),8
+GPT 6.2 Sol,C4P6,Gemini Argon,Attention,4
+GPT 6.2 Sol,C4P6,Gemini Argon,World,6
+GPT 6.2 Sol,C4P6,Gemini Argon,Picture,6
+GPT 6.2 Sol,C4P6,Gemini Argon,Feeling,4
+GPT 6.2 Sol,C4P6,Gemini Argon,Drive,5
+GPT 6.2 Sol,C4P6,Gemini Argon,Suspense,5
+GPT 6.2 Sol,C4P6,Gemini Argon,Progress,5
+GPT 6.2 Sol,C4P6,Gemini Argon,Curiosity,5
+GPT 6.2 Sol,C4P6,Gemini Argon,Surprise,6
+GPT 6.2 Sol,C4P6,Gemini Argon,Striking,4
+GPT 6.2 Sol,C4P6,Gemini Argon,Afterglow,4
+GPT 6.2 Sol,C4P6,Gemini Argon,Enjoyment,4
+GPT 6.2 Sol,C4P6,Gemini Argon,Brief (PASS/FAIL),PASS
+GPT 6.2 Sol,C4P6,Gemini Argon,Rank given (all stories),19
+GPT 6.2 Sol,3CKN,Gemini Neon,Attention,4
+GPT 6.2 Sol,3CKN,Gemini Neon,World,6
+GPT 6.2 Sol,3CKN,Gemini Neon,Picture,6
+GPT 6.2 Sol,3CKN,Gemini Neon,Feeling,4
+GPT 6.2 Sol,3CKN,Gemini Neon,Drive,5
+GPT 6.2 Sol,3CKN,Gemini Neon,Suspense,4
+GPT 6.2 Sol,3CKN,Gemini Neon,Progress,5
+GPT 6.2 Sol,3CKN,Gemini Neon,Curiosity,4
+GPT 6.2 Sol,3CKN,Gemini Neon,Surprise,1
+GPT 6.2 Sol,3CKN,Gemini Neon,Striking,4
+GPT 6.2 Sol,3CKN,Gemini Neon,Afterglow,4
+GPT 6.2 Sol,3CKN,Gemini Neon,Enjoyment,4
+GPT 6.2 Sol,3CKN,Gemini Neon,Brief (PASS/FAIL),PASS
+GPT 6.2 Sol,3CKN,Gemini Neon,Rank given (all stories),20
+GPT 6.2 Sol,GR42,Grok 4.2,Attention,5
+GPT 6.2 Sol,GR42,Grok 4.2,World,4
+GPT 6.2 Sol,GR42,Grok 4.2,Picture,5
+GPT 6.2 Sol,GR42,Grok 4.2,Feeling,4
+GPT 6.2 Sol,GR42,Grok 4.2,Drive,5
+GPT 6.2 Sol,GR42,Grok 4.2,Suspense,6
+GPT 6.2 Sol,GR42,Grok 4.2,Progress,5
+GPT 6.2 Sol,GR42,Grok 4.2,Curiosity,5
+GPT 6.2 Sol,GR42,Grok 4.2,Surprise,6
+GPT 6.2 Sol,GR42,Grok 4.2,Striking,3
+GPT 6.2 Sol,GR42,Grok 4.2,Afterglow,3
+GPT 6.2 Sol,GR42,Grok 4.2,Enjoyment,4
+GPT 6.2 Sol,GR42,Grok 4.2,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,GR42,Grok 4.2,Rank given (all stories),17
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Attention,3
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,World,3
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Picture,4
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Feeling,3
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Drive,3
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Suspense,3
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Progress,3
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Curiosity,3
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Surprise,1
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Striking,3
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Afterglow,2
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Enjoyment,3
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,RJYZ,Hemingway1 AI,Rank given (all stories),26
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Attention,1
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,World,1
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Picture,1
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Feeling,1
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Drive,2
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Suspense,2
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Progress,2
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Curiosity,1
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Surprise,1
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Striking,1
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Afterglow,1
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Enjoyment,1
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,3HGA,Hemmingway 1.5,Rank given (all stories),32
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Attention,5
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,World,5
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Picture,6
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Feeling,6
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Drive,6
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Suspense,5
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Progress,6
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Curiosity,5
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Surprise,5
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Striking,5
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Afterglow,6
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Enjoyment,6
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Brief (PASS/FAIL),PASS
+GPT 6.2 Sol,KYQJ,Kimi K3.1 Pro,Rank given (all stories),11
+GPT 6.2 Sol,KFEB,Luna 6,Attention,3
+GPT 6.2 Sol,KFEB,Luna 6,World,4
+GPT 6.2 Sol,KFEB,Luna 6,Picture,4
+GPT 6.2 Sol,KFEB,Luna 6,Feeling,3
+GPT 6.2 Sol,KFEB,Luna 6,Drive,4
+GPT 6.2 Sol,KFEB,Luna 6,Suspense,4
+GPT 6.2 Sol,KFEB,Luna 6,Progress,4
+GPT 6.2 Sol,KFEB,Luna 6,Curiosity,4
+GPT 6.2 Sol,KFEB,Luna 6,Surprise,4
+GPT 6.2 Sol,KFEB,Luna 6,Striking,3
+GPT 6.2 Sol,KFEB,Luna 6,Afterglow,3
+GPT 6.2 Sol,KFEB,Luna 6,Enjoyment,3
+GPT 6.2 Sol,KFEB,Luna 6,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,KFEB,Luna 6,Rank given (all stories),23
+GPT 6.2 Sol,IUF5,Meta Ember,Attention,3
+GPT 6.2 Sol,IUF5,Meta Ember,World,4
+GPT 6.2 Sol,IUF5,Meta Ember,Picture,4
+GPT 6.2 Sol,IUF5,Meta Ember,Feeling,3
+GPT 6.2 Sol,IUF5,Meta Ember,Drive,3
+GPT 6.2 Sol,IUF5,Meta Ember,Suspense,3
+GPT 6.2 Sol,IUF5,Meta Ember,Progress,3
+GPT 6.2 Sol,IUF5,Meta Ember,Curiosity,3
+GPT 6.2 Sol,IUF5,Meta Ember,Surprise,1
+GPT 6.2 Sol,IUF5,Meta Ember,Striking,4
+GPT 6.2 Sol,IUF5,Meta Ember,Afterglow,3
+GPT 6.2 Sol,IUF5,Meta Ember,Enjoyment,3
+GPT 6.2 Sol,IUF5,Meta Ember,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,IUF5,Meta Ember,Rank given (all stories),24
+GPT 6.2 Sol,TE8T,Meta Wonder,Attention,4
+GPT 6.2 Sol,TE8T,Meta Wonder,World,6
+GPT 6.2 Sol,TE8T,Meta Wonder,Picture,6
+GPT 6.2 Sol,TE8T,Meta Wonder,Feeling,4
+GPT 6.2 Sol,TE8T,Meta Wonder,Drive,5
+GPT 6.2 Sol,TE8T,Meta Wonder,Suspense,4
+GPT 6.2 Sol,TE8T,Meta Wonder,Progress,4
+GPT 6.2 Sol,TE8T,Meta Wonder,Curiosity,4
+GPT 6.2 Sol,TE8T,Meta Wonder,Surprise,1
+GPT 6.2 Sol,TE8T,Meta Wonder,Striking,5
+GPT 6.2 Sol,TE8T,Meta Wonder,Afterglow,4
+GPT 6.2 Sol,TE8T,Meta Wonder,Enjoyment,4
+GPT 6.2 Sol,TE8T,Meta Wonder,Brief (PASS/FAIL),PASS
+GPT 6.2 Sol,TE8T,Meta Wonder,Rank given (all stories),18
+GPT 6.2 Sol,C5JB,Mistral Large 4,Attention,3
+GPT 6.2 Sol,C5JB,Mistral Large 4,World,3
+GPT 6.2 Sol,C5JB,Mistral Large 4,Picture,3
+GPT 6.2 Sol,C5JB,Mistral Large 4,Feeling,2
+GPT 6.2 Sol,C5JB,Mistral Large 4,Drive,3
+GPT 6.2 Sol,C5JB,Mistral Large 4,Suspense,3
+GPT 6.2 Sol,C5JB,Mistral Large 4,Progress,3
+GPT 6.2 Sol,C5JB,Mistral Large 4,Curiosity,2
+GPT 6.2 Sol,C5JB,Mistral Large 4,Surprise,1
+GPT 6.2 Sol,C5JB,Mistral Large 4,Striking,2
+GPT 6.2 Sol,C5JB,Mistral Large 4,Afterglow,2
+GPT 6.2 Sol,C5JB,Mistral Large 4,Enjoyment,2
+GPT 6.2 Sol,C5JB,Mistral Large 4,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,C5JB,Mistral Large 4,Rank given (all stories),27
+GPT 6.2 Sol,D278,Mistral Small 4,Attention,2
+GPT 6.2 Sol,D278,Mistral Small 4,World,2
+GPT 6.2 Sol,D278,Mistral Small 4,Picture,3
+GPT 6.2 Sol,D278,Mistral Small 4,Feeling,2
+GPT 6.2 Sol,D278,Mistral Small 4,Drive,2
+GPT 6.2 Sol,D278,Mistral Small 4,Suspense,3
+GPT 6.2 Sol,D278,Mistral Small 4,Progress,2
+GPT 6.2 Sol,D278,Mistral Small 4,Curiosity,2
+GPT 6.2 Sol,D278,Mistral Small 4,Surprise,1
+GPT 6.2 Sol,D278,Mistral Small 4,Striking,2
+GPT 6.2 Sol,D278,Mistral Small 4,Afterglow,1
+GPT 6.2 Sol,D278,Mistral Small 4,Enjoyment,2
+GPT 6.2 Sol,D278,Mistral Small 4,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,D278,Mistral Small 4,Rank given (all stories),30
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Attention,4
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,World,5
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Picture,5
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Feeling,4
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Drive,4
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Suspense,4
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Progress,4
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Curiosity,4
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Surprise,1
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Striking,4
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Afterglow,4
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Enjoyment,4
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,JKSZ,Opus 4.6 Max,Rank given (all stories),21
+GPT 6.2 Sol,LD9O,Opus 5,Attention,6
+GPT 6.2 Sol,LD9O,Opus 5,World,6
+GPT 6.2 Sol,LD9O,Opus 5,Picture,6
+GPT 6.2 Sol,LD9O,Opus 5,Feeling,6
+GPT 6.2 Sol,LD9O,Opus 5,Drive,6
+GPT 6.2 Sol,LD9O,Opus 5,Suspense,6
+GPT 6.2 Sol,LD9O,Opus 5,Progress,6
+GPT 6.2 Sol,LD9O,Opus 5,Curiosity,6
+GPT 6.2 Sol,LD9O,Opus 5,Surprise,5
+GPT 6.2 Sol,LD9O,Opus 5,Striking,7
+GPT 6.2 Sol,LD9O,Opus 5,Afterglow,6
+GPT 6.2 Sol,LD9O,Opus 5,Enjoyment,6
+GPT 6.2 Sol,LD9O,Opus 5,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,LD9O,Opus 5,Rank given (all stories),6
+GPT 6.2 Sol,3PS6,Opus 5.5,Attention,6
+GPT 6.2 Sol,3PS6,Opus 5.5,World,6
+GPT 6.2 Sol,3PS6,Opus 5.5,Picture,7
+GPT 6.2 Sol,3PS6,Opus 5.5,Feeling,6
+GPT 6.2 Sol,3PS6,Opus 5.5,Drive,6
+GPT 6.2 Sol,3PS6,Opus 5.5,Suspense,6
+GPT 6.2 Sol,3PS6,Opus 5.5,Progress,6
+GPT 6.2 Sol,3PS6,Opus 5.5,Curiosity,6
+GPT 6.2 Sol,3PS6,Opus 5.5,Surprise,4
+GPT 6.2 Sol,3PS6,Opus 5.5,Striking,6
+GPT 6.2 Sol,3PS6,Opus 5.5,Afterglow,7
+GPT 6.2 Sol,3PS6,Opus 5.5,Enjoyment,6
+GPT 6.2 Sol,3PS6,Opus 5.5,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,3PS6,Opus 5.5,Rank given (all stories),5
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Attention,2
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,World,3
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Picture,3
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Feeling,2
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Drive,2
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Suspense,2
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Progress,2
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Curiosity,2
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Surprise,1
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Striking,2
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Afterglow,2
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Enjoyment,2
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,ERZS,Qwen 3.8 27B,Rank given (all stories),29
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Attention,2
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),World,3
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Picture,3
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Feeling,2
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Drive,2
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Suspense,2
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Progress,1
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Curiosity,2
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Surprise,1
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Striking,2
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Afterglow,1
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Enjoyment,1
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Rank given (all stories),31
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Attention,5
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),World,5
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Picture,6
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Feeling,5
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Drive,5
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Suspense,5
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Progress,5
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Curiosity,6
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Surprise,5
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Striking,6
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Afterglow,5
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Enjoyment,5
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,S0YJ,Qwen 4 35B (high reasoning),Rank given (all stories),12
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Attention,7
+GPT 6.2 Sol,D4DR,Qwen 4 Max,World,7
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Picture,7
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Feeling,7
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Drive,7
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Suspense,7
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Progress,7
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Curiosity,6
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Surprise,7
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Striking,7
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Afterglow,7
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Enjoyment,7
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Brief (PASS/FAIL),PASS
+GPT 6.2 Sol,D4DR,Qwen 4 Max,Rank given (all stories),1
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Attention,3
+GPT 6.2 Sol,CQT8,Sonnet 4.5,World,3
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Picture,4
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Feeling,3
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Drive,4
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Suspense,3
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Progress,3
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Curiosity,3
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Surprise,1
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Striking,2
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Afterglow,2
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Enjoyment,3
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,CQT8,Sonnet 4.5,Rank given (all stories),25
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Attention,5
+GPT 6.2 Sol,AFUH,Sonnet 5.5,World,5
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Picture,6
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Feeling,5
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Drive,5
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Suspense,5
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Progress,5
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Curiosity,5
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Surprise,4
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Striking,5
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Afterglow,5
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Enjoyment,5
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Brief (PASS/FAIL),FAIL
+GPT 6.2 Sol,AFUH,Sonnet 5.5,Rank given (all stories),15
 Meta Muse Spark 1.3,CSOR,6.2 Sol,Attention,6
-Meta Muse Spark 1.3,CSOR,6.2 Sol,World,7
-Meta Muse Spark 1.3,CSOR,6.2 Sol,Picture,7
-Meta Muse Spark 1.3,CSOR,6.2 Sol,Feeling,6
+Meta Muse Spark 1.3,CSOR,6.2 Sol,World,6
+Meta Muse Spark 1.3,CSOR,6.2 Sol,Picture,6
+Meta Muse Spark 1.3,CSOR,6.2 Sol,Feeling,5
 Meta Muse Spark 1.3,CSOR,6.2 Sol,Drive,5
 Meta Muse Spark 1.3,CSOR,6.2 Sol,Suspense,5
 Meta Muse Spark 1.3,CSOR,6.2 Sol,Progress,5
-Meta Muse Spark 1.3,CSOR,6.2 Sol,Curiosity,5
-Meta Muse Spark 1.3,CSOR,6.2 Sol,Surprise,4
-Meta Muse Spark 1.3,CSOR,6.2 Sol,Striking,6
-Meta Muse Spark 1.3,CSOR,6.2 Sol,Afterglow,6
+Meta Muse Spark 1.3,CSOR,6.2 Sol,Curiosity,6
+Meta Muse Spark 1.3,CSOR,6.2 Sol,Surprise,5
+Meta Muse Spark 1.3,CSOR,6.2 Sol,Striking,7
+Meta Muse Spark 1.3,CSOR,6.2 Sol,Afterglow,4
 Meta Muse Spark 1.3,CSOR,6.2 Sol,Enjoyment,6
 Meta Muse Spark 1.3,CSOR,6.2 Sol,Brief (PASS/FAIL),PASS
-Meta Muse Spark 1.3,CSOR,6.2 Sol,Rank given (all 31),13
-Meta Muse Spark 1.3,QGGU,Astra 6.2,Attention,7
+Meta Muse Spark 1.3,CSOR,6.2 Sol,Rank given (all stories),14
+Meta Muse Spark 1.3,QGGU,Astra 6.2,Attention,6
 Meta Muse Spark 1.3,QGGU,Astra 6.2,World,7
 Meta Muse Spark 1.3,QGGU,Astra 6.2,Picture,7
 Meta Muse Spark 1.3,QGGU,Astra 6.2,Feeling,6
@@ -889,208 +1365,208 @@ Meta Muse Spark 1.3,QGGU,Astra 6.2,Drive,5
 Meta Muse Spark 1.3,QGGU,Astra 6.2,Suspense,5
 Meta Muse Spark 1.3,QGGU,Astra 6.2,Progress,6
 Meta Muse Spark 1.3,QGGU,Astra 6.2,Curiosity,6
-Meta Muse Spark 1.3,QGGU,Astra 6.2,Surprise,4
+Meta Muse Spark 1.3,QGGU,Astra 6.2,Surprise,5
 Meta Muse Spark 1.3,QGGU,Astra 6.2,Striking,7
-Meta Muse Spark 1.3,QGGU,Astra 6.2,Afterglow,7
-Meta Muse Spark 1.3,QGGU,Astra 6.2,Enjoyment,7
+Meta Muse Spark 1.3,QGGU,Astra 6.2,Afterglow,6
+Meta Muse Spark 1.3,QGGU,Astra 6.2,Enjoyment,6
 Meta Muse Spark 1.3,QGGU,Astra 6.2,Brief (PASS/FAIL),PASS
-Meta Muse Spark 1.3,QGGU,Astra 6.2,Rank given (all 31),3
-Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Attention,6
+Meta Muse Spark 1.3,QGGU,Astra 6.2,Rank given (all stories),7
+Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Attention,5
 Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,World,6
 Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Picture,6
 Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Feeling,6
 Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Drive,6
-Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Suspense,5
-Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Progress,6
+Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Suspense,4
+Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Progress,5
 Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Curiosity,5
-Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Surprise,6
+Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Surprise,5
 Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Striking,6
 Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Afterglow,6
-Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Enjoyment,6
+Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Enjoyment,5
 Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Brief (PASS/FAIL),PASS
-Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Rank given (all 31),14
+Meta Muse Spark 1.3,SL1O,DeepSeek 4.1 Flash,Rank given (all stories),15
 Meta Muse Spark 1.3,CSCE,Fable 5.1,Attention,6
-Meta Muse Spark 1.3,CSCE,Fable 5.1,World,7
-Meta Muse Spark 1.3,CSCE,Fable 5.1,Picture,7
-Meta Muse Spark 1.3,CSCE,Fable 5.1,Feeling,6
+Meta Muse Spark 1.3,CSCE,Fable 5.1,World,6
+Meta Muse Spark 1.3,CSCE,Fable 5.1,Picture,6
+Meta Muse Spark 1.3,CSCE,Fable 5.1,Feeling,5
 Meta Muse Spark 1.3,CSCE,Fable 5.1,Drive,5
-Meta Muse Spark 1.3,CSCE,Fable 5.1,Suspense,5
+Meta Muse Spark 1.3,CSCE,Fable 5.1,Suspense,4
 Meta Muse Spark 1.3,CSCE,Fable 5.1,Progress,5
-Meta Muse Spark 1.3,CSCE,Fable 5.1,Curiosity,6
-Meta Muse Spark 1.3,CSCE,Fable 5.1,Surprise,5
+Meta Muse Spark 1.3,CSCE,Fable 5.1,Curiosity,5
+Meta Muse Spark 1.3,CSCE,Fable 5.1,Surprise,4
 Meta Muse Spark 1.3,CSCE,Fable 5.1,Striking,6
-Meta Muse Spark 1.3,CSCE,Fable 5.1,Afterglow,6
-Meta Muse Spark 1.3,CSCE,Fable 5.1,Enjoyment,6
+Meta Muse Spark 1.3,CSCE,Fable 5.1,Afterglow,4
+Meta Muse Spark 1.3,CSCE,Fable 5.1,Enjoyment,5
 Meta Muse Spark 1.3,CSCE,Fable 5.1,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,CSCE,Fable 5.1,Rank given (all 31),12
+Meta Muse Spark 1.3,CSCE,Fable 5.1,Rank given (all stories),17
 Meta Muse Spark 1.3,7GRG,Fable 5.2,Attention,6
-Meta Muse Spark 1.3,7GRG,Fable 5.2,World,7
-Meta Muse Spark 1.3,7GRG,Fable 5.2,Picture,7
+Meta Muse Spark 1.3,7GRG,Fable 5.2,World,6
+Meta Muse Spark 1.3,7GRG,Fable 5.2,Picture,6
 Meta Muse Spark 1.3,7GRG,Fable 5.2,Feeling,6
 Meta Muse Spark 1.3,7GRG,Fable 5.2,Drive,5
 Meta Muse Spark 1.3,7GRG,Fable 5.2,Suspense,5
 Meta Muse Spark 1.3,7GRG,Fable 5.2,Progress,6
-Meta Muse Spark 1.3,7GRG,Fable 5.2,Curiosity,6
-Meta Muse Spark 1.3,7GRG,Fable 5.2,Surprise,5
+Meta Muse Spark 1.3,7GRG,Fable 5.2,Curiosity,5
+Meta Muse Spark 1.3,7GRG,Fable 5.2,Surprise,4
 Meta Muse Spark 1.3,7GRG,Fable 5.2,Striking,6
 Meta Muse Spark 1.3,7GRG,Fable 5.2,Afterglow,6
 Meta Muse Spark 1.3,7GRG,Fable 5.2,Enjoyment,6
 Meta Muse Spark 1.3,7GRG,Fable 5.2,Brief (PASS/FAIL),PASS
-Meta Muse Spark 1.3,7GRG,Fable 5.2,Rank given (all 31),10
+Meta Muse Spark 1.3,7GRG,Fable 5.2,Rank given (all stories),13
 Meta Muse Spark 1.3,V2QP,GLM 5.3,Attention,6
 Meta Muse Spark 1.3,V2QP,GLM 5.3,World,7
-Meta Muse Spark 1.3,V2QP,GLM 5.3,Picture,6
+Meta Muse Spark 1.3,V2QP,GLM 5.3,Picture,7
 Meta Muse Spark 1.3,V2QP,GLM 5.3,Feeling,6
-Meta Muse Spark 1.3,V2QP,GLM 5.3,Drive,5
+Meta Muse Spark 1.3,V2QP,GLM 5.3,Drive,6
 Meta Muse Spark 1.3,V2QP,GLM 5.3,Suspense,5
 Meta Muse Spark 1.3,V2QP,GLM 5.3,Progress,6
 Meta Muse Spark 1.3,V2QP,GLM 5.3,Curiosity,6
 Meta Muse Spark 1.3,V2QP,GLM 5.3,Surprise,5
-Meta Muse Spark 1.3,V2QP,GLM 5.3,Striking,6
-Meta Muse Spark 1.3,V2QP,GLM 5.3,Afterglow,6
-Meta Muse Spark 1.3,V2QP,GLM 5.3,Enjoyment,6
-Meta Muse Spark 1.3,V2QP,GLM 5.3,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,V2QP,GLM 5.3,Rank given (all 31),11
-Meta Muse Spark 1.3,PRFK,GPT 5.5,Attention,5
+Meta Muse Spark 1.3,V2QP,GLM 5.3,Striking,7
+Meta Muse Spark 1.3,V2QP,GLM 5.3,Afterglow,7
+Meta Muse Spark 1.3,V2QP,GLM 5.3,Enjoyment,7
+Meta Muse Spark 1.3,V2QP,GLM 5.3,Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,V2QP,GLM 5.3,Rank given (all stories),2
+Meta Muse Spark 1.3,PRFK,GPT 5.5,Attention,6
 Meta Muse Spark 1.3,PRFK,GPT 5.5,World,6
 Meta Muse Spark 1.3,PRFK,GPT 5.5,Picture,6
 Meta Muse Spark 1.3,PRFK,GPT 5.5,Feeling,6
-Meta Muse Spark 1.3,PRFK,GPT 5.5,Drive,7
-Meta Muse Spark 1.3,PRFK,GPT 5.5,Suspense,6
+Meta Muse Spark 1.3,PRFK,GPT 5.5,Drive,6
+Meta Muse Spark 1.3,PRFK,GPT 5.5,Suspense,5
 Meta Muse Spark 1.3,PRFK,GPT 5.5,Progress,6
-Meta Muse Spark 1.3,PRFK,GPT 5.5,Curiosity,6
-Meta Muse Spark 1.3,PRFK,GPT 5.5,Surprise,6
-Meta Muse Spark 1.3,PRFK,GPT 5.5,Striking,5
+Meta Muse Spark 1.3,PRFK,GPT 5.5,Curiosity,5
+Meta Muse Spark 1.3,PRFK,GPT 5.5,Surprise,4
+Meta Muse Spark 1.3,PRFK,GPT 5.5,Striking,6
 Meta Muse Spark 1.3,PRFK,GPT 5.5,Afterglow,6
 Meta Muse Spark 1.3,PRFK,GPT 5.5,Enjoyment,6
-Meta Muse Spark 1.3,PRFK,GPT 5.5,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,PRFK,GPT 5.5,Rank given (all 31),8
+Meta Muse Spark 1.3,PRFK,GPT 5.5,Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,PRFK,GPT 5.5,Rank given (all stories),10
 Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Attention,5
-Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,World,5
+Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,World,6
 Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Picture,5
 Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Feeling,5
 Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Drive,5
 Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Suspense,5
 Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Progress,4
 Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Curiosity,6
-Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Surprise,5
+Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Surprise,4
 Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Striking,5
 Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Afterglow,5
 Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Enjoyment,5
 Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Brief (PASS/FAIL),PASS
-Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Rank given (all 31),18
+Meta Muse Spark 1.3,R06I,GPT 5.6 Sol,Rank given (all stories),19
 Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Attention,4
 Meta Muse Spark 1.3,R4C7,GPT 6 Sol,World,5
 Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Picture,5
 Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Feeling,4
-Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Drive,4
-Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Suspense,4
+Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Drive,3
+Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Suspense,3
 Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Progress,4
 Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Curiosity,4
-Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Surprise,3
+Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Surprise,2
 Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Striking,4
 Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Afterglow,4
 Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Enjoyment,4
-Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Rank given (all 31),22
+Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,R4C7,GPT 6 Sol,Rank given (all stories),25
 Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Attention,5
-Meta Muse Spark 1.3,5864,GPT 6.1 Sol,World,5
-Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Picture,5
+Meta Muse Spark 1.3,5864,GPT 6.1 Sol,World,6
+Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Picture,6
 Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Feeling,5
-Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Drive,4
-Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Suspense,4
-Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Progress,4
+Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Drive,5
+Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Suspense,5
+Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Progress,5
 Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Curiosity,4
-Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Surprise,3
+Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Surprise,4
 Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Striking,5
 Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Afterglow,4
 Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Enjoyment,5
-Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Rank given (all 31),20
+Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,5864,GPT 6.1 Sol,Rank given (all stories),20
 Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Attention,3
-Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),World,4
-Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Picture,4
+Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),World,3
+Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Picture,3
 Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Feeling,3
-Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Drive,3
+Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Drive,2
 Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Suspense,2
 Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Progress,3
-Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Curiosity,3
+Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Curiosity,2
 Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Surprise,1
-Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Striking,3
+Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Striking,2
 Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Afterglow,2
-Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Enjoyment,3
+Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Enjoyment,2
 Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Rank given (all 31),27
-Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Attention,6
+Meta Muse Spark 1.3,G4O1,GPT-4o (2024-11-20 build),Rank given (all stories),31
+Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Attention,5
 Meta Muse Spark 1.3,3C0G,GPT-6 Astra,World,6
 Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Picture,6
-Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Feeling,6
+Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Feeling,5
 Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Drive,5
-Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Suspense,5
+Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Suspense,4
 Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Progress,5
-Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Curiosity,6
-Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Surprise,5
+Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Curiosity,4
+Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Surprise,4
 Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Striking,6
 Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Afterglow,5
-Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Enjoyment,6
+Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Enjoyment,5
 Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Brief (PASS/FAIL),PASS
-Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Rank given (all 31),15
-Meta Muse Spark 1.3,C4P6,Gemini Argon,Attention,5
+Meta Muse Spark 1.3,3C0G,GPT-6 Astra,Rank given (all stories),18
+Meta Muse Spark 1.3,C4P6,Gemini Argon,Attention,6
 Meta Muse Spark 1.3,C4P6,Gemini Argon,World,7
 Meta Muse Spark 1.3,C4P6,Gemini Argon,Picture,7
-Meta Muse Spark 1.3,C4P6,Gemini Argon,Feeling,5
+Meta Muse Spark 1.3,C4P6,Gemini Argon,Feeling,6
 Meta Muse Spark 1.3,C4P6,Gemini Argon,Drive,6
 Meta Muse Spark 1.3,C4P6,Gemini Argon,Suspense,5
-Meta Muse Spark 1.3,C4P6,Gemini Argon,Progress,5
+Meta Muse Spark 1.3,C4P6,Gemini Argon,Progress,6
 Meta Muse Spark 1.3,C4P6,Gemini Argon,Curiosity,6
 Meta Muse Spark 1.3,C4P6,Gemini Argon,Surprise,6
 Meta Muse Spark 1.3,C4P6,Gemini Argon,Striking,6
-Meta Muse Spark 1.3,C4P6,Gemini Argon,Afterglow,5
-Meta Muse Spark 1.3,C4P6,Gemini Argon,Enjoyment,5
-Meta Muse Spark 1.3,C4P6,Gemini Argon,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,C4P6,Gemini Argon,Rank given (all 31),17
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Attention,4
-Meta Muse Spark 1.3,3CKN,Gemini Neon,World,6
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Picture,6
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Feeling,5
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Drive,5
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Suspense,4
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Progress,3
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Curiosity,4
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Surprise,3
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Striking,5
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Afterglow,5
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Enjoyment,4
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,3CKN,Gemini Neon,Rank given (all 31),21
+Meta Muse Spark 1.3,C4P6,Gemini Argon,Afterglow,6
+Meta Muse Spark 1.3,C4P6,Gemini Argon,Enjoyment,6
+Meta Muse Spark 1.3,C4P6,Gemini Argon,Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,C4P6,Gemini Argon,Rank given (all stories),5
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Attention,6
+Meta Muse Spark 1.3,3CKN,Gemini Neon,World,7
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Picture,7
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Feeling,6
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Drive,6
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Suspense,6
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Progress,6
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Curiosity,5
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Surprise,5
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Striking,6
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Afterglow,6
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Enjoyment,6
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,3CKN,Gemini Neon,Rank given (all stories),6
 Meta Muse Spark 1.3,GR42,Grok 4.2,Attention,6
 Meta Muse Spark 1.3,GR42,Grok 4.2,World,6
 Meta Muse Spark 1.3,GR42,Grok 4.2,Picture,6
 Meta Muse Spark 1.3,GR42,Grok 4.2,Feeling,5
 Meta Muse Spark 1.3,GR42,Grok 4.2,Drive,6
-Meta Muse Spark 1.3,GR42,Grok 4.2,Suspense,7
-Meta Muse Spark 1.3,GR42,Grok 4.2,Progress,6
-Meta Muse Spark 1.3,GR42,Grok 4.2,Curiosity,6
-Meta Muse Spark 1.3,GR42,Grok 4.2,Surprise,7
+Meta Muse Spark 1.3,GR42,Grok 4.2,Suspense,6
+Meta Muse Spark 1.3,GR42,Grok 4.2,Progress,5
+Meta Muse Spark 1.3,GR42,Grok 4.2,Curiosity,5
+Meta Muse Spark 1.3,GR42,Grok 4.2,Surprise,6
 Meta Muse Spark 1.3,GR42,Grok 4.2,Striking,5
-Meta Muse Spark 1.3,GR42,Grok 4.2,Afterglow,5
-Meta Muse Spark 1.3,GR42,Grok 4.2,Enjoyment,6
+Meta Muse Spark 1.3,GR42,Grok 4.2,Afterglow,4
+Meta Muse Spark 1.3,GR42,Grok 4.2,Enjoyment,5
 Meta Muse Spark 1.3,GR42,Grok 4.2,Brief (PASS/FAIL),PASS
-Meta Muse Spark 1.3,GR42,Grok 4.2,Rank given (all 31),9
+Meta Muse Spark 1.3,GR42,Grok 4.2,Rank given (all stories),16
 Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Attention,3
-Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,World,3
-Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Picture,3
-Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Feeling,2
+Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,World,4
+Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Picture,5
+Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Feeling,3
 Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Drive,4
 Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Suspense,3
-Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Progress,2
-Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Curiosity,2
-Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Surprise,2
-Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Striking,3
+Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Progress,3
+Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Curiosity,3
+Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Surprise,3
+Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Striking,4
 Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Afterglow,3
 Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Enjoyment,3
 Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Brief (PASS/FAIL),PASS
-Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Rank given (all 31),29
+Meta Muse Spark 1.3,RJYZ,Hemingway1 AI,Rank given (all stories),27
 Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,Attention,2
 Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,World,2
 Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,Picture,2
@@ -1102,124 +1578,124 @@ Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,Curiosity,2
 Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,Surprise,2
 Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,Striking,1
 Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,Afterglow,1
-Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,Enjoyment,2
+Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,Enjoyment,1
 Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,Rank given (all 31),31
-Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Attention,6
+Meta Muse Spark 1.3,3HGA,Hemmingway 1.5,Rank given (all stories),32
+Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Attention,5
 Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,World,6
 Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Picture,6
 Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Feeling,6
-Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Drive,6
+Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Drive,5
 Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Suspense,5
-Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Progress,6
-Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Curiosity,6
-Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Surprise,5
+Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Progress,5
+Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Curiosity,5
+Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Surprise,6
 Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Striking,5
 Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Afterglow,7
 Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Enjoyment,6
 Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Brief (PASS/FAIL),PASS
-Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Rank given (all 31),7
+Meta Muse Spark 1.3,KYQJ,Kimi K3.1 Pro,Rank given (all stories),12
 Meta Muse Spark 1.3,KFEB,Luna 6,Attention,5
 Meta Muse Spark 1.3,KFEB,Luna 6,World,6
-Meta Muse Spark 1.3,KFEB,Luna 6,Picture,6
+Meta Muse Spark 1.3,KFEB,Luna 6,Picture,5
 Meta Muse Spark 1.3,KFEB,Luna 6,Feeling,5
 Meta Muse Spark 1.3,KFEB,Luna 6,Drive,4
-Meta Muse Spark 1.3,KFEB,Luna 6,Suspense,4
-Meta Muse Spark 1.3,KFEB,Luna 6,Progress,4
-Meta Muse Spark 1.3,KFEB,Luna 6,Curiosity,5
-Meta Muse Spark 1.3,KFEB,Luna 6,Surprise,3
+Meta Muse Spark 1.3,KFEB,Luna 6,Suspense,5
+Meta Muse Spark 1.3,KFEB,Luna 6,Progress,5
+Meta Muse Spark 1.3,KFEB,Luna 6,Curiosity,6
+Meta Muse Spark 1.3,KFEB,Luna 6,Surprise,4
 Meta Muse Spark 1.3,KFEB,Luna 6,Striking,4
 Meta Muse Spark 1.3,KFEB,Luna 6,Afterglow,5
 Meta Muse Spark 1.3,KFEB,Luna 6,Enjoyment,5
-Meta Muse Spark 1.3,KFEB,Luna 6,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,KFEB,Luna 6,Rank given (all 31),19
-Meta Muse Spark 1.3,IUF5,Meta Ember,Attention,4
-Meta Muse Spark 1.3,IUF5,Meta Ember,World,5
-Meta Muse Spark 1.3,IUF5,Meta Ember,Picture,5
-Meta Muse Spark 1.3,IUF5,Meta Ember,Feeling,3
-Meta Muse Spark 1.3,IUF5,Meta Ember,Drive,4
-Meta Muse Spark 1.3,IUF5,Meta Ember,Suspense,3
-Meta Muse Spark 1.3,IUF5,Meta Ember,Progress,4
-Meta Muse Spark 1.3,IUF5,Meta Ember,Curiosity,4
+Meta Muse Spark 1.3,KFEB,Luna 6,Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,KFEB,Luna 6,Rank given (all stories),21
+Meta Muse Spark 1.3,IUF5,Meta Ember,Attention,6
+Meta Muse Spark 1.3,IUF5,Meta Ember,World,6
+Meta Muse Spark 1.3,IUF5,Meta Ember,Picture,6
+Meta Muse Spark 1.3,IUF5,Meta Ember,Feeling,6
+Meta Muse Spark 1.3,IUF5,Meta Ember,Drive,5
+Meta Muse Spark 1.3,IUF5,Meta Ember,Suspense,5
+Meta Muse Spark 1.3,IUF5,Meta Ember,Progress,6
+Meta Muse Spark 1.3,IUF5,Meta Ember,Curiosity,5
 Meta Muse Spark 1.3,IUF5,Meta Ember,Surprise,5
-Meta Muse Spark 1.3,IUF5,Meta Ember,Striking,4
-Meta Muse Spark 1.3,IUF5,Meta Ember,Afterglow,4
-Meta Muse Spark 1.3,IUF5,Meta Ember,Enjoyment,4
+Meta Muse Spark 1.3,IUF5,Meta Ember,Striking,6
+Meta Muse Spark 1.3,IUF5,Meta Ember,Afterglow,6
+Meta Muse Spark 1.3,IUF5,Meta Ember,Enjoyment,6
 Meta Muse Spark 1.3,IUF5,Meta Ember,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,IUF5,Meta Ember,Rank given (all 31),23
-Meta Muse Spark 1.3,TE8T,Meta Wonder,Attention,5
+Meta Muse Spark 1.3,IUF5,Meta Ember,Rank given (all stories),11
+Meta Muse Spark 1.3,TE8T,Meta Wonder,Attention,6
 Meta Muse Spark 1.3,TE8T,Meta Wonder,World,7
 Meta Muse Spark 1.3,TE8T,Meta Wonder,Picture,7
 Meta Muse Spark 1.3,TE8T,Meta Wonder,Feeling,6
 Meta Muse Spark 1.3,TE8T,Meta Wonder,Drive,6
 Meta Muse Spark 1.3,TE8T,Meta Wonder,Suspense,6
-Meta Muse Spark 1.3,TE8T,Meta Wonder,Progress,5
+Meta Muse Spark 1.3,TE8T,Meta Wonder,Progress,6
 Meta Muse Spark 1.3,TE8T,Meta Wonder,Curiosity,6
 Meta Muse Spark 1.3,TE8T,Meta Wonder,Surprise,5
 Meta Muse Spark 1.3,TE8T,Meta Wonder,Striking,6
-Meta Muse Spark 1.3,TE8T,Meta Wonder,Afterglow,7
+Meta Muse Spark 1.3,TE8T,Meta Wonder,Afterglow,6
 Meta Muse Spark 1.3,TE8T,Meta Wonder,Enjoyment,6
-Meta Muse Spark 1.3,TE8T,Meta Wonder,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,TE8T,Meta Wonder,Rank given (all 31),4
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,Attention,4
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,World,4
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,Picture,4
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,Feeling,4
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,Drive,3
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,Suspense,3
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,Progress,4
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,Curiosity,3
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,Surprise,4
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,Striking,3
+Meta Muse Spark 1.3,TE8T,Meta Wonder,Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,TE8T,Meta Wonder,Rank given (all stories),4
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,Attention,5
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,World,5
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,Picture,5
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,Feeling,5
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,Drive,4
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,Suspense,4
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,Progress,5
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,Curiosity,4
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,Surprise,3
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,Striking,4
 Meta Muse Spark 1.3,C5JB,Mistral Large 4,Afterglow,4
 Meta Muse Spark 1.3,C5JB,Mistral Large 4,Enjoyment,4
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,C5JB,Mistral Large 4,Rank given (all 31),24
-Meta Muse Spark 1.3,D278,Mistral Small 4,Attention,2
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,C5JB,Mistral Large 4,Rank given (all stories),23
+Meta Muse Spark 1.3,D278,Mistral Small 4,Attention,3
 Meta Muse Spark 1.3,D278,Mistral Small 4,World,3
 Meta Muse Spark 1.3,D278,Mistral Small 4,Picture,3
-Meta Muse Spark 1.3,D278,Mistral Small 4,Feeling,2
+Meta Muse Spark 1.3,D278,Mistral Small 4,Feeling,3
 Meta Muse Spark 1.3,D278,Mistral Small 4,Drive,3
-Meta Muse Spark 1.3,D278,Mistral Small 4,Suspense,2
-Meta Muse Spark 1.3,D278,Mistral Small 4,Progress,3
-Meta Muse Spark 1.3,D278,Mistral Small 4,Curiosity,2
-Meta Muse Spark 1.3,D278,Mistral Small 4,Surprise,1
+Meta Muse Spark 1.3,D278,Mistral Small 4,Suspense,3
+Meta Muse Spark 1.3,D278,Mistral Small 4,Progress,2
+Meta Muse Spark 1.3,D278,Mistral Small 4,Curiosity,3
+Meta Muse Spark 1.3,D278,Mistral Small 4,Surprise,2
 Meta Muse Spark 1.3,D278,Mistral Small 4,Striking,2
-Meta Muse Spark 1.3,D278,Mistral Small 4,Afterglow,1
+Meta Muse Spark 1.3,D278,Mistral Small 4,Afterglow,2
 Meta Muse Spark 1.3,D278,Mistral Small 4,Enjoyment,2
 Meta Muse Spark 1.3,D278,Mistral Small 4,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,D278,Mistral Small 4,Rank given (all 31),30
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Attention,6
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,World,6
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Picture,6
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Feeling,6
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Drive,5
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Suspense,5
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Progress,6
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Curiosity,5
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Surprise,4
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Striking,6
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Afterglow,6
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Enjoyment,6
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Rank given (all 31),16
+Meta Muse Spark 1.3,D278,Mistral Small 4,Rank given (all stories),30
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Attention,4
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,World,5
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Picture,5
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Feeling,4
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Drive,4
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Suspense,3
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Progress,4
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Curiosity,3
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Surprise,3
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Striking,4
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Afterglow,3
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Enjoyment,4
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,JKSZ,Opus 4.6 Max,Rank given (all stories),24
 Meta Muse Spark 1.3,LD9O,Opus 5,Attention,6
 Meta Muse Spark 1.3,LD9O,Opus 5,World,7
 Meta Muse Spark 1.3,LD9O,Opus 5,Picture,6
 Meta Muse Spark 1.3,LD9O,Opus 5,Feeling,6
 Meta Muse Spark 1.3,LD9O,Opus 5,Drive,6
-Meta Muse Spark 1.3,LD9O,Opus 5,Suspense,6
+Meta Muse Spark 1.3,LD9O,Opus 5,Suspense,5
 Meta Muse Spark 1.3,LD9O,Opus 5,Progress,6
 Meta Muse Spark 1.3,LD9O,Opus 5,Curiosity,6
-Meta Muse Spark 1.3,LD9O,Opus 5,Surprise,6
+Meta Muse Spark 1.3,LD9O,Opus 5,Surprise,5
 Meta Muse Spark 1.3,LD9O,Opus 5,Striking,7
-Meta Muse Spark 1.3,LD9O,Opus 5,Afterglow,5
+Meta Muse Spark 1.3,LD9O,Opus 5,Afterglow,6
 Meta Muse Spark 1.3,LD9O,Opus 5,Enjoyment,6
 Meta Muse Spark 1.3,LD9O,Opus 5,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,LD9O,Opus 5,Rank given (all 31),6
+Meta Muse Spark 1.3,LD9O,Opus 5,Rank given (all stories),8
 Meta Muse Spark 1.3,3PS6,Opus 5.5,Attention,6
 Meta Muse Spark 1.3,3PS6,Opus 5.5,World,6
-Meta Muse Spark 1.3,3PS6,Opus 5.5,Picture,6
+Meta Muse Spark 1.3,3PS6,Opus 5.5,Picture,7
 Meta Muse Spark 1.3,3PS6,Opus 5.5,Feeling,6
 Meta Muse Spark 1.3,3PS6,Opus 5.5,Drive,6
 Meta Muse Spark 1.3,3PS6,Opus 5.5,Suspense,6
@@ -1227,945 +1703,539 @@ Meta Muse Spark 1.3,3PS6,Opus 5.5,Progress,6
 Meta Muse Spark 1.3,3PS6,Opus 5.5,Curiosity,6
 Meta Muse Spark 1.3,3PS6,Opus 5.5,Surprise,5
 Meta Muse Spark 1.3,3PS6,Opus 5.5,Striking,6
-Meta Muse Spark 1.3,3PS6,Opus 5.5,Afterglow,6
+Meta Muse Spark 1.3,3PS6,Opus 5.5,Afterglow,7
 Meta Muse Spark 1.3,3PS6,Opus 5.5,Enjoyment,6
-Meta Muse Spark 1.3,3PS6,Opus 5.5,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,3PS6,Opus 5.5,Rank given (all 31),5
+Meta Muse Spark 1.3,3PS6,Opus 5.5,Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,3PS6,Opus 5.5,Rank given (all stories),3
 Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Attention,3
 Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,World,4
 Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Picture,4
 Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Feeling,3
-Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Drive,3
-Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Suspense,3
+Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Drive,2
+Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Suspense,2
 Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Progress,3
 Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Curiosity,3
 Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Surprise,2
 Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Striking,3
-Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Afterglow,2
+Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Afterglow,3
 Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Enjoyment,3
 Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Rank given (all 31),26
+Meta Muse Spark 1.3,ERZS,Qwen 3.8 27B,Rank given (all stories),29
 Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Attention,3
 Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),World,5
 Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Picture,5
 Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Feeling,4
-Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Drive,2
-Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Suspense,3
-Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Progress,2
-Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Curiosity,4
+Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Drive,3
+Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Suspense,2
+Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Progress,3
+Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Curiosity,3
 Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Surprise,1
-Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Striking,5
+Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Striking,4
 Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Afterglow,3
 Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Enjoyment,3
-Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Rank given (all 31),25
+Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Brief (PASS/FAIL),PASS
+Meta Muse Spark 1.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Rank given (all stories),28
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Attention,5
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),World,5
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Picture,5
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Feeling,5
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Drive,5
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Suspense,4
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Progress,4
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Curiosity,4
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Surprise,4
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Striking,5
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Afterglow,5
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Enjoyment,5
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Brief (PASS/FAIL),FAIL
+Meta Muse Spark 1.3,S0YJ,Qwen 4 35B (high reasoning),Rank given (all stories),22
 Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Attention,7
 Meta Muse Spark 1.3,D4DR,Qwen 4 Max,World,7
 Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Picture,7
 Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Feeling,6
-Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Drive,6
+Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Drive,7
 Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Suspense,6
-Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Progress,7
+Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Progress,6
 Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Curiosity,6
-Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Surprise,5
-Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Striking,7
+Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Surprise,6
+Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Striking,6
 Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Afterglow,7
 Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Enjoyment,7
 Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Brief (PASS/FAIL),PASS
-Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Rank given (all 31),1
-Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Attention,3
-Meta Muse Spark 1.3,CQT8,Sonnet 4.5,World,4
-Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Picture,4
-Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Feeling,3
-Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Drive,3
-Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Suspense,3
+Meta Muse Spark 1.3,D4DR,Qwen 4 Max,Rank given (all stories),1
+Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Attention,4
+Meta Muse Spark 1.3,CQT8,Sonnet 4.5,World,5
+Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Picture,5
+Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Feeling,4
+Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Drive,4
+Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Suspense,4
 Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Progress,4
 Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Curiosity,3
-Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Surprise,2
-Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Striking,2
-Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Afterglow,2
+Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Surprise,3
+Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Striking,3
+Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Afterglow,3
 Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Enjoyment,3
 Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Brief (PASS/FAIL),FAIL
-Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Rank given (all 31),28
-Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Attention,7
+Meta Muse Spark 1.3,CQT8,Sonnet 4.5,Rank given (all stories),26
+Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Attention,6
 Meta Muse Spark 1.3,AFUH,Sonnet 5.5,World,7
 Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Picture,7
 Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Feeling,6
-Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Drive,6
-Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Suspense,6
-Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Progress,6
+Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Drive,5
+Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Suspense,5
+Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Progress,5
 Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Curiosity,6
-Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Surprise,6
-Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Striking,6
+Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Surprise,4
+Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Striking,7
 Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Afterglow,7
-Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Enjoyment,7
-Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Brief (PASS/FAIL),PASS
-Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Rank given (all 31),2
-Gemini Hydrogen,CSOR,6.2 Sol,Attention,6
-Gemini Hydrogen,CSOR,6.2 Sol,World,6
-Gemini Hydrogen,CSOR,6.2 Sol,Picture,6
-Gemini Hydrogen,CSOR,6.2 Sol,Feeling,6
-Gemini Hydrogen,CSOR,6.2 Sol,Drive,5
-Gemini Hydrogen,CSOR,6.2 Sol,Suspense,5
-Gemini Hydrogen,CSOR,6.2 Sol,Progress,5
-Gemini Hydrogen,CSOR,6.2 Sol,Curiosity,5
-Gemini Hydrogen,CSOR,6.2 Sol,Surprise,5
-Gemini Hydrogen,CSOR,6.2 Sol,Striking,6
-Gemini Hydrogen,CSOR,6.2 Sol,Afterglow,6
-Gemini Hydrogen,CSOR,6.2 Sol,Enjoyment,6
-Gemini Hydrogen,CSOR,6.2 Sol,Brief (PASS/FAIL),PASS
-Gemini Hydrogen,CSOR,6.2 Sol,Rank given (all 31),7
-Gemini Hydrogen,QGGU,Astra 6.2,Attention,7
-Gemini Hydrogen,QGGU,Astra 6.2,World,7
-Gemini Hydrogen,QGGU,Astra 6.2,Picture,7
-Gemini Hydrogen,QGGU,Astra 6.2,Feeling,7
-Gemini Hydrogen,QGGU,Astra 6.2,Drive,6
-Gemini Hydrogen,QGGU,Astra 6.2,Suspense,6
-Gemini Hydrogen,QGGU,Astra 6.2,Progress,6
-Gemini Hydrogen,QGGU,Astra 6.2,Curiosity,6
-Gemini Hydrogen,QGGU,Astra 6.2,Surprise,6
-Gemini Hydrogen,QGGU,Astra 6.2,Striking,7
-Gemini Hydrogen,QGGU,Astra 6.2,Afterglow,7
-Gemini Hydrogen,QGGU,Astra 6.2,Enjoyment,7
-Gemini Hydrogen,QGGU,Astra 6.2,Brief (PASS/FAIL),PASS
-Gemini Hydrogen,QGGU,Astra 6.2,Rank given (all 31),1
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Attention,6
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,World,6
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Picture,6
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Feeling,5
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Drive,6
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Suspense,5
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Progress,5
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Curiosity,5
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Surprise,6
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Striking,5
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Afterglow,6
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Enjoyment,6
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Brief (PASS/FAIL),PASS
-Gemini Hydrogen,SL1O,DeepSeek 4.1 Flash,Rank given (all 31),11
-Gemini Hydrogen,CSCE,Fable 5.1,Attention,6
-Gemini Hydrogen,CSCE,Fable 5.1,World,6
-Gemini Hydrogen,CSCE,Fable 5.1,Picture,6
-Gemini Hydrogen,CSCE,Fable 5.1,Feeling,5
-Gemini Hydrogen,CSCE,Fable 5.1,Drive,5
-Gemini Hydrogen,CSCE,Fable 5.1,Suspense,5
-Gemini Hydrogen,CSCE,Fable 5.1,Progress,5
-Gemini Hydrogen,CSCE,Fable 5.1,Curiosity,5
-Gemini Hydrogen,CSCE,Fable 5.1,Surprise,5
-Gemini Hydrogen,CSCE,Fable 5.1,Striking,5
-Gemini Hydrogen,CSCE,Fable 5.1,Afterglow,5
-Gemini Hydrogen,CSCE,Fable 5.1,Enjoyment,5
-Gemini Hydrogen,CSCE,Fable 5.1,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,CSCE,Fable 5.1,Rank given (all 31),12
-Gemini Hydrogen,7GRG,Fable 5.2,Attention,5
-Gemini Hydrogen,7GRG,Fable 5.2,World,5
-Gemini Hydrogen,7GRG,Fable 5.2,Picture,5
-Gemini Hydrogen,7GRG,Fable 5.2,Feeling,5
-Gemini Hydrogen,7GRG,Fable 5.2,Drive,4
-Gemini Hydrogen,7GRG,Fable 5.2,Suspense,4
-Gemini Hydrogen,7GRG,Fable 5.2,Progress,4
-Gemini Hydrogen,7GRG,Fable 5.2,Curiosity,5
-Gemini Hydrogen,7GRG,Fable 5.2,Surprise,4
-Gemini Hydrogen,7GRG,Fable 5.2,Striking,5
-Gemini Hydrogen,7GRG,Fable 5.2,Afterglow,5
-Gemini Hydrogen,7GRG,Fable 5.2,Enjoyment,5
-Gemini Hydrogen,7GRG,Fable 5.2,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,7GRG,Fable 5.2,Rank given (all 31),18
-Gemini Hydrogen,V2QP,GLM 5.3,Attention,6
-Gemini Hydrogen,V2QP,GLM 5.3,World,6
-Gemini Hydrogen,V2QP,GLM 5.3,Picture,6
-Gemini Hydrogen,V2QP,GLM 5.3,Feeling,5
-Gemini Hydrogen,V2QP,GLM 5.3,Drive,5
-Gemini Hydrogen,V2QP,GLM 5.3,Suspense,5
-Gemini Hydrogen,V2QP,GLM 5.3,Progress,5
-Gemini Hydrogen,V2QP,GLM 5.3,Curiosity,5
-Gemini Hydrogen,V2QP,GLM 5.3,Surprise,5
-Gemini Hydrogen,V2QP,GLM 5.3,Striking,6
-Gemini Hydrogen,V2QP,GLM 5.3,Afterglow,6
-Gemini Hydrogen,V2QP,GLM 5.3,Enjoyment,6
-Gemini Hydrogen,V2QP,GLM 5.3,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,V2QP,GLM 5.3,Rank given (all 31),10
-Gemini Hydrogen,PRFK,GPT 5.5,Attention,6
-Gemini Hydrogen,PRFK,GPT 5.5,World,6
-Gemini Hydrogen,PRFK,GPT 5.5,Picture,6
-Gemini Hydrogen,PRFK,GPT 5.5,Feeling,6
-Gemini Hydrogen,PRFK,GPT 5.5,Drive,6
-Gemini Hydrogen,PRFK,GPT 5.5,Suspense,5
-Gemini Hydrogen,PRFK,GPT 5.5,Progress,6
-Gemini Hydrogen,PRFK,GPT 5.5,Curiosity,5
-Gemini Hydrogen,PRFK,GPT 5.5,Surprise,5
-Gemini Hydrogen,PRFK,GPT 5.5,Striking,6
-Gemini Hydrogen,PRFK,GPT 5.5,Afterglow,6
-Gemini Hydrogen,PRFK,GPT 5.5,Enjoyment,6
-Gemini Hydrogen,PRFK,GPT 5.5,Brief (PASS/FAIL),PASS
-Gemini Hydrogen,PRFK,GPT 5.5,Rank given (all 31),6
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Attention,4
-Gemini Hydrogen,R06I,GPT 5.6 Sol,World,5
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Picture,5
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Feeling,4
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Drive,4
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Suspense,4
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Progress,4
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Curiosity,4
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Surprise,4
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Striking,4
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Afterglow,4
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Enjoyment,4
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,R06I,GPT 5.6 Sol,Rank given (all 31),17
-Gemini Hydrogen,R4C7,GPT 6 Sol,Attention,4
-Gemini Hydrogen,R4C7,GPT 6 Sol,World,4
-Gemini Hydrogen,R4C7,GPT 6 Sol,Picture,4
-Gemini Hydrogen,R4C7,GPT 6 Sol,Feeling,4
-Gemini Hydrogen,R4C7,GPT 6 Sol,Drive,4
-Gemini Hydrogen,R4C7,GPT 6 Sol,Suspense,4
-Gemini Hydrogen,R4C7,GPT 6 Sol,Progress,4
-Gemini Hydrogen,R4C7,GPT 6 Sol,Curiosity,4
-Gemini Hydrogen,R4C7,GPT 6 Sol,Surprise,3
-Gemini Hydrogen,R4C7,GPT 6 Sol,Striking,4
-Gemini Hydrogen,R4C7,GPT 6 Sol,Afterglow,4
-Gemini Hydrogen,R4C7,GPT 6 Sol,Enjoyment,4
-Gemini Hydrogen,R4C7,GPT 6 Sol,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,R4C7,GPT 6 Sol,Rank given (all 31),21
-Gemini Hydrogen,5864,GPT 6.1 Sol,Attention,5
-Gemini Hydrogen,5864,GPT 6.1 Sol,World,5
-Gemini Hydrogen,5864,GPT 6.1 Sol,Picture,5
-Gemini Hydrogen,5864,GPT 6.1 Sol,Feeling,5
-Gemini Hydrogen,5864,GPT 6.1 Sol,Drive,5
-Gemini Hydrogen,5864,GPT 6.1 Sol,Suspense,4
-Gemini Hydrogen,5864,GPT 6.1 Sol,Progress,5
-Gemini Hydrogen,5864,GPT 6.1 Sol,Curiosity,4
-Gemini Hydrogen,5864,GPT 6.1 Sol,Surprise,4
-Gemini Hydrogen,5864,GPT 6.1 Sol,Striking,4
-Gemini Hydrogen,5864,GPT 6.1 Sol,Afterglow,5
-Gemini Hydrogen,5864,GPT 6.1 Sol,Enjoyment,5
-Gemini Hydrogen,5864,GPT 6.1 Sol,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,5864,GPT 6.1 Sol,Rank given (all 31),15
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Attention,3
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),World,3
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Picture,3
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Feeling,2
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Drive,2
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Suspense,2
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Progress,3
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Curiosity,2
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Surprise,2
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Striking,2
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Afterglow,2
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Enjoyment,2
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,G4O1,GPT-4o (2024-11-20 build),Rank given (all 31),28
-Gemini Hydrogen,3C0G,GPT-6 Astra,Attention,4
-Gemini Hydrogen,3C0G,GPT-6 Astra,World,5
-Gemini Hydrogen,3C0G,GPT-6 Astra,Picture,5
-Gemini Hydrogen,3C0G,GPT-6 Astra,Feeling,4
-Gemini Hydrogen,3C0G,GPT-6 Astra,Drive,4
-Gemini Hydrogen,3C0G,GPT-6 Astra,Suspense,4
-Gemini Hydrogen,3C0G,GPT-6 Astra,Progress,4
-Gemini Hydrogen,3C0G,GPT-6 Astra,Curiosity,4
-Gemini Hydrogen,3C0G,GPT-6 Astra,Surprise,4
-Gemini Hydrogen,3C0G,GPT-6 Astra,Striking,4
-Gemini Hydrogen,3C0G,GPT-6 Astra,Afterglow,4
-Gemini Hydrogen,3C0G,GPT-6 Astra,Enjoyment,4
-Gemini Hydrogen,3C0G,GPT-6 Astra,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,3C0G,GPT-6 Astra,Rank given (all 31),19
-Gemini Hydrogen,C4P6,Gemini Argon,Attention,7
-Gemini Hydrogen,C4P6,Gemini Argon,World,7
-Gemini Hydrogen,C4P6,Gemini Argon,Picture,7
-Gemini Hydrogen,C4P6,Gemini Argon,Feeling,6
-Gemini Hydrogen,C4P6,Gemini Argon,Drive,6
-Gemini Hydrogen,C4P6,Gemini Argon,Suspense,6
-Gemini Hydrogen,C4P6,Gemini Argon,Progress,6
-Gemini Hydrogen,C4P6,Gemini Argon,Curiosity,6
-Gemini Hydrogen,C4P6,Gemini Argon,Surprise,6
-Gemini Hydrogen,C4P6,Gemini Argon,Striking,6
-Gemini Hydrogen,C4P6,Gemini Argon,Afterglow,6
-Gemini Hydrogen,C4P6,Gemini Argon,Enjoyment,6
-Gemini Hydrogen,C4P6,Gemini Argon,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,C4P6,Gemini Argon,Rank given (all 31),3
-Gemini Hydrogen,3CKN,Gemini Neon,Attention,7
-Gemini Hydrogen,3CKN,Gemini Neon,World,7
-Gemini Hydrogen,3CKN,Gemini Neon,Picture,7
-Gemini Hydrogen,3CKN,Gemini Neon,Feeling,6
-Gemini Hydrogen,3CKN,Gemini Neon,Drive,6
-Gemini Hydrogen,3CKN,Gemini Neon,Suspense,6
-Gemini Hydrogen,3CKN,Gemini Neon,Progress,6
-Gemini Hydrogen,3CKN,Gemini Neon,Curiosity,6
-Gemini Hydrogen,3CKN,Gemini Neon,Surprise,6
-Gemini Hydrogen,3CKN,Gemini Neon,Striking,6
-Gemini Hydrogen,3CKN,Gemini Neon,Afterglow,6
-Gemini Hydrogen,3CKN,Gemini Neon,Enjoyment,6
-Gemini Hydrogen,3CKN,Gemini Neon,Brief (PASS/FAIL),PASS
-Gemini Hydrogen,3CKN,Gemini Neon,Rank given (all 31),4
-Gemini Hydrogen,GR42,Grok 4.2,Attention,5
-Gemini Hydrogen,GR42,Grok 4.2,World,4
-Gemini Hydrogen,GR42,Grok 4.2,Picture,4
-Gemini Hydrogen,GR42,Grok 4.2,Feeling,4
-Gemini Hydrogen,GR42,Grok 4.2,Drive,4
-Gemini Hydrogen,GR42,Grok 4.2,Suspense,5
-Gemini Hydrogen,GR42,Grok 4.2,Progress,4
-Gemini Hydrogen,GR42,Grok 4.2,Curiosity,4
-Gemini Hydrogen,GR42,Grok 4.2,Surprise,4
-Gemini Hydrogen,GR42,Grok 4.2,Striking,3
-Gemini Hydrogen,GR42,Grok 4.2,Afterglow,4
-Gemini Hydrogen,GR42,Grok 4.2,Enjoyment,4
-Gemini Hydrogen,GR42,Grok 4.2,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,GR42,Grok 4.2,Rank given (all 31),20
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Attention,4
-Gemini Hydrogen,RJYZ,Hemingway1 AI,World,4
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Picture,5
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Feeling,3
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Drive,4
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Suspense,3
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Progress,3
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Curiosity,4
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Surprise,3
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Striking,4
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Afterglow,4
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Enjoyment,3
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,RJYZ,Hemingway1 AI,Rank given (all 31),23
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Attention,1
-Gemini Hydrogen,3HGA,Hemmingway 1.5,World,1
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Picture,2
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Feeling,1
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Drive,2
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Suspense,1
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Progress,2
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Curiosity,1
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Surprise,1
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Striking,1
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Afterglow,1
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Enjoyment,1
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,3HGA,Hemmingway 1.5,Rank given (all 31),31
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Attention,5
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,World,5
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Picture,5
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Feeling,5
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Drive,5
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Suspense,4
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Progress,5
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Curiosity,4
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Surprise,4
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Striking,4
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Afterglow,5
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Enjoyment,5
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Brief (PASS/FAIL),PASS
-Gemini Hydrogen,KYQJ,Kimi K3.1 Pro,Rank given (all 31),14
-Gemini Hydrogen,KFEB,Luna 6,Attention,4
-Gemini Hydrogen,KFEB,Luna 6,World,5
-Gemini Hydrogen,KFEB,Luna 6,Picture,5
-Gemini Hydrogen,KFEB,Luna 6,Feeling,4
-Gemini Hydrogen,KFEB,Luna 6,Drive,4
-Gemini Hydrogen,KFEB,Luna 6,Suspense,4
-Gemini Hydrogen,KFEB,Luna 6,Progress,4
-Gemini Hydrogen,KFEB,Luna 6,Curiosity,4
-Gemini Hydrogen,KFEB,Luna 6,Surprise,4
-Gemini Hydrogen,KFEB,Luna 6,Striking,4
-Gemini Hydrogen,KFEB,Luna 6,Afterglow,4
-Gemini Hydrogen,KFEB,Luna 6,Enjoyment,4
-Gemini Hydrogen,KFEB,Luna 6,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,KFEB,Luna 6,Rank given (all 31),16
-Gemini Hydrogen,IUF5,Meta Ember,Attention,3
-Gemini Hydrogen,IUF5,Meta Ember,World,4
-Gemini Hydrogen,IUF5,Meta Ember,Picture,4
-Gemini Hydrogen,IUF5,Meta Ember,Feeling,3
-Gemini Hydrogen,IUF5,Meta Ember,Drive,3
-Gemini Hydrogen,IUF5,Meta Ember,Suspense,3
-Gemini Hydrogen,IUF5,Meta Ember,Progress,4
-Gemini Hydrogen,IUF5,Meta Ember,Curiosity,3
-Gemini Hydrogen,IUF5,Meta Ember,Surprise,1
-Gemini Hydrogen,IUF5,Meta Ember,Striking,3
-Gemini Hydrogen,IUF5,Meta Ember,Afterglow,3
-Gemini Hydrogen,IUF5,Meta Ember,Enjoyment,3
-Gemini Hydrogen,IUF5,Meta Ember,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,IUF5,Meta Ember,Rank given (all 31),24
-Gemini Hydrogen,TE8T,Meta Wonder,Attention,6
-Gemini Hydrogen,TE8T,Meta Wonder,World,7
-Gemini Hydrogen,TE8T,Meta Wonder,Picture,6
-Gemini Hydrogen,TE8T,Meta Wonder,Feeling,6
-Gemini Hydrogen,TE8T,Meta Wonder,Drive,6
-Gemini Hydrogen,TE8T,Meta Wonder,Suspense,6
-Gemini Hydrogen,TE8T,Meta Wonder,Progress,6
-Gemini Hydrogen,TE8T,Meta Wonder,Curiosity,6
-Gemini Hydrogen,TE8T,Meta Wonder,Surprise,6
-Gemini Hydrogen,TE8T,Meta Wonder,Striking,6
-Gemini Hydrogen,TE8T,Meta Wonder,Afterglow,6
-Gemini Hydrogen,TE8T,Meta Wonder,Enjoyment,6
-Gemini Hydrogen,TE8T,Meta Wonder,Brief (PASS/FAIL),PASS
-Gemini Hydrogen,TE8T,Meta Wonder,Rank given (all 31),5
-Gemini Hydrogen,C5JB,Mistral Large 4,Attention,3
-Gemini Hydrogen,C5JB,Mistral Large 4,World,3
-Gemini Hydrogen,C5JB,Mistral Large 4,Picture,3
-Gemini Hydrogen,C5JB,Mistral Large 4,Feeling,3
-Gemini Hydrogen,C5JB,Mistral Large 4,Drive,3
-Gemini Hydrogen,C5JB,Mistral Large 4,Suspense,3
-Gemini Hydrogen,C5JB,Mistral Large 4,Progress,3
-Gemini Hydrogen,C5JB,Mistral Large 4,Curiosity,3
-Gemini Hydrogen,C5JB,Mistral Large 4,Surprise,1
-Gemini Hydrogen,C5JB,Mistral Large 4,Striking,2
-Gemini Hydrogen,C5JB,Mistral Large 4,Afterglow,3
-Gemini Hydrogen,C5JB,Mistral Large 4,Enjoyment,3
-Gemini Hydrogen,C5JB,Mistral Large 4,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,C5JB,Mistral Large 4,Rank given (all 31),27
-Gemini Hydrogen,D278,Mistral Small 4,Attention,2
-Gemini Hydrogen,D278,Mistral Small 4,World,2
-Gemini Hydrogen,D278,Mistral Small 4,Picture,3
-Gemini Hydrogen,D278,Mistral Small 4,Feeling,2
-Gemini Hydrogen,D278,Mistral Small 4,Drive,3
-Gemini Hydrogen,D278,Mistral Small 4,Suspense,2
-Gemini Hydrogen,D278,Mistral Small 4,Progress,2
-Gemini Hydrogen,D278,Mistral Small 4,Curiosity,2
-Gemini Hydrogen,D278,Mistral Small 4,Surprise,1
-Gemini Hydrogen,D278,Mistral Small 4,Striking,2
-Gemini Hydrogen,D278,Mistral Small 4,Afterglow,2
-Gemini Hydrogen,D278,Mistral Small 4,Enjoyment,2
-Gemini Hydrogen,D278,Mistral Small 4,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,D278,Mistral Small 4,Rank given (all 31),29
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Attention,4
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,World,4
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Picture,4
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Feeling,4
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Drive,4
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Suspense,3
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Progress,4
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Curiosity,3
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Surprise,3
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Striking,3
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Afterglow,4
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Enjoyment,4
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,JKSZ,Opus 4.6 Max,Rank given (all 31),22
-Gemini Hydrogen,LD9O,Opus 5,Attention,6
-Gemini Hydrogen,LD9O,Opus 5,World,6
-Gemini Hydrogen,LD9O,Opus 5,Picture,6
-Gemini Hydrogen,LD9O,Opus 5,Feeling,6
-Gemini Hydrogen,LD9O,Opus 5,Drive,5
-Gemini Hydrogen,LD9O,Opus 5,Suspense,5
-Gemini Hydrogen,LD9O,Opus 5,Progress,5
-Gemini Hydrogen,LD9O,Opus 5,Curiosity,6
-Gemini Hydrogen,LD9O,Opus 5,Surprise,5
-Gemini Hydrogen,LD9O,Opus 5,Striking,6
-Gemini Hydrogen,LD9O,Opus 5,Afterglow,5
-Gemini Hydrogen,LD9O,Opus 5,Enjoyment,6
-Gemini Hydrogen,LD9O,Opus 5,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,LD9O,Opus 5,Rank given (all 31),8
-Gemini Hydrogen,3PS6,Opus 5.5,Attention,6
-Gemini Hydrogen,3PS6,Opus 5.5,World,6
-Gemini Hydrogen,3PS6,Opus 5.5,Picture,6
-Gemini Hydrogen,3PS6,Opus 5.5,Feeling,5
-Gemini Hydrogen,3PS6,Opus 5.5,Drive,5
-Gemini Hydrogen,3PS6,Opus 5.5,Suspense,5
-Gemini Hydrogen,3PS6,Opus 5.5,Progress,5
-Gemini Hydrogen,3PS6,Opus 5.5,Curiosity,5
-Gemini Hydrogen,3PS6,Opus 5.5,Surprise,5
-Gemini Hydrogen,3PS6,Opus 5.5,Striking,5
-Gemini Hydrogen,3PS6,Opus 5.5,Afterglow,5
-Gemini Hydrogen,3PS6,Opus 5.5,Enjoyment,5
-Gemini Hydrogen,3PS6,Opus 5.5,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,3PS6,Opus 5.5,Rank given (all 31),13
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Attention,3
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,World,4
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Picture,4
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Feeling,3
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Drive,2
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Suspense,2
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Progress,3
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Curiosity,3
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Surprise,1
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Striking,3
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Afterglow,3
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Enjoyment,3
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,ERZS,Qwen 3.8 27B,Rank given (all 31),26
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Attention,2
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),World,3
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Picture,3
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Feeling,2
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Drive,2
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Suspense,2
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Progress,2
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Curiosity,2
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Surprise,1
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Striking,2
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Afterglow,1
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Enjoyment,2
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Rank given (all 31),30
-Gemini Hydrogen,D4DR,Qwen 4 Max,Attention,7
-Gemini Hydrogen,D4DR,Qwen 4 Max,World,7
-Gemini Hydrogen,D4DR,Qwen 4 Max,Picture,7
-Gemini Hydrogen,D4DR,Qwen 4 Max,Feeling,6
-Gemini Hydrogen,D4DR,Qwen 4 Max,Drive,6
-Gemini Hydrogen,D4DR,Qwen 4 Max,Suspense,6
-Gemini Hydrogen,D4DR,Qwen 4 Max,Progress,6
-Gemini Hydrogen,D4DR,Qwen 4 Max,Curiosity,6
-Gemini Hydrogen,D4DR,Qwen 4 Max,Surprise,6
-Gemini Hydrogen,D4DR,Qwen 4 Max,Striking,7
-Gemini Hydrogen,D4DR,Qwen 4 Max,Afterglow,7
-Gemini Hydrogen,D4DR,Qwen 4 Max,Enjoyment,7
-Gemini Hydrogen,D4DR,Qwen 4 Max,Brief (PASS/FAIL),PASS
-Gemini Hydrogen,D4DR,Qwen 4 Max,Rank given (all 31),2
-Gemini Hydrogen,CQT8,Sonnet 4.5,Attention,3
-Gemini Hydrogen,CQT8,Sonnet 4.5,World,4
-Gemini Hydrogen,CQT8,Sonnet 4.5,Picture,4
-Gemini Hydrogen,CQT8,Sonnet 4.5,Feeling,3
-Gemini Hydrogen,CQT8,Sonnet 4.5,Drive,3
-Gemini Hydrogen,CQT8,Sonnet 4.5,Suspense,3
-Gemini Hydrogen,CQT8,Sonnet 4.5,Progress,4
-Gemini Hydrogen,CQT8,Sonnet 4.5,Curiosity,3
-Gemini Hydrogen,CQT8,Sonnet 4.5,Surprise,3
-Gemini Hydrogen,CQT8,Sonnet 4.5,Striking,3
-Gemini Hydrogen,CQT8,Sonnet 4.5,Afterglow,3
-Gemini Hydrogen,CQT8,Sonnet 4.5,Enjoyment,3
-Gemini Hydrogen,CQT8,Sonnet 4.5,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,CQT8,Sonnet 4.5,Rank given (all 31),25
-Gemini Hydrogen,AFUH,Sonnet 5.5,Attention,6
-Gemini Hydrogen,AFUH,Sonnet 5.5,World,6
-Gemini Hydrogen,AFUH,Sonnet 5.5,Picture,6
-Gemini Hydrogen,AFUH,Sonnet 5.5,Feeling,6
-Gemini Hydrogen,AFUH,Sonnet 5.5,Drive,5
-Gemini Hydrogen,AFUH,Sonnet 5.5,Suspense,5
-Gemini Hydrogen,AFUH,Sonnet 5.5,Progress,5
-Gemini Hydrogen,AFUH,Sonnet 5.5,Curiosity,5
-Gemini Hydrogen,AFUH,Sonnet 5.5,Surprise,5
-Gemini Hydrogen,AFUH,Sonnet 5.5,Striking,6
-Gemini Hydrogen,AFUH,Sonnet 5.5,Afterglow,6
-Gemini Hydrogen,AFUH,Sonnet 5.5,Enjoyment,6
-Gemini Hydrogen,AFUH,Sonnet 5.5,Brief (PASS/FAIL),FAIL
-Gemini Hydrogen,AFUH,Sonnet 5.5,Rank given (all 31),9
-GLM 5.3,CSOR,6.2 Sol,Attention,6
-GLM 5.3,CSOR,6.2 Sol,World,6
-GLM 5.3,CSOR,6.2 Sol,Picture,6
-GLM 5.3,CSOR,6.2 Sol,Feeling,5
-GLM 5.3,CSOR,6.2 Sol,Drive,5
-GLM 5.3,CSOR,6.2 Sol,Suspense,5
-GLM 5.3,CSOR,6.2 Sol,Progress,5
-GLM 5.3,CSOR,6.2 Sol,Curiosity,6
-GLM 5.3,CSOR,6.2 Sol,Surprise,5
-GLM 5.3,CSOR,6.2 Sol,Striking,6
-GLM 5.3,CSOR,6.2 Sol,Afterglow,6
-GLM 5.3,CSOR,6.2 Sol,Enjoyment,6
-GLM 5.3,CSOR,6.2 Sol,Brief (PASS/FAIL),PASS
-GLM 5.3,CSOR,6.2 Sol,Rank given (all 31),2
-GLM 5.3,QGGU,Astra 6.2,Attention,5
-GLM 5.3,QGGU,Astra 6.2,World,6
-GLM 5.3,QGGU,Astra 6.2,Picture,6
-GLM 5.3,QGGU,Astra 6.2,Feeling,5
-GLM 5.3,QGGU,Astra 6.2,Drive,4
-GLM 5.3,QGGU,Astra 6.2,Suspense,4
-GLM 5.3,QGGU,Astra 6.2,Progress,4
-GLM 5.3,QGGU,Astra 6.2,Curiosity,5
-GLM 5.3,QGGU,Astra 6.2,Surprise,4
-GLM 5.3,QGGU,Astra 6.2,Striking,6
-GLM 5.3,QGGU,Astra 6.2,Afterglow,5
-GLM 5.3,QGGU,Astra 6.2,Enjoyment,5
-GLM 5.3,QGGU,Astra 6.2,Brief (PASS/FAIL),PASS
-GLM 5.3,QGGU,Astra 6.2,Rank given (all 31),9
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Attention,5
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,World,5
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Picture,5
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Feeling,6
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Drive,6
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Suspense,5
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Progress,5
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Curiosity,5
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Surprise,5
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Striking,5
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Afterglow,5
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Enjoyment,5
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Brief (PASS/FAIL),PASS
-GLM 5.3,SL1O,DeepSeek 4.1 Flash,Rank given (all 31),7
-GLM 5.3,CSCE,Fable 5.1,Attention,5
-GLM 5.3,CSCE,Fable 5.1,World,5
-GLM 5.3,CSCE,Fable 5.1,Picture,4
-GLM 5.3,CSCE,Fable 5.1,Feeling,5
-GLM 5.3,CSCE,Fable 5.1,Drive,5
-GLM 5.3,CSCE,Fable 5.1,Suspense,4
-GLM 5.3,CSCE,Fable 5.1,Progress,5
-GLM 5.3,CSCE,Fable 5.1,Curiosity,5
-GLM 5.3,CSCE,Fable 5.1,Surprise,6
-GLM 5.3,CSCE,Fable 5.1,Striking,5
-GLM 5.3,CSCE,Fable 5.1,Afterglow,5
-GLM 5.3,CSCE,Fable 5.1,Enjoyment,5
-GLM 5.3,CSCE,Fable 5.1,Brief (PASS/FAIL),PASS
-GLM 5.3,CSCE,Fable 5.1,Rank given (all 31),11
-GLM 5.3,7GRG,Fable 5.2,Attention,5
-GLM 5.3,7GRG,Fable 5.2,World,5
-GLM 5.3,7GRG,Fable 5.2,Picture,5
-GLM 5.3,7GRG,Fable 5.2,Feeling,5
-GLM 5.3,7GRG,Fable 5.2,Drive,4
-GLM 5.3,7GRG,Fable 5.2,Suspense,5
-GLM 5.3,7GRG,Fable 5.2,Progress,5
-GLM 5.3,7GRG,Fable 5.2,Curiosity,5
-GLM 5.3,7GRG,Fable 5.2,Surprise,4
-GLM 5.3,7GRG,Fable 5.2,Striking,5
-GLM 5.3,7GRG,Fable 5.2,Afterglow,5
-GLM 5.3,7GRG,Fable 5.2,Enjoyment,6
-GLM 5.3,7GRG,Fable 5.2,Brief (PASS/FAIL),PASS
-GLM 5.3,7GRG,Fable 5.2,Rank given (all 31),10
-GLM 5.3,V2QP,GLM 5.3,Attention,6
-GLM 5.3,V2QP,GLM 5.3,World,6
-GLM 5.3,V2QP,GLM 5.3,Picture,5
-GLM 5.3,V2QP,GLM 5.3,Feeling,5
-GLM 5.3,V2QP,GLM 5.3,Drive,5
-GLM 5.3,V2QP,GLM 5.3,Suspense,5
-GLM 5.3,V2QP,GLM 5.3,Progress,5
-GLM 5.3,V2QP,GLM 5.3,Curiosity,6
-GLM 5.3,V2QP,GLM 5.3,Surprise,5
-GLM 5.3,V2QP,GLM 5.3,Striking,6
-GLM 5.3,V2QP,GLM 5.3,Afterglow,5
-GLM 5.3,V2QP,GLM 5.3,Enjoyment,6
-GLM 5.3,V2QP,GLM 5.3,Brief (PASS/FAIL),PASS
-GLM 5.3,V2QP,GLM 5.3,Rank given (all 31),4
-GLM 5.3,PRFK,GPT 5.5,Attention,5
-GLM 5.3,PRFK,GPT 5.5,World,5
-GLM 5.3,PRFK,GPT 5.5,Picture,4
-GLM 5.3,PRFK,GPT 5.5,Feeling,5
-GLM 5.3,PRFK,GPT 5.5,Drive,6
-GLM 5.3,PRFK,GPT 5.5,Suspense,5
-GLM 5.3,PRFK,GPT 5.5,Progress,5
-GLM 5.3,PRFK,GPT 5.5,Curiosity,4
-GLM 5.3,PRFK,GPT 5.5,Surprise,5
-GLM 5.3,PRFK,GPT 5.5,Striking,5
-GLM 5.3,PRFK,GPT 5.5,Afterglow,4
-GLM 5.3,PRFK,GPT 5.5,Enjoyment,5
-GLM 5.3,PRFK,GPT 5.5,Brief (PASS/FAIL),PASS
-GLM 5.3,PRFK,GPT 5.5,Rank given (all 31),13
-GLM 5.3,R06I,GPT 5.6 Sol,Attention,4
-GLM 5.3,R06I,GPT 5.6 Sol,World,4
-GLM 5.3,R06I,GPT 5.6 Sol,Picture,4
-GLM 5.3,R06I,GPT 5.6 Sol,Feeling,3
-GLM 5.3,R06I,GPT 5.6 Sol,Drive,4
-GLM 5.3,R06I,GPT 5.6 Sol,Suspense,4
-GLM 5.3,R06I,GPT 5.6 Sol,Progress,4
-GLM 5.3,R06I,GPT 5.6 Sol,Curiosity,3
-GLM 5.3,R06I,GPT 5.6 Sol,Surprise,3
-GLM 5.3,R06I,GPT 5.6 Sol,Striking,4
-GLM 5.3,R06I,GPT 5.6 Sol,Afterglow,3
-GLM 5.3,R06I,GPT 5.6 Sol,Enjoyment,4
-GLM 5.3,R06I,GPT 5.6 Sol,Brief (PASS/FAIL),PASS
-GLM 5.3,R06I,GPT 5.6 Sol,Rank given (all 31),22
-GLM 5.3,R4C7,GPT 6 Sol,Attention,4
-GLM 5.3,R4C7,GPT 6 Sol,World,4
-GLM 5.3,R4C7,GPT 6 Sol,Picture,4
-GLM 5.3,R4C7,GPT 6 Sol,Feeling,3
-GLM 5.3,R4C7,GPT 6 Sol,Drive,4
-GLM 5.3,R4C7,GPT 6 Sol,Suspense,3
-GLM 5.3,R4C7,GPT 6 Sol,Progress,4
-GLM 5.3,R4C7,GPT 6 Sol,Curiosity,3
-GLM 5.3,R4C7,GPT 6 Sol,Surprise,3
-GLM 5.3,R4C7,GPT 6 Sol,Striking,4
-GLM 5.3,R4C7,GPT 6 Sol,Afterglow,3
-GLM 5.3,R4C7,GPT 6 Sol,Enjoyment,4
-GLM 5.3,R4C7,GPT 6 Sol,Brief (PASS/FAIL),PASS
-GLM 5.3,R4C7,GPT 6 Sol,Rank given (all 31),24
-GLM 5.3,5864,GPT 6.1 Sol,Attention,4
-GLM 5.3,5864,GPT 6.1 Sol,World,4
-GLM 5.3,5864,GPT 6.1 Sol,Picture,4
-GLM 5.3,5864,GPT 6.1 Sol,Feeling,4
-GLM 5.3,5864,GPT 6.1 Sol,Drive,4
-GLM 5.3,5864,GPT 6.1 Sol,Suspense,4
-GLM 5.3,5864,GPT 6.1 Sol,Progress,4
-GLM 5.3,5864,GPT 6.1 Sol,Curiosity,4
-GLM 5.3,5864,GPT 6.1 Sol,Surprise,4
-GLM 5.3,5864,GPT 6.1 Sol,Striking,4
-GLM 5.3,5864,GPT 6.1 Sol,Afterglow,4
-GLM 5.3,5864,GPT 6.1 Sol,Enjoyment,4
-GLM 5.3,5864,GPT 6.1 Sol,Brief (PASS/FAIL),PASS
-GLM 5.3,5864,GPT 6.1 Sol,Rank given (all 31),19
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Attention,2
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),World,3
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Picture,3
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Feeling,2
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Drive,2
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Suspense,2
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Progress,3
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Curiosity,2
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Surprise,2
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Striking,2
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Afterglow,2
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Enjoyment,2
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Brief (PASS/FAIL),PASS
-GLM 5.3,G4O1,GPT-4o (2024-11-20 build),Rank given (all 31),30
-GLM 5.3,3C0G,GPT-6 Astra,Attention,4
-GLM 5.3,3C0G,GPT-6 Astra,World,5
-GLM 5.3,3C0G,GPT-6 Astra,Picture,4
-GLM 5.3,3C0G,GPT-6 Astra,Feeling,4
-GLM 5.3,3C0G,GPT-6 Astra,Drive,4
-GLM 5.3,3C0G,GPT-6 Astra,Suspense,4
-GLM 5.3,3C0G,GPT-6 Astra,Progress,4
-GLM 5.3,3C0G,GPT-6 Astra,Curiosity,4
-GLM 5.3,3C0G,GPT-6 Astra,Surprise,4
-GLM 5.3,3C0G,GPT-6 Astra,Striking,5
-GLM 5.3,3C0G,GPT-6 Astra,Afterglow,5
-GLM 5.3,3C0G,GPT-6 Astra,Enjoyment,4
-GLM 5.3,3C0G,GPT-6 Astra,Brief (PASS/FAIL),PASS
-GLM 5.3,3C0G,GPT-6 Astra,Rank given (all 31),15
-GLM 5.3,C4P6,Gemini Argon,Attention,5
-GLM 5.3,C4P6,Gemini Argon,World,6
-GLM 5.3,C4P6,Gemini Argon,Picture,6
-GLM 5.3,C4P6,Gemini Argon,Feeling,4
-GLM 5.3,C4P6,Gemini Argon,Drive,5
-GLM 5.3,C4P6,Gemini Argon,Suspense,5
-GLM 5.3,C4P6,Gemini Argon,Progress,5
-GLM 5.3,C4P6,Gemini Argon,Curiosity,6
-GLM 5.3,C4P6,Gemini Argon,Surprise,6
-GLM 5.3,C4P6,Gemini Argon,Striking,4
-GLM 5.3,C4P6,Gemini Argon,Afterglow,4
-GLM 5.3,C4P6,Gemini Argon,Enjoyment,4
-GLM 5.3,C4P6,Gemini Argon,Brief (PASS/FAIL),PASS
-GLM 5.3,C4P6,Gemini Argon,Rank given (all 31),8
-GLM 5.3,3CKN,Gemini Neon,Attention,5
-GLM 5.3,3CKN,Gemini Neon,World,5
-GLM 5.3,3CKN,Gemini Neon,Picture,5
-GLM 5.3,3CKN,Gemini Neon,Feeling,4
-GLM 5.3,3CKN,Gemini Neon,Drive,5
-GLM 5.3,3CKN,Gemini Neon,Suspense,5
-GLM 5.3,3CKN,Gemini Neon,Progress,5
-GLM 5.3,3CKN,Gemini Neon,Curiosity,5
-GLM 5.3,3CKN,Gemini Neon,Surprise,5
-GLM 5.3,3CKN,Gemini Neon,Striking,5
-GLM 5.3,3CKN,Gemini Neon,Afterglow,5
-GLM 5.3,3CKN,Gemini Neon,Enjoyment,5
-GLM 5.3,3CKN,Gemini Neon,Brief (PASS/FAIL),PASS
-GLM 5.3,3CKN,Gemini Neon,Rank given (all 31),12
-GLM 5.3,GR42,Grok 4.2,Attention,4
-GLM 5.3,GR42,Grok 4.2,World,4
-GLM 5.3,GR42,Grok 4.2,Picture,4
-GLM 5.3,GR42,Grok 4.2,Feeling,4
-GLM 5.3,GR42,Grok 4.2,Drive,5
-GLM 5.3,GR42,Grok 4.2,Suspense,5
-GLM 5.3,GR42,Grok 4.2,Progress,4
-GLM 5.3,GR42,Grok 4.2,Curiosity,4
-GLM 5.3,GR42,Grok 4.2,Surprise,5
-GLM 5.3,GR42,Grok 4.2,Striking,3
-GLM 5.3,GR42,Grok 4.2,Afterglow,4
-GLM 5.3,GR42,Grok 4.2,Enjoyment,4
-GLM 5.3,GR42,Grok 4.2,Brief (PASS/FAIL),PASS
-GLM 5.3,GR42,Grok 4.2,Rank given (all 31),16
-GLM 5.3,RJYZ,Hemingway1 AI,Attention,3
-GLM 5.3,RJYZ,Hemingway1 AI,World,4
-GLM 5.3,RJYZ,Hemingway1 AI,Picture,4
-GLM 5.3,RJYZ,Hemingway1 AI,Feeling,3
-GLM 5.3,RJYZ,Hemingway1 AI,Drive,4
-GLM 5.3,RJYZ,Hemingway1 AI,Suspense,3
-GLM 5.3,RJYZ,Hemingway1 AI,Progress,3
-GLM 5.3,RJYZ,Hemingway1 AI,Curiosity,3
-GLM 5.3,RJYZ,Hemingway1 AI,Surprise,4
-GLM 5.3,RJYZ,Hemingway1 AI,Striking,4
-GLM 5.3,RJYZ,Hemingway1 AI,Afterglow,3
-GLM 5.3,RJYZ,Hemingway1 AI,Enjoyment,3
-GLM 5.3,RJYZ,Hemingway1 AI,Brief (PASS/FAIL),PASS
-GLM 5.3,RJYZ,Hemingway1 AI,Rank given (all 31),25
-GLM 5.3,3HGA,Hemmingway 1.5,Attention,2
-GLM 5.3,3HGA,Hemmingway 1.5,World,2
-GLM 5.3,3HGA,Hemmingway 1.5,Picture,2
-GLM 5.3,3HGA,Hemmingway 1.5,Feeling,2
-GLM 5.3,3HGA,Hemmingway 1.5,Drive,2
-GLM 5.3,3HGA,Hemmingway 1.5,Suspense,2
-GLM 5.3,3HGA,Hemmingway 1.5,Progress,3
-GLM 5.3,3HGA,Hemmingway 1.5,Curiosity,2
-GLM 5.3,3HGA,Hemmingway 1.5,Surprise,2
-GLM 5.3,3HGA,Hemmingway 1.5,Striking,2
-GLM 5.3,3HGA,Hemmingway 1.5,Afterglow,2
-GLM 5.3,3HGA,Hemmingway 1.5,Enjoyment,2
-GLM 5.3,3HGA,Hemmingway 1.5,Brief (PASS/FAIL),PASS
-GLM 5.3,3HGA,Hemmingway 1.5,Rank given (all 31),31
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Attention,5
-GLM 5.3,KYQJ,Kimi K3.1 Pro,World,5
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Picture,4
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Feeling,5
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Drive,5
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Suspense,5
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Progress,5
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Curiosity,5
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Surprise,5
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Striking,4
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Afterglow,5
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Enjoyment,5
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Brief (PASS/FAIL),PASS
-GLM 5.3,KYQJ,Kimi K3.1 Pro,Rank given (all 31),14
-GLM 5.3,KFEB,Luna 6,Attention,4
-GLM 5.3,KFEB,Luna 6,World,4
-GLM 5.3,KFEB,Luna 6,Picture,4
-GLM 5.3,KFEB,Luna 6,Feeling,4
-GLM 5.3,KFEB,Luna 6,Drive,3
-GLM 5.3,KFEB,Luna 6,Suspense,4
-GLM 5.3,KFEB,Luna 6,Progress,4
-GLM 5.3,KFEB,Luna 6,Curiosity,5
-GLM 5.3,KFEB,Luna 6,Surprise,5
-GLM 5.3,KFEB,Luna 6,Striking,4
-GLM 5.3,KFEB,Luna 6,Afterglow,4
-GLM 5.3,KFEB,Luna 6,Enjoyment,4
-GLM 5.3,KFEB,Luna 6,Brief (PASS/FAIL),PASS
-GLM 5.3,KFEB,Luna 6,Rank given (all 31),18
-GLM 5.3,IUF5,Meta Ember,Attention,4
-GLM 5.3,IUF5,Meta Ember,World,4
-GLM 5.3,IUF5,Meta Ember,Picture,4
-GLM 5.3,IUF5,Meta Ember,Feeling,3
-GLM 5.3,IUF5,Meta Ember,Drive,4
-GLM 5.3,IUF5,Meta Ember,Suspense,3
-GLM 5.3,IUF5,Meta Ember,Progress,4
-GLM 5.3,IUF5,Meta Ember,Curiosity,4
-GLM 5.3,IUF5,Meta Ember,Surprise,4
-GLM 5.3,IUF5,Meta Ember,Striking,4
-GLM 5.3,IUF5,Meta Ember,Afterglow,4
-GLM 5.3,IUF5,Meta Ember,Enjoyment,4
-GLM 5.3,IUF5,Meta Ember,Brief (PASS/FAIL),PASS
-GLM 5.3,IUF5,Meta Ember,Rank given (all 31),21
-GLM 5.3,TE8T,Meta Wonder,Attention,4
-GLM 5.3,TE8T,Meta Wonder,World,5
-GLM 5.3,TE8T,Meta Wonder,Picture,5
-GLM 5.3,TE8T,Meta Wonder,Feeling,4
-GLM 5.3,TE8T,Meta Wonder,Drive,4
-GLM 5.3,TE8T,Meta Wonder,Suspense,4
-GLM 5.3,TE8T,Meta Wonder,Progress,4
-GLM 5.3,TE8T,Meta Wonder,Curiosity,4
-GLM 5.3,TE8T,Meta Wonder,Surprise,4
-GLM 5.3,TE8T,Meta Wonder,Striking,5
-GLM 5.3,TE8T,Meta Wonder,Afterglow,4
-GLM 5.3,TE8T,Meta Wonder,Enjoyment,4
-GLM 5.3,TE8T,Meta Wonder,Brief (PASS/FAIL),PASS
-GLM 5.3,TE8T,Meta Wonder,Rank given (all 31),17
-GLM 5.3,C5JB,Mistral Large 4,Attention,4
-GLM 5.3,C5JB,Mistral Large 4,World,3
-GLM 5.3,C5JB,Mistral Large 4,Picture,3
-GLM 5.3,C5JB,Mistral Large 4,Feeling,4
-GLM 5.3,C5JB,Mistral Large 4,Drive,4
-GLM 5.3,C5JB,Mistral Large 4,Suspense,4
-GLM 5.3,C5JB,Mistral Large 4,Progress,4
-GLM 5.3,C5JB,Mistral Large 4,Curiosity,4
-GLM 5.3,C5JB,Mistral Large 4,Surprise,4
-GLM 5.3,C5JB,Mistral Large 4,Striking,3
-GLM 5.3,C5JB,Mistral Large 4,Afterglow,4
-GLM 5.3,C5JB,Mistral Large 4,Enjoyment,3
-GLM 5.3,C5JB,Mistral Large 4,Brief (PASS/FAIL),PASS
-GLM 5.3,C5JB,Mistral Large 4,Rank given (all 31),23
-GLM 5.3,D278,Mistral Small 4,Attention,3
-GLM 5.3,D278,Mistral Small 4,World,3
-GLM 5.3,D278,Mistral Small 4,Picture,3
-GLM 5.3,D278,Mistral Small 4,Feeling,3
-GLM 5.3,D278,Mistral Small 4,Drive,3
-GLM 5.3,D278,Mistral Small 4,Suspense,3
-GLM 5.3,D278,Mistral Small 4,Progress,3
-GLM 5.3,D278,Mistral Small 4,Curiosity,3
-GLM 5.3,D278,Mistral Small 4,Surprise,3
-GLM 5.3,D278,Mistral Small 4,Striking,2
-GLM 5.3,D278,Mistral Small 4,Afterglow,2
-GLM 5.3,D278,Mistral Small 4,Enjoyment,3
-GLM 5.3,D278,Mistral Small 4,Brief (PASS/FAIL),FAIL
-GLM 5.3,D278,Mistral Small 4,Rank given (all 31),28
-GLM 5.3,JKSZ,Opus 4.6 Max,Attention,4
-GLM 5.3,JKSZ,Opus 4.6 Max,World,4
-GLM 5.3,JKSZ,Opus 4.6 Max,Picture,4
-GLM 5.3,JKSZ,Opus 4.6 Max,Feeling,4
-GLM 5.3,JKSZ,Opus 4.6 Max,Drive,4
-GLM 5.3,JKSZ,Opus 4.6 Max,Suspense,4
-GLM 5.3,JKSZ,Opus 4.6 Max,Progress,4
-GLM 5.3,JKSZ,Opus 4.6 Max,Curiosity,3
-GLM 5.3,JKSZ,Opus 4.6 Max,Surprise,3
-GLM 5.3,JKSZ,Opus 4.6 Max,Striking,4
-GLM 5.3,JKSZ,Opus 4.6 Max,Afterglow,4
-GLM 5.3,JKSZ,Opus 4.6 Max,Enjoyment,4
-GLM 5.3,JKSZ,Opus 4.6 Max,Brief (PASS/FAIL),PASS
-GLM 5.3,JKSZ,Opus 4.6 Max,Rank given (all 31),20
-GLM 5.3,LD9O,Opus 5,Attention,6
-GLM 5.3,LD9O,Opus 5,World,6
-GLM 5.3,LD9O,Opus 5,Picture,5
-GLM 5.3,LD9O,Opus 5,Feeling,5
-GLM 5.3,LD9O,Opus 5,Drive,5
-GLM 5.3,LD9O,Opus 5,Suspense,5
-GLM 5.3,LD9O,Opus 5,Progress,5
-GLM 5.3,LD9O,Opus 5,Curiosity,6
-GLM 5.3,LD9O,Opus 5,Surprise,5
-GLM 5.3,LD9O,Opus 5,Striking,6
-GLM 5.3,LD9O,Opus 5,Afterglow,5
-GLM 5.3,LD9O,Opus 5,Enjoyment,6
-GLM 5.3,LD9O,Opus 5,Brief (PASS/FAIL),PASS
-GLM 5.3,LD9O,Opus 5,Rank given (all 31),3
-GLM 5.3,3PS6,Opus 5.5,Attention,5
-GLM 5.3,3PS6,Opus 5.5,World,5
-GLM 5.3,3PS6,Opus 5.5,Picture,5
-GLM 5.3,3PS6,Opus 5.5,Feeling,5
-GLM 5.3,3PS6,Opus 5.5,Drive,6
-GLM 5.3,3PS6,Opus 5.5,Suspense,5
-GLM 5.3,3PS6,Opus 5.5,Progress,6
-GLM 5.3,3PS6,Opus 5.5,Curiosity,5
-GLM 5.3,3PS6,Opus 5.5,Surprise,6
-GLM 5.3,3PS6,Opus 5.5,Striking,5
-GLM 5.3,3PS6,Opus 5.5,Afterglow,5
-GLM 5.3,3PS6,Opus 5.5,Enjoyment,6
-GLM 5.3,3PS6,Opus 5.5,Brief (PASS/FAIL),PASS
-GLM 5.3,3PS6,Opus 5.5,Rank given (all 31),5
-GLM 5.3,ERZS,Qwen 3.8 27B,Attention,3
-GLM 5.3,ERZS,Qwen 3.8 27B,World,4
-GLM 5.3,ERZS,Qwen 3.8 27B,Picture,4
-GLM 5.3,ERZS,Qwen 3.8 27B,Feeling,3
-GLM 5.3,ERZS,Qwen 3.8 27B,Drive,3
-GLM 5.3,ERZS,Qwen 3.8 27B,Suspense,3
-GLM 5.3,ERZS,Qwen 3.8 27B,Progress,2
-GLM 5.3,ERZS,Qwen 3.8 27B,Curiosity,3
-GLM 5.3,ERZS,Qwen 3.8 27B,Surprise,3
-GLM 5.3,ERZS,Qwen 3.8 27B,Striking,3
-GLM 5.3,ERZS,Qwen 3.8 27B,Afterglow,3
-GLM 5.3,ERZS,Qwen 3.8 27B,Enjoyment,3
-GLM 5.3,ERZS,Qwen 3.8 27B,Brief (PASS/FAIL),PASS
-GLM 5.3,ERZS,Qwen 3.8 27B,Rank given (all 31),27
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Attention,2
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),World,3
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Picture,3
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Feeling,3
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Drive,2
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Suspense,2
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Progress,2
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Curiosity,3
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Surprise,2
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Striking,3
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Afterglow,2
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Enjoyment,2
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Brief (PASS/FAIL),PASS
-GLM 5.3,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Rank given (all 31),29
-GLM 5.3,D4DR,Qwen 4 Max,Attention,6
-GLM 5.3,D4DR,Qwen 4 Max,World,5
-GLM 5.3,D4DR,Qwen 4 Max,Picture,5
-GLM 5.3,D4DR,Qwen 4 Max,Feeling,5
-GLM 5.3,D4DR,Qwen 4 Max,Drive,6
-GLM 5.3,D4DR,Qwen 4 Max,Suspense,6
-GLM 5.3,D4DR,Qwen 4 Max,Progress,6
-GLM 5.3,D4DR,Qwen 4 Max,Curiosity,6
-GLM 5.3,D4DR,Qwen 4 Max,Surprise,5
-GLM 5.3,D4DR,Qwen 4 Max,Striking,5
-GLM 5.3,D4DR,Qwen 4 Max,Afterglow,6
-GLM 5.3,D4DR,Qwen 4 Max,Enjoyment,6
-GLM 5.3,D4DR,Qwen 4 Max,Brief (PASS/FAIL),PASS
-GLM 5.3,D4DR,Qwen 4 Max,Rank given (all 31),1
-GLM 5.3,CQT8,Sonnet 4.5,Attention,4
-GLM 5.3,CQT8,Sonnet 4.5,World,3
-GLM 5.3,CQT8,Sonnet 4.5,Picture,3
-GLM 5.3,CQT8,Sonnet 4.5,Feeling,3
-GLM 5.3,CQT8,Sonnet 4.5,Drive,4
-GLM 5.3,CQT8,Sonnet 4.5,Suspense,3
-GLM 5.3,CQT8,Sonnet 4.5,Progress,4
-GLM 5.3,CQT8,Sonnet 4.5,Curiosity,3
-GLM 5.3,CQT8,Sonnet 4.5,Surprise,3
-GLM 5.3,CQT8,Sonnet 4.5,Striking,3
-GLM 5.3,CQT8,Sonnet 4.5,Afterglow,3
-GLM 5.3,CQT8,Sonnet 4.5,Enjoyment,3
-GLM 5.3,CQT8,Sonnet 4.5,Brief (PASS/FAIL),PASS
-GLM 5.3,CQT8,Sonnet 4.5,Rank given (all 31),26
-GLM 5.3,AFUH,Sonnet 5.5,Attention,5
-GLM 5.3,AFUH,Sonnet 5.5,World,5
-GLM 5.3,AFUH,Sonnet 5.5,Picture,5
-GLM 5.3,AFUH,Sonnet 5.5,Feeling,5
-GLM 5.3,AFUH,Sonnet 5.5,Drive,5
-GLM 5.3,AFUH,Sonnet 5.5,Suspense,5
-GLM 5.3,AFUH,Sonnet 5.5,Progress,5
-GLM 5.3,AFUH,Sonnet 5.5,Curiosity,5
-GLM 5.3,AFUH,Sonnet 5.5,Surprise,6
-GLM 5.3,AFUH,Sonnet 5.5,Striking,6
-GLM 5.3,AFUH,Sonnet 5.5,Afterglow,5
-GLM 5.3,AFUH,Sonnet 5.5,Enjoyment,6
-GLM 5.3,AFUH,Sonnet 5.5,Brief (PASS/FAIL),PASS
-GLM 5.3,AFUH,Sonnet 5.5,Rank given (all 31),6
+Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Enjoyment,6
+Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Brief (PASS/FAIL),FAIL
+Meta Muse Spark 1.3,AFUH,Sonnet 5.5,Rank given (all stories),9
+Grok 4.7,CSOR,6.2 Sol,Attention,7
+Grok 4.7,CSOR,6.2 Sol,World,7
+Grok 4.7,CSOR,6.2 Sol,Picture,7
+Grok 4.7,CSOR,6.2 Sol,Feeling,6
+Grok 4.7,CSOR,6.2 Sol,Drive,6
+Grok 4.7,CSOR,6.2 Sol,Suspense,5
+Grok 4.7,CSOR,6.2 Sol,Progress,6
+Grok 4.7,CSOR,6.2 Sol,Curiosity,6
+Grok 4.7,CSOR,6.2 Sol,Surprise,5
+Grok 4.7,CSOR,6.2 Sol,Striking,7
+Grok 4.7,CSOR,6.2 Sol,Afterglow,7
+Grok 4.7,CSOR,6.2 Sol,Enjoyment,7
+Grok 4.7,CSOR,6.2 Sol,Brief (PASS/FAIL),PASS
+Grok 4.7,CSOR,6.2 Sol,Rank given (all stories),3
+Grok 4.7,QGGU,Astra 6.2,Attention,7
+Grok 4.7,QGGU,Astra 6.2,World,7
+Grok 4.7,QGGU,Astra 6.2,Picture,7
+Grok 4.7,QGGU,Astra 6.2,Feeling,6
+Grok 4.7,QGGU,Astra 6.2,Drive,6
+Grok 4.7,QGGU,Astra 6.2,Suspense,5
+Grok 4.7,QGGU,Astra 6.2,Progress,6
+Grok 4.7,QGGU,Astra 6.2,Curiosity,6
+Grok 4.7,QGGU,Astra 6.2,Surprise,5
+Grok 4.7,QGGU,Astra 6.2,Striking,7
+Grok 4.7,QGGU,Astra 6.2,Afterglow,6
+Grok 4.7,QGGU,Astra 6.2,Enjoyment,7
+Grok 4.7,QGGU,Astra 6.2,Brief (PASS/FAIL),PASS
+Grok 4.7,QGGU,Astra 6.2,Rank given (all stories),2
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Attention,6
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,World,6
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Picture,5
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Feeling,6
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Drive,7
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Suspense,5
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Progress,5
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Curiosity,5
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Surprise,5
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Striking,5
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Afterglow,6
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Enjoyment,6
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Brief (PASS/FAIL),PASS
+Grok 4.7,SL1O,DeepSeek 4.1 Flash,Rank given (all stories),11
+Grok 4.7,CSCE,Fable 5.1,Attention,6
+Grok 4.7,CSCE,Fable 5.1,World,6
+Grok 4.7,CSCE,Fable 5.1,Picture,6
+Grok 4.7,CSCE,Fable 5.1,Feeling,6
+Grok 4.7,CSCE,Fable 5.1,Drive,6
+Grok 4.7,CSCE,Fable 5.1,Suspense,5
+Grok 4.7,CSCE,Fable 5.1,Progress,6
+Grok 4.7,CSCE,Fable 5.1,Curiosity,5
+Grok 4.7,CSCE,Fable 5.1,Surprise,6
+Grok 4.7,CSCE,Fable 5.1,Striking,6
+Grok 4.7,CSCE,Fable 5.1,Afterglow,6
+Grok 4.7,CSCE,Fable 5.1,Enjoyment,6
+Grok 4.7,CSCE,Fable 5.1,Brief (PASS/FAIL),FAIL
+Grok 4.7,CSCE,Fable 5.1,Rank given (all stories),14
+Grok 4.7,7GRG,Fable 5.2,Attention,6
+Grok 4.7,7GRG,Fable 5.2,World,6
+Grok 4.7,7GRG,Fable 5.2,Picture,6
+Grok 4.7,7GRG,Fable 5.2,Feeling,6
+Grok 4.7,7GRG,Fable 5.2,Drive,6
+Grok 4.7,7GRG,Fable 5.2,Suspense,6
+Grok 4.7,7GRG,Fable 5.2,Progress,6
+Grok 4.7,7GRG,Fable 5.2,Curiosity,6
+Grok 4.7,7GRG,Fable 5.2,Surprise,6
+Grok 4.7,7GRG,Fable 5.2,Striking,6
+Grok 4.7,7GRG,Fable 5.2,Afterglow,7
+Grok 4.7,7GRG,Fable 5.2,Enjoyment,7
+Grok 4.7,7GRG,Fable 5.2,Brief (PASS/FAIL),PASS
+Grok 4.7,7GRG,Fable 5.2,Rank given (all stories),5
+Grok 4.7,V2QP,GLM 5.3,Attention,6
+Grok 4.7,V2QP,GLM 5.3,World,6
+Grok 4.7,V2QP,GLM 5.3,Picture,6
+Grok 4.7,V2QP,GLM 5.3,Feeling,7
+Grok 4.7,V2QP,GLM 5.3,Drive,7
+Grok 4.7,V2QP,GLM 5.3,Suspense,6
+Grok 4.7,V2QP,GLM 5.3,Progress,6
+Grok 4.7,V2QP,GLM 5.3,Curiosity,6
+Grok 4.7,V2QP,GLM 5.3,Surprise,6
+Grok 4.7,V2QP,GLM 5.3,Striking,6
+Grok 4.7,V2QP,GLM 5.3,Afterglow,6
+Grok 4.7,V2QP,GLM 5.3,Enjoyment,7
+Grok 4.7,V2QP,GLM 5.3,Brief (PASS/FAIL),PASS
+Grok 4.7,V2QP,GLM 5.3,Rank given (all stories),6
+Grok 4.7,PRFK,GPT 5.5,Attention,5
+Grok 4.7,PRFK,GPT 5.5,World,5
+Grok 4.7,PRFK,GPT 5.5,Picture,5
+Grok 4.7,PRFK,GPT 5.5,Feeling,5
+Grok 4.7,PRFK,GPT 5.5,Drive,7
+Grok 4.7,PRFK,GPT 5.5,Suspense,6
+Grok 4.7,PRFK,GPT 5.5,Progress,6
+Grok 4.7,PRFK,GPT 5.5,Curiosity,5
+Grok 4.7,PRFK,GPT 5.5,Surprise,5
+Grok 4.7,PRFK,GPT 5.5,Striking,4
+Grok 4.7,PRFK,GPT 5.5,Afterglow,5
+Grok 4.7,PRFK,GPT 5.5,Enjoyment,5
+Grok 4.7,PRFK,GPT 5.5,Brief (PASS/FAIL),PASS
+Grok 4.7,PRFK,GPT 5.5,Rank given (all stories),15
+Grok 4.7,R06I,GPT 5.6 Sol,Attention,5
+Grok 4.7,R06I,GPT 5.6 Sol,World,5
+Grok 4.7,R06I,GPT 5.6 Sol,Picture,5
+Grok 4.7,R06I,GPT 5.6 Sol,Feeling,5
+Grok 4.7,R06I,GPT 5.6 Sol,Drive,5
+Grok 4.7,R06I,GPT 5.6 Sol,Suspense,4
+Grok 4.7,R06I,GPT 5.6 Sol,Progress,5
+Grok 4.7,R06I,GPT 5.6 Sol,Curiosity,4
+Grok 4.7,R06I,GPT 5.6 Sol,Surprise,4
+Grok 4.7,R06I,GPT 5.6 Sol,Striking,5
+Grok 4.7,R06I,GPT 5.6 Sol,Afterglow,4
+Grok 4.7,R06I,GPT 5.6 Sol,Enjoyment,5
+Grok 4.7,R06I,GPT 5.6 Sol,Brief (PASS/FAIL),PASS
+Grok 4.7,R06I,GPT 5.6 Sol,Rank given (all stories),19
+Grok 4.7,R4C7,GPT 6 Sol,Attention,4
+Grok 4.7,R4C7,GPT 6 Sol,World,5
+Grok 4.7,R4C7,GPT 6 Sol,Picture,5
+Grok 4.7,R4C7,GPT 6 Sol,Feeling,4
+Grok 4.7,R4C7,GPT 6 Sol,Drive,4
+Grok 4.7,R4C7,GPT 6 Sol,Suspense,3
+Grok 4.7,R4C7,GPT 6 Sol,Progress,4
+Grok 4.7,R4C7,GPT 6 Sol,Curiosity,3
+Grok 4.7,R4C7,GPT 6 Sol,Surprise,2
+Grok 4.7,R4C7,GPT 6 Sol,Striking,4
+Grok 4.7,R4C7,GPT 6 Sol,Afterglow,3
+Grok 4.7,R4C7,GPT 6 Sol,Enjoyment,4
+Grok 4.7,R4C7,GPT 6 Sol,Brief (PASS/FAIL),PASS
+Grok 4.7,R4C7,GPT 6 Sol,Rank given (all stories),23
+Grok 4.7,5864,GPT 6.1 Sol,Attention,5
+Grok 4.7,5864,GPT 6.1 Sol,World,5
+Grok 4.7,5864,GPT 6.1 Sol,Picture,5
+Grok 4.7,5864,GPT 6.1 Sol,Feeling,5
+Grok 4.7,5864,GPT 6.1 Sol,Drive,5
+Grok 4.7,5864,GPT 6.1 Sol,Suspense,4
+Grok 4.7,5864,GPT 6.1 Sol,Progress,5
+Grok 4.7,5864,GPT 6.1 Sol,Curiosity,4
+Grok 4.7,5864,GPT 6.1 Sol,Surprise,4
+Grok 4.7,5864,GPT 6.1 Sol,Striking,5
+Grok 4.7,5864,GPT 6.1 Sol,Afterglow,5
+Grok 4.7,5864,GPT 6.1 Sol,Enjoyment,5
+Grok 4.7,5864,GPT 6.1 Sol,Brief (PASS/FAIL),PASS
+Grok 4.7,5864,GPT 6.1 Sol,Rank given (all stories),17
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Attention,2
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),World,2
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Picture,2
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Feeling,2
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Drive,2
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Suspense,2
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Progress,2
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Curiosity,1
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Surprise,1
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Striking,1
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Afterglow,1
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Enjoyment,2
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Brief (PASS/FAIL),FAIL
+Grok 4.7,G4O1,GPT-4o (2024-11-20 build),Rank given (all stories),30
+Grok 4.7,3C0G,GPT-6 Astra,Attention,5
+Grok 4.7,3C0G,GPT-6 Astra,World,6
+Grok 4.7,3C0G,GPT-6 Astra,Picture,6
+Grok 4.7,3C0G,GPT-6 Astra,Feeling,5
+Grok 4.7,3C0G,GPT-6 Astra,Drive,5
+Grok 4.7,3C0G,GPT-6 Astra,Suspense,4
+Grok 4.7,3C0G,GPT-6 Astra,Progress,5
+Grok 4.7,3C0G,GPT-6 Astra,Curiosity,4
+Grok 4.7,3C0G,GPT-6 Astra,Surprise,3
+Grok 4.7,3C0G,GPT-6 Astra,Striking,6
+Grok 4.7,3C0G,GPT-6 Astra,Afterglow,5
+Grok 4.7,3C0G,GPT-6 Astra,Enjoyment,5
+Grok 4.7,3C0G,GPT-6 Astra,Brief (PASS/FAIL),PASS
+Grok 4.7,3C0G,GPT-6 Astra,Rank given (all stories),16
+Grok 4.7,C4P6,Gemini Argon,Attention,6
+Grok 4.7,C4P6,Gemini Argon,World,7
+Grok 4.7,C4P6,Gemini Argon,Picture,7
+Grok 4.7,C4P6,Gemini Argon,Feeling,6
+Grok 4.7,C4P6,Gemini Argon,Drive,6
+Grok 4.7,C4P6,Gemini Argon,Suspense,6
+Grok 4.7,C4P6,Gemini Argon,Progress,6
+Grok 4.7,C4P6,Gemini Argon,Curiosity,7
+Grok 4.7,C4P6,Gemini Argon,Surprise,6
+Grok 4.7,C4P6,Gemini Argon,Striking,6
+Grok 4.7,C4P6,Gemini Argon,Afterglow,6
+Grok 4.7,C4P6,Gemini Argon,Enjoyment,6
+Grok 4.7,C4P6,Gemini Argon,Brief (PASS/FAIL),PASS
+Grok 4.7,C4P6,Gemini Argon,Rank given (all stories),7
+Grok 4.7,3CKN,Gemini Neon,Attention,6
+Grok 4.7,3CKN,Gemini Neon,World,6
+Grok 4.7,3CKN,Gemini Neon,Picture,6
+Grok 4.7,3CKN,Gemini Neon,Feeling,5
+Grok 4.7,3CKN,Gemini Neon,Drive,6
+Grok 4.7,3CKN,Gemini Neon,Suspense,5
+Grok 4.7,3CKN,Gemini Neon,Progress,6
+Grok 4.7,3CKN,Gemini Neon,Curiosity,5
+Grok 4.7,3CKN,Gemini Neon,Surprise,5
+Grok 4.7,3CKN,Gemini Neon,Striking,5
+Grok 4.7,3CKN,Gemini Neon,Afterglow,6
+Grok 4.7,3CKN,Gemini Neon,Enjoyment,6
+Grok 4.7,3CKN,Gemini Neon,Brief (PASS/FAIL),PASS
+Grok 4.7,3CKN,Gemini Neon,Rank given (all stories),13
+Grok 4.7,GR42,Grok 4.2,Attention,5
+Grok 4.7,GR42,Grok 4.2,World,4
+Grok 4.7,GR42,Grok 4.2,Picture,5
+Grok 4.7,GR42,Grok 4.2,Feeling,4
+Grok 4.7,GR42,Grok 4.2,Drive,5
+Grok 4.7,GR42,Grok 4.2,Suspense,6
+Grok 4.7,GR42,Grok 4.2,Progress,5
+Grok 4.7,GR42,Grok 4.2,Curiosity,5
+Grok 4.7,GR42,Grok 4.2,Surprise,5
+Grok 4.7,GR42,Grok 4.2,Striking,3
+Grok 4.7,GR42,Grok 4.2,Afterglow,4
+Grok 4.7,GR42,Grok 4.2,Enjoyment,4
+Grok 4.7,GR42,Grok 4.2,Brief (PASS/FAIL),FAIL
+Grok 4.7,GR42,Grok 4.2,Rank given (all stories),21
+Grok 4.7,RJYZ,Hemingway1 AI,Attention,3
+Grok 4.7,RJYZ,Hemingway1 AI,World,3
+Grok 4.7,RJYZ,Hemingway1 AI,Picture,4
+Grok 4.7,RJYZ,Hemingway1 AI,Feeling,2
+Grok 4.7,RJYZ,Hemingway1 AI,Drive,3
+Grok 4.7,RJYZ,Hemingway1 AI,Suspense,2
+Grok 4.7,RJYZ,Hemingway1 AI,Progress,2
+Grok 4.7,RJYZ,Hemingway1 AI,Curiosity,2
+Grok 4.7,RJYZ,Hemingway1 AI,Surprise,2
+Grok 4.7,RJYZ,Hemingway1 AI,Striking,3
+Grok 4.7,RJYZ,Hemingway1 AI,Afterglow,2
+Grok 4.7,RJYZ,Hemingway1 AI,Enjoyment,2
+Grok 4.7,RJYZ,Hemingway1 AI,Brief (PASS/FAIL),FAIL
+Grok 4.7,RJYZ,Hemingway1 AI,Rank given (all stories),26
+Grok 4.7,3HGA,Hemmingway 1.5,Attention,1
+Grok 4.7,3HGA,Hemmingway 1.5,World,1
+Grok 4.7,3HGA,Hemmingway 1.5,Picture,1
+Grok 4.7,3HGA,Hemmingway 1.5,Feeling,1
+Grok 4.7,3HGA,Hemmingway 1.5,Drive,2
+Grok 4.7,3HGA,Hemmingway 1.5,Suspense,1
+Grok 4.7,3HGA,Hemmingway 1.5,Progress,2
+Grok 4.7,3HGA,Hemmingway 1.5,Curiosity,1
+Grok 4.7,3HGA,Hemmingway 1.5,Surprise,1
+Grok 4.7,3HGA,Hemmingway 1.5,Striking,1
+Grok 4.7,3HGA,Hemmingway 1.5,Afterglow,1
+Grok 4.7,3HGA,Hemmingway 1.5,Enjoyment,1
+Grok 4.7,3HGA,Hemmingway 1.5,Brief (PASS/FAIL),FAIL
+Grok 4.7,3HGA,Hemmingway 1.5,Rank given (all stories),32
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Attention,6
+Grok 4.7,KYQJ,Kimi K3.1 Pro,World,6
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Picture,6
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Feeling,6
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Drive,7
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Suspense,6
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Progress,6
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Curiosity,6
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Surprise,6
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Striking,5
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Afterglow,6
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Enjoyment,6
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Brief (PASS/FAIL),PASS
+Grok 4.7,KYQJ,Kimi K3.1 Pro,Rank given (all stories),9
+Grok 4.7,KFEB,Luna 6,Attention,4
+Grok 4.7,KFEB,Luna 6,World,5
+Grok 4.7,KFEB,Luna 6,Picture,5
+Grok 4.7,KFEB,Luna 6,Feeling,5
+Grok 4.7,KFEB,Luna 6,Drive,5
+Grok 4.7,KFEB,Luna 6,Suspense,5
+Grok 4.7,KFEB,Luna 6,Progress,4
+Grok 4.7,KFEB,Luna 6,Curiosity,5
+Grok 4.7,KFEB,Luna 6,Surprise,5
+Grok 4.7,KFEB,Luna 6,Striking,4
+Grok 4.7,KFEB,Luna 6,Afterglow,4
+Grok 4.7,KFEB,Luna 6,Enjoyment,4
+Grok 4.7,KFEB,Luna 6,Brief (PASS/FAIL),PASS
+Grok 4.7,KFEB,Luna 6,Rank given (all stories),20
+Grok 4.7,IUF5,Meta Ember,Attention,3
+Grok 4.7,IUF5,Meta Ember,World,3
+Grok 4.7,IUF5,Meta Ember,Picture,3
+Grok 4.7,IUF5,Meta Ember,Feeling,2
+Grok 4.7,IUF5,Meta Ember,Drive,3
+Grok 4.7,IUF5,Meta Ember,Suspense,2
+Grok 4.7,IUF5,Meta Ember,Progress,3
+Grok 4.7,IUF5,Meta Ember,Curiosity,2
+Grok 4.7,IUF5,Meta Ember,Surprise,1
+Grok 4.7,IUF5,Meta Ember,Striking,2
+Grok 4.7,IUF5,Meta Ember,Afterglow,2
+Grok 4.7,IUF5,Meta Ember,Enjoyment,2
+Grok 4.7,IUF5,Meta Ember,Brief (PASS/FAIL),FAIL
+Grok 4.7,IUF5,Meta Ember,Rank given (all stories),27
+Grok 4.7,TE8T,Meta Wonder,Attention,6
+Grok 4.7,TE8T,Meta Wonder,World,6
+Grok 4.7,TE8T,Meta Wonder,Picture,6
+Grok 4.7,TE8T,Meta Wonder,Feeling,6
+Grok 4.7,TE8T,Meta Wonder,Drive,6
+Grok 4.7,TE8T,Meta Wonder,Suspense,5
+Grok 4.7,TE8T,Meta Wonder,Progress,6
+Grok 4.7,TE8T,Meta Wonder,Curiosity,5
+Grok 4.7,TE8T,Meta Wonder,Surprise,5
+Grok 4.7,TE8T,Meta Wonder,Striking,5
+Grok 4.7,TE8T,Meta Wonder,Afterglow,6
+Grok 4.7,TE8T,Meta Wonder,Enjoyment,6
+Grok 4.7,TE8T,Meta Wonder,Brief (PASS/FAIL),PASS
+Grok 4.7,TE8T,Meta Wonder,Rank given (all stories),10
+Grok 4.7,C5JB,Mistral Large 4,Attention,2
+Grok 4.7,C5JB,Mistral Large 4,World,2
+Grok 4.7,C5JB,Mistral Large 4,Picture,2
+Grok 4.7,C5JB,Mistral Large 4,Feeling,2
+Grok 4.7,C5JB,Mistral Large 4,Drive,3
+Grok 4.7,C5JB,Mistral Large 4,Suspense,2
+Grok 4.7,C5JB,Mistral Large 4,Progress,3
+Grok 4.7,C5JB,Mistral Large 4,Curiosity,2
+Grok 4.7,C5JB,Mistral Large 4,Surprise,2
+Grok 4.7,C5JB,Mistral Large 4,Striking,2
+Grok 4.7,C5JB,Mistral Large 4,Afterglow,2
+Grok 4.7,C5JB,Mistral Large 4,Enjoyment,2
+Grok 4.7,C5JB,Mistral Large 4,Brief (PASS/FAIL),PASS
+Grok 4.7,C5JB,Mistral Large 4,Rank given (all stories),28
+Grok 4.7,D278,Mistral Small 4,Attention,2
+Grok 4.7,D278,Mistral Small 4,World,2
+Grok 4.7,D278,Mistral Small 4,Picture,3
+Grok 4.7,D278,Mistral Small 4,Feeling,2
+Grok 4.7,D278,Mistral Small 4,Drive,3
+Grok 4.7,D278,Mistral Small 4,Suspense,2
+Grok 4.7,D278,Mistral Small 4,Progress,2
+Grok 4.7,D278,Mistral Small 4,Curiosity,2
+Grok 4.7,D278,Mistral Small 4,Surprise,2
+Grok 4.7,D278,Mistral Small 4,Striking,2
+Grok 4.7,D278,Mistral Small 4,Afterglow,1
+Grok 4.7,D278,Mistral Small 4,Enjoyment,2
+Grok 4.7,D278,Mistral Small 4,Brief (PASS/FAIL),FAIL
+Grok 4.7,D278,Mistral Small 4,Rank given (all stories),29
+Grok 4.7,JKSZ,Opus 4.6 Max,Attention,4
+Grok 4.7,JKSZ,Opus 4.6 Max,World,5
+Grok 4.7,JKSZ,Opus 4.6 Max,Picture,5
+Grok 4.7,JKSZ,Opus 4.6 Max,Feeling,4
+Grok 4.7,JKSZ,Opus 4.6 Max,Drive,5
+Grok 4.7,JKSZ,Opus 4.6 Max,Suspense,4
+Grok 4.7,JKSZ,Opus 4.6 Max,Progress,5
+Grok 4.7,JKSZ,Opus 4.6 Max,Curiosity,4
+Grok 4.7,JKSZ,Opus 4.6 Max,Surprise,3
+Grok 4.7,JKSZ,Opus 4.6 Max,Striking,4
+Grok 4.7,JKSZ,Opus 4.6 Max,Afterglow,4
+Grok 4.7,JKSZ,Opus 4.6 Max,Enjoyment,4
+Grok 4.7,JKSZ,Opus 4.6 Max,Brief (PASS/FAIL),PASS
+Grok 4.7,JKSZ,Opus 4.6 Max,Rank given (all stories),22
+Grok 4.7,LD9O,Opus 5,Attention,5
+Grok 4.7,LD9O,Opus 5,World,6
+Grok 4.7,LD9O,Opus 5,Picture,5
+Grok 4.7,LD9O,Opus 5,Feeling,5
+Grok 4.7,LD9O,Opus 5,Drive,5
+Grok 4.7,LD9O,Opus 5,Suspense,4
+Grok 4.7,LD9O,Opus 5,Progress,5
+Grok 4.7,LD9O,Opus 5,Curiosity,5
+Grok 4.7,LD9O,Opus 5,Surprise,4
+Grok 4.7,LD9O,Opus 5,Striking,6
+Grok 4.7,LD9O,Opus 5,Afterglow,5
+Grok 4.7,LD9O,Opus 5,Enjoyment,5
+Grok 4.7,LD9O,Opus 5,Brief (PASS/FAIL),FAIL
+Grok 4.7,LD9O,Opus 5,Rank given (all stories),18
+Grok 4.7,3PS6,Opus 5.5,Attention,7
+Grok 4.7,3PS6,Opus 5.5,World,6
+Grok 4.7,3PS6,Opus 5.5,Picture,6
+Grok 4.7,3PS6,Opus 5.5,Feeling,6
+Grok 4.7,3PS6,Opus 5.5,Drive,7
+Grok 4.7,3PS6,Opus 5.5,Suspense,6
+Grok 4.7,3PS6,Opus 5.5,Progress,6
+Grok 4.7,3PS6,Opus 5.5,Curiosity,6
+Grok 4.7,3PS6,Opus 5.5,Surprise,6
+Grok 4.7,3PS6,Opus 5.5,Striking,6
+Grok 4.7,3PS6,Opus 5.5,Afterglow,7
+Grok 4.7,3PS6,Opus 5.5,Enjoyment,7
+Grok 4.7,3PS6,Opus 5.5,Brief (PASS/FAIL),PASS
+Grok 4.7,3PS6,Opus 5.5,Rank given (all stories),4
+Grok 4.7,ERZS,Qwen 3.8 27B,Attention,3
+Grok 4.7,ERZS,Qwen 3.8 27B,World,3
+Grok 4.7,ERZS,Qwen 3.8 27B,Picture,3
+Grok 4.7,ERZS,Qwen 3.8 27B,Feeling,2
+Grok 4.7,ERZS,Qwen 3.8 27B,Drive,2
+Grok 4.7,ERZS,Qwen 3.8 27B,Suspense,2
+Grok 4.7,ERZS,Qwen 3.8 27B,Progress,2
+Grok 4.7,ERZS,Qwen 3.8 27B,Curiosity,2
+Grok 4.7,ERZS,Qwen 3.8 27B,Surprise,1
+Grok 4.7,ERZS,Qwen 3.8 27B,Striking,2
+Grok 4.7,ERZS,Qwen 3.8 27B,Afterglow,2
+Grok 4.7,ERZS,Qwen 3.8 27B,Enjoyment,2
+Grok 4.7,ERZS,Qwen 3.8 27B,Brief (PASS/FAIL),FAIL
+Grok 4.7,ERZS,Qwen 3.8 27B,Rank given (all stories),25
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Attention,2
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),World,3
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Picture,3
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Feeling,2
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Drive,2
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Suspense,2
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Progress,2
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Curiosity,1
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Surprise,1
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Striking,2
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Afterglow,1
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Enjoyment,2
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Brief (PASS/FAIL),FAIL
+Grok 4.7,OC3L,Qwen 3.8 27B Trained (fiction craft skill),Rank given (all stories),31
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Attention,6
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),World,6
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Picture,6
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Feeling,6
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Drive,6
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Suspense,5
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Progress,5
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Curiosity,5
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Surprise,5
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Striking,6
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Afterglow,4
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Enjoyment,6
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Brief (PASS/FAIL),FAIL
+Grok 4.7,S0YJ,Qwen 4 35B (high reasoning),Rank given (all stories),12
+Grok 4.7,D4DR,Qwen 4 Max,Attention,7
+Grok 4.7,D4DR,Qwen 4 Max,World,7
+Grok 4.7,D4DR,Qwen 4 Max,Picture,7
+Grok 4.7,D4DR,Qwen 4 Max,Feeling,7
+Grok 4.7,D4DR,Qwen 4 Max,Drive,7
+Grok 4.7,D4DR,Qwen 4 Max,Suspense,7
+Grok 4.7,D4DR,Qwen 4 Max,Progress,7
+Grok 4.7,D4DR,Qwen 4 Max,Curiosity,6
+Grok 4.7,D4DR,Qwen 4 Max,Surprise,6
+Grok 4.7,D4DR,Qwen 4 Max,Striking,6
+Grok 4.7,D4DR,Qwen 4 Max,Afterglow,7
+Grok 4.7,D4DR,Qwen 4 Max,Enjoyment,7
+Grok 4.7,D4DR,Qwen 4 Max,Brief (PASS/FAIL),PASS
+Grok 4.7,D4DR,Qwen 4 Max,Rank given (all stories),1
+Grok 4.7,CQT8,Sonnet 4.5,Attention,4
+Grok 4.7,CQT8,Sonnet 4.5,World,4
+Grok 4.7,CQT8,Sonnet 4.5,Picture,4
+Grok 4.7,CQT8,Sonnet 4.5,Feeling,3
+Grok 4.7,CQT8,Sonnet 4.5,Drive,5
+Grok 4.7,CQT8,Sonnet 4.5,Suspense,3
+Grok 4.7,CQT8,Sonnet 4.5,Progress,4
+Grok 4.7,CQT8,Sonnet 4.5,Curiosity,2
+Grok 4.7,CQT8,Sonnet 4.5,Surprise,2
+Grok 4.7,CQT8,Sonnet 4.5,Striking,3
+Grok 4.7,CQT8,Sonnet 4.5,Afterglow,3
+Grok 4.7,CQT8,Sonnet 4.5,Enjoyment,3
+Grok 4.7,CQT8,Sonnet 4.5,Brief (PASS/FAIL),FAIL
+Grok 4.7,CQT8,Sonnet 4.5,Rank given (all stories),24
+Grok 4.7,AFUH,Sonnet 5.5,Attention,6
+Grok 4.7,AFUH,Sonnet 5.5,World,6
+Grok 4.7,AFUH,Sonnet 5.5,Picture,6
+Grok 4.7,AFUH,Sonnet 5.5,Feeling,6
+Grok 4.7,AFUH,Sonnet 5.5,Drive,6
+Grok 4.7,AFUH,Sonnet 5.5,Suspense,5
+Grok 4.7,AFUH,Sonnet 5.5,Progress,6
+Grok 4.7,AFUH,Sonnet 5.5,Curiosity,5
+Grok 4.7,AFUH,Sonnet 5.5,Surprise,5
+Grok 4.7,AFUH,Sonnet 5.5,Striking,6
+Grok 4.7,AFUH,Sonnet 5.5,Afterglow,6
+Grok 4.7,AFUH,Sonnet 5.5,Enjoyment,6
+Grok 4.7,AFUH,Sonnet 5.5,Brief (PASS/FAIL),PASS
+Grok 4.7,AFUH,Sonnet 5.5,Rank given (all stories),8
