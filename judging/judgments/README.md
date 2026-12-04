@@ -64,3 +64,11 @@ Not used as a judge.
 - Quotes: 78 quoted passages checked with quote marks, apostrophes and dashes ignored; all 78 match the story text.
 - Weak evidence: for KFEB, 5864, PRFK, AFUH and GR42 the Surprise line repeats the Absorbed quote. Those Surprise scores have less support in the notes.
 - Not in the leaderboard yet. The leaderboard uses the five first-run judges on the 31-story set, and S0YJ is excluded.
+
+## Meta Muse Spark 1.3, second run
+
+- `muse_spark_1_3_run2_raw.csv`, `muse_spark_1_3_run2_raw_notes.md` (as submitted, STORY-block format) and `muse_spark_1_3_run2_notes.md` (converted to the one-line format). All 32 codes present, ranks 1 to 32 unique, scores within 1 to 7, brief flags PASS or FAIL.
+- No own story in the set, so no rows are dropped. "Muse" does not appear in the key.
+- Quotes: 90 quoted passages checked with quote marks, apostrophes and dashes ignored; all 90 match the story text.
+- Stability: run 1 and run 2 agree at Spearman 0.82 over the 31 shared stories (S0YJ excluded from the first run).
+- The leaderboard still uses the first run (`muse_spark_1_3_raw.csv`).
