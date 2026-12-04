@@ -55,3 +55,12 @@ Not used as a judge.
 - `gemini_hydrogen_run2_raw.csv`, `gemini_hydrogen_run2_notes.md`: the second run on the 32-story set, including S0YJ. The leaderboard still uses the first run (`gemini_hydrogen_raw.csv`).
 - No own story in the set, so no rows are dropped.
 - Quotes: 72 quoted passages checked, all 72 match the story text, with quote marks and apostrophes ignored.
+
+## GPT 6.2 Sol
+
+- `gpt_6_2_sol_raw.csv`, `gpt_6_2_sol_raw_notes.md` (as submitted, STORY-block format) and `gpt_6_2_sol_notes.md` (converted to the one-line format). All 32 codes present, ranks 1 to 32 unique, scores within 1 to 7, brief flags PASS or FAIL.
+- Ranked all 32 stories, including S0YJ. `judge_prompt.txt` still says 31 stories, so check which prompt this judge received before counting it as a protocol run.
+- Its own story is most likely CSOR: the key names it "6.2 Sol" and this judge is "GPT 6.2 Sol". CSOR is ranked 2nd here. Drop it before counting if the names are the same model. Not yet confirmed.
+- Quotes: 78 quoted passages checked with quote marks, apostrophes and dashes ignored; all 78 match the story text.
+- Weak evidence: for KFEB, 5864, PRFK, AFUH and GR42 the Surprise line repeats the Absorbed quote. Those Surprise scores have less support in the notes.
+- Not in the leaderboard yet. The leaderboard uses the five first-run judges on the 31-story set, and S0YJ is excluded.
