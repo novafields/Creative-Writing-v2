@@ -14,6 +14,13 @@ JUDGES = {"Qwen 4 Max": "qwen_4_max", "Opus 5.5": "opus_5_5", "Meta Muse Spark 1
 SCORES = ["Attention", "World", "Picture", "Feeling", "Drive", "Suspense", "Progress",
           "Curiosity", "Surprise", "Striking", "Afterglow", "Enjoyment"]
 
+# Stories that no judge has scored yet (for example, one added after the others were judged) are left out.
+judged_codes = None
+for judge, slug in JUDGES.items():
+    codes = {r["Story"].strip() for r in csv.DictReader((ROOT / f"judging/judgments/{slug}_raw.csv").open(encoding="utf-8"), skipinitialspace=True)}
+    judged_codes = codes if judged_codes is None else judged_codes & codes
+KEY = {c: n for c, n in KEY.items() if c in judged_codes}
+
 data, own, data_all = {}, {}, {}
 for judge, slug in JUDGES.items():
     rows = list(csv.DictReader((ROOT / f"judging/judgments/{slug}_raw.csv").open(encoding="utf-8"), skipinitialspace=True))

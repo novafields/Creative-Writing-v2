@@ -31,3 +31,4 @@ V2QP  GLM 5.3
 OC3L  Qwen 3.8 27B Trained (fiction craft skill)
 GR42  Grok 4.2
 G4O1  GPT-4o (2024-11-20 build)
+S0YJ  Qwen 4 35B (high reasoning)
