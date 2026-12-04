@@ -42,7 +42,7 @@ Each judge's ranking and notes for the research-based prompt, as submitted.
 
 ## Grok 4.7
 
-Not used as a judge.
+Not in the leaderboard. A review was pasted later and saved as described in the Grok 4.7 section at the end of this file.
 
 ## GLM 5.3, second run
 
@@ -72,3 +72,14 @@ Not used as a judge.
 - Quotes: 90 quoted passages checked with quote marks, apostrophes and dashes ignored; all 90 match the story text.
 - Stability: run 1 and run 2 agree at Spearman 0.82 over the 31 shared stories (S0YJ excluded from the first run).
 - The leaderboard still uses the first run (`muse_spark_1_3_raw.csv`).
+
+## Grok 4.7, 32-story set
+
+- `grok_4_7_raw.csv`, `grok_4_7_raw_notes.md` (as submitted, STORY-block format) and `grok_4_7_notes.md` (converted to the one-line format). All 32 codes present, ranks 1 to 32 unique, scores within 1 to 7, brief flags PASS or FAIL.
+- The judge's preamble said it read "all 31 stories", but the ranking has 32 codes including S0YJ. Check which prompt it received.
+- Own story: the key lists GR42 as "Grok 4.2", not 4.7. No rows are dropped unless the two count as the same model. Not yet decided.
+- Quotes: 71 quoted passages checked with quote marks, apostrophes and dashes ignored; 69 match. Two do not:
+  - IUF5: "He thought about Maya, nineteen". The story says "Dale thought about Maya, nineteen".
+  - RJYZ: "Walk east from here. You will find it." The story has "he said" between the two sentences, which the judge left out.
+- Surprise repeats Absorbed for KFEB and GR42. Those Surprise scores have less support in the notes.
+- Not in the leaderboard.
