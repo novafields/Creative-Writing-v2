@@ -73,7 +73,8 @@ table = "\n".join(lines)
 (ROOT / "judging/leaderboard.md").write_text(
     "# Leaderboard (preliminary)\n\n"
     "Six judges, one run each on the 37-story set, using the research-based prompt. Gemini Neon replaces Gemini Hydrogen, which has been retired from the app. "
-    "Earlier 32-story and 31-story runs are archived and not counted. Each judge's own story is left out.\n\n"
+    "Earlier 32-story and 31-story runs are archived and not counted. A judge's own story is left out of its ranking: the exact model only, not other versions or the same family. "
+    "The stories were shuffled once and every judge read that same order, recorded in [reading_order.txt](reading_order.txt), rather than a different order each.\n\n"
     "Ranked by median counted rank. Each judge's own story is left out and its ranks are recounted. Ties on the median go to the "
     f"mean rank. Average agreement between judges (Pearson on ranks, pairwise): {agree:.2f}.\n\n"
     + table + "\n\n[Back to the judging README](README.md)\n", encoding="utf-8")

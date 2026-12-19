@@ -6,12 +6,12 @@ The first comparison, with seven judges, 29 stories and a 22-trait rubric, is in
 
 ## Status
 
-- **Previous results:** archived in [archive/judgments-31-story-set](archive/judgments-31-story-set/). They covered 31 stories and are not counted. The earlier prompt is kept in [archive/previous_judge_prompt.txt](archive/previous_judge_prompt.txt).
-- **Current rubric:** the [reader rubric](judging/rubric.md), a research-based set of twelve reader traits, with a fixed protocol. Six judges have ranked all 37 stories, one run each. Each judge's own story is left out of its ranking. Gemini Neon replaces Gemini Hydrogen, which has been retired from the app. The leaderboard is preliminary: one run per judge, not shuffled. See [judging/leaderboard.md](judging/leaderboard.md).
+- **Previous results:** archived in [archive/judgments-31-story-set](archive/judgments-31-story-set/) and [archive/judgments-32-story-set](archive/judgments-32-story-set/). They covered 31 and 32 stories and are not counted. The earlier prompt is kept in [archive/previous_judge_prompt.txt](archive/previous_judge_prompt.txt).
+- **Current rubric:** the [reader rubric](judging/rubric.md), a research-based set of twelve reader traits, with a fixed protocol. Six judges have ranked all 37 stories, one run each. Each judge's own story is left out of its ranking. Gemini Neon replaces Gemini Hydrogen, which has been retired from the app. The leaderboard is preliminary: one run per judge. The stories were shuffled once and every judge read that same order, which is recorded in [judging/reading_order.txt](judging/reading_order.txt). See [judging/leaderboard.md](judging/leaderboard.md).
 
 ## Preliminary leaderboard
 
-Six judges, one run each on the 37-story set, using the research-based prompt. Ranked by median rank, with each judge's own story left out. This is a first result: the stories were not shuffled per judge. Full details are in [judging/leaderboard.md](judging/leaderboard.md).
+Six judges, one run each on the 37-story set, using the research-based prompt. Ranked by median rank, with each judge's own story left out. This is a first result: the stories were shuffled once, but every judge read the same order rather than one order each. Full details are in [judging/leaderboard.md](judging/leaderboard.md).
 
 <!-- leaderboard:start -->
 | Rank | Model | Story | Median rank | Range | Judges | Brief PASS | Enjoyment avg (/7) |

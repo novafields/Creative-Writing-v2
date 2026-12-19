@@ -30,9 +30,9 @@ The 1-to-7 scale matches the format the absorption and transportation scales use
 
 ## How the run should be done
 
-1. **Random order per judge.** Each judge gets the stories in a different shuffled order, recorded with the results. In the current run all judges read the same order, and stories later in the file ranked somewhat worse (Spearman 0.28 among the first 28; not significant).
+1. **Random order per judge.** Each judge gets the stories in a different shuffled order, recorded with the results. In the 37-story run the stories were shuffled once and every judge read that same order, recorded in [reading_order.txt](reading_order.txt). Position in the pack and median rank are now essentially unrelated (Spearman +0.06), against 0.28 in the earlier 32-story run, which was not shuffled at all. A different order per judge is still the goal.
 2. **Two runs per judge**, in separate sessions with different orders, to measure how stable each judge is.
-3. **No self-judging.** A judge's score for its own story, or a story by the same model, is dropped.
+3. **No self-judging.** A judge's score for its own story is dropped: the exact model only, not other versions or the same family. So GLM 5.3 does not score GLM 5.3's story but does score GLM 5.4's, and Opus 5.5 does not score its own but does score Opus 5's.
 4. **Fix the plan before collecting results.** Commit this prompt and the analysis below before any judge runs, so the commit date shows the plan came first.
 
 ## What to report

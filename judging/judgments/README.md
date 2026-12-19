@@ -93,6 +93,17 @@ GLM 5.3 is the least aligned with the rest (0.75 to 0.84). Its largest gaps with
 Nothing on the judging side. `build_leaderboard.py` now runs over all six judges, drops each judge's own story,
 and rebuilds `judging/leaderboard.md`, `category-averages.md`, `leaderboard.csv`, `scores.csv` and the tables in the main `README.md`.
 
+## Bias checks
+
+Over the 37 stories, using each story's median counted rank:
+
+- **Position in the reading pack:** Spearman **+0.06**. Where a story sat in the pack is essentially
+  unrelated to how it ranked. The earlier, unshuffled 32-story run showed +0.28. The order every judge
+  read is in [../reading_order.txt](../reading_order.txt).
+- **Word count:** Spearman **-0.35**. Longer stories rank somewhat better. The brief asked for
+  1,700 to 2,300 words and eight stories exceed that ceiling, the longest at 3,670 words. The judge
+  prompt tells judges that length is not a quality, so this is worth watching rather than correcting for.
+
 ## Open items
 
 - **Judge substitution.** Gemini Neon replaces Gemini Hydrogen. The plan named Gemini Hydrogen before any
