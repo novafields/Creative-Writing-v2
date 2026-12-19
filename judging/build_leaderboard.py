@@ -9,8 +9,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 KEY = dict(re.findall(r"^([A-Z0-9]{4})  (.+)$", (ROOT / "source/story_key.txt").read_text(encoding="utf-8"), re.M))
-JUDGES = {"GLM 5.3": "glm_5_3", "Gemini Hydrogen": "gemini_hydrogen", "GPT 6.2 Sol": "gpt_6_2_sol",
-          "Meta Muse Spark 1.3": "muse_spark_1_3", "Grok 4.7": "grok_4_7"}
+JUDGES = {"GLM 5.3": "glm_5_3", "GPT 6.2 Sol": "gpt_6_2_sol", "Meta Muse Spark 1.3": "muse_spark_1_3",
+          "Grok 4.7": "grok_4_7", "Gemini Neon": "gemini_neon", "Opus 5.5": "opus_5_5"}
 # A judge's own story is the key entry with the judge's name, or with the name given here when the two differ.
 OWN_NAME = {"GPT 6.2 Sol": "6.2 Sol"}
 SCORES = ["Attention", "World", "Picture", "Feeling", "Drive", "Suspense", "Progress",
@@ -72,8 +72,8 @@ for s in stories:
 table = "\n".join(lines)
 (ROOT / "judging/leaderboard.md").write_text(
     "# Leaderboard (preliminary)\n\n"
-    "Five judges, one run each on the 32-story set, using the research-based prompt. The stories were not shuffled per judge. "
-    "Earlier 31-story runs are archived and not counted, so treat this as a first result.\n\n"
+    "Six judges, one run each on the 37-story set, using the research-based prompt. Gemini Neon replaces Gemini Hydrogen, which has been retired from the app. "
+    "Earlier 32-story and 31-story runs are archived and not counted. Each judge's own story is left out.\n\n"
     "Ranked by median counted rank. Each judge's own story is left out and its ranks are recounted. Ties on the median go to the "
     f"mean rank. Average agreement between judges (Pearson on ranks, pairwise): {agree:.2f}.\n\n"
     + table + "\n\n[Back to the judging README](README.md)\n", encoding="utf-8")
@@ -124,10 +124,12 @@ with (ROOT / "judging/scores.csv").open("w", encoding="utf-8", newline="") as f:
     w.writerow(["judge", "story_code", "model", "category", "score"])
     for judge in JUDGES:
         for c, r in sorted(data_all[judge].items(), key=lambda kv: KEY[kv[0]]):
+            if c in own[judge]:
+                continue  # a judge's own story is left out of every derived output, including this one
             for cat in SCORES:
                 w.writerow([judge, c, KEY[c], cat, r["scores"][cat]])
             w.writerow([judge, c, KEY[c], "Brief (PASS/FAIL)", r["brief"]])
             w.writerow([judge, c, KEY[c], "Rank given (all stories)", r["rank"]])
-print("own stories dropped:", {j: v for j, v in own.items() if v})
+print("own stories dropped:", {j: [KEY[c] + " (" + c + ")" for c in v] for j, v in own.items()})
 print("agreement:", round(agree, 2))
 print(table)

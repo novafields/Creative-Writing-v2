@@ -15,7 +15,7 @@ For each judge, named by its slug:
 
 ## Judges
 
-All five judges have run on the 37-story set. Gemini Neon is a substitute for Gemini Hydrogen; see below.
+All six judges have run on the 37-story set. Gemini Neon is a substitute for Gemini Hydrogen; see below.
 
 **GPT 6.2 Sol** (`gpt_6_2_sol_*`)
 
@@ -62,34 +62,42 @@ All five judges have run on the 37-story set. Gemini Neon is a substitute for Ge
 - **Why this judge:** Gemini Hydrogen has been retired from the app. The pre-registered plan named it, so
   this is a deviation from that plan. The 32-story Gemini Hydrogen run stays archived and is not counted.
 
+**Opus 5.5** (`opus_5_5_*`)
+
+- Own story: 3PS6, **dropped**. Ranked 7th in its raw ranking.
+- Quotes: 106 checked, all 106 match.
+- Brief: 25 PASS, 12 FAIL.
+- Notes were submitted in the bold-banner layout and are kept that way.
+
 ## Agreement
 
-Spearman between judges, over all 37 stories:
+Spearman between judges, over the stories both judges ranked, **with each judge's own story left out**.
+Each pair is re-ranked within the shared stories before the correlation is taken.
 
-| | Gemini Neon | GLM 5.3 | GPT 6.2 Sol | Muse Spark 1.3 | Grok 4.7 |
-|---|--:|--:|--:|--:|--:|
-| **Gemini Neon** | — | 0.80 | 0.88 | 0.93 | 0.92 |
-| **GLM 5.3** | 0.80 | — | 0.73 | 0.80 | 0.79 |
-| **GPT 6.2 Sol** | 0.88 | 0.73 | — | 0.80 | 0.80 |
-| **Muse Spark 1.3** | 0.93 | 0.80 | 0.80 | — | 0.91 |
-| **Grok 4.7** | 0.92 | 0.79 | 0.80 | 0.91 | — |
+| | GLM 5.3 | GPT 6.2 Sol | Muse Spark 1.3 | Grok 4.7 | Gemini Neon | Opus 5.5 |
+|---|--:|--:|--:|--:|--:|--:|
+| **GLM 5.3** | — | 0.75 | 0.81 | 0.80 | 0.81 | 0.84 |
+| **GPT 6.2 Sol** | 0.75 | — | 0.79 | 0.78 | 0.88 | 0.86 |
+| **Muse Spark 1.3** | 0.81 | 0.79 | — | 0.91 | 0.93 | 0.92 |
+| **Grok 4.7** | 0.80 | 0.78 | 0.91 | — | 0.93 | 0.92 |
+| **Gemini Neon** | 0.81 | 0.88 | 0.93 | 0.93 | — | 0.93 |
+| **Opus 5.5** | 0.84 | 0.86 | 0.92 | 0.92 | 0.93 | — |
 
 For comparison, the archived judges' run-to-run stability on the 32-story set was 0.81 to 0.91.
 
-GLM 5.3 is the least aligned with the rest. Its largest gaps with GPT 6.2 Sol are GPT-6 Astra (GLM 28th,
-Sol 6th), Qwen 4 35B (high reasoning) (GLM 7th, Sol 25th) and GPT 6.1 Sol (GLM 25th, Sol 7th).
+GLM 5.3 is the least aligned with the rest (0.75 to 0.84). Its largest gaps with GPT 6.2 Sol are GPT-6 Astra
+(GLM 28th, Sol 6th), Qwen 4 35B (high reasoning) (GLM 7th, Sol 25th) and GPT 6.1 Sol (GLM 25th, Sol 7th).
 
 ## Still needed
 
-**`build_leaderboard.py` has not been updated.** Its `JUDGES` list still names the archived judges, and the
-leaderboard has not been rebuilt. All five judges are now in, so the next step is to update that list, apply
-the three own-story drops, build the leaderboard and rewrite the main `README.md`.
+Nothing on the judging side. `build_leaderboard.py` now runs over all six judges, drops each judge's own story,
+and rebuilds `judging/leaderboard.md`, `category-averages.md`, `leaderboard.csv`, `scores.csv` and the tables in the main `README.md`.
 
 ## Open items
 
 - **Judge substitution.** Gemini Neon replaces Gemini Hydrogen. The plan named Gemini Hydrogen before any
   results were in, so this is a change of judge, not a re-run. It is recorded here so the leaderboard can say so.
-- **Own-story drops.** GPT 6.2 Sol: CSOR. GLM 5.3: V2QP. Gemini Neon: 3CKN. Grok 4.7: none.
+- **Own-story drops.** GPT 6.2 Sol: CSOR. GLM 5.3: V2QP. Gemini Neon: 3CKN. Opus 5.5: 3PS6. Grok 4.7: none. Each dropped score is removed from the derived outputs, including `scores.csv`. The raw submissions keep it, as submitted.
 - **Possible same-family preference.** GPT 6.2 Sol places the nine GPT/Sol/Astra-named stories an average of
   3.2 ranks higher than Muse Spark does. GLM 5.4 (59HU) is ranked 2nd by both GLM 5.3 and Muse Spark, 5th by
   GPT 6.2 Sol and 13th by Grok 4.7. Gemini Neon ranks the two Gemini-named stories (Gemini Argon 15th,
