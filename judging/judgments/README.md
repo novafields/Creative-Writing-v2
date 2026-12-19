@@ -13,90 +13,87 @@ For each judge, named by its slug:
 - `<slug>_raw_notes.md`: the notes as submitted.
 - `<slug>_notes.md`: the same notes with one line per story (Absorbed, Skim, Surprise), used for the quote checks.
 
-## Judges collected so far
+## Judges
 
-Four of the five judges have run on the 37-story set. Gemini Hydrogen has not.
+All five judges have run on the 37-story set. Gemini Neon is a substitute for Gemini Hydrogen; see below.
 
 **GPT 6.2 Sol** (`gpt_6_2_sol_*`)
 
 - Own story: CSOR, **dropped**. Ranked 4th in its raw ranking.
-- Checks: all pass.
-- Quotes: 90 checked, all 90 match the story text.
-- Brief: 14 PASS, 23 FAIL. This judge was similarly strict on the previous set (9 PASS of 32).
-- Notes were submitted one line per story rather than in the block format, and are kept that way.
+- Quotes: 90 checked, all 90 match.
+- Brief: 14 PASS, 23 FAIL.
 
 **Meta Muse Spark 1.3** (`muse_spark_1_3_*`)
 
 - No own story in the set.
-- Checks: all pass.
-- Quotes: 107 checked, all 107 match the story text.
-- Brief: 11 PASS, 26 FAIL. It ranked 7GRG first while marking it FAIL on the brief. That is allowed:
-  the brief check is kept separate from taste and does not affect the rank.
-- Notes were submitted in the block layout and are kept that way.
+- Quotes: 107 checked, all 107 match.
+- Brief: 11 PASS, 26 FAIL. It ranked 7GRG first while marking it FAIL on the brief. Allowed: the brief
+  check is kept separate from taste and does not affect the rank.
 
 **Grok 4.7** (`grok_4_7_*`)
 
-- No own story in the set. GR42 is Grok 4.2, a different model, so nothing is dropped. This judge ranks GR42 27th.
-- Checks: all pass.
-- Quotes: 77 checked, 76 match in the normalised notes after correction. One does not: CSOR, where the judge
-  dropped the comma and attribution in "Not this one," she said. Left as submitted.
+- No own story in the set. GR42 is Grok 4.2, a different model, so nothing is dropped. This judge
+  ranks GR42 27th.
+- Quotes: 77 checked. 76 match after correction. One does not: CSOR, where the judge dropped the comma
+  and attribution in "Not this one," she said. Left as submitted.
 - **3CKN, Surprise: corrected by the project owner, not the judge.** The submitted line, "His hand was on the
   horn. He took it off", is in **59HU** (GLM 5.4), not 3CKN. The replacement, "disappeared west over the
   slight rise toward the city.", is in 3CKN and was chosen by the project owner from a reading of that story.
   The judge did not re-submit it. Scores and ranks are unchanged. `grok_4_7_notes.md` carries the
   replacement; `grok_4_7_raw_notes.md` keeps the line as submitted.
-- Brief: 28 PASS, 9 FAIL. The highest PASS count of the four judges on this set.
-- Notes were submitted in the block layout and are kept that way.
+- Brief: 28 PASS, 9 FAIL.
 
 **GLM 5.3** (`glm_5_3_*`)
 
 - Own story: V2QP, **dropped**. Ranked 3rd in its raw ranking.
-- Checks: all pass.
-- Quotes: 107 checked, 105 match. Two do not, both minor:
+- Quotes: 107 checked, 105 match. Two do not, both minor, left as submitted:
   - **X4K3, Absorbed:** the quote is "Hi, it's Ana," but the judge wrote "She said," where the story reads
-    "Ana said,". The quoted words match.
+    "Ana said,".
   - **59HU, Surprise:** the judge stopped at "He took it off." with a full stop. The story continues
-    "and watched the two red lights go." The words match up to the stop.
-  Both left as submitted.
-- Brief: 30 PASS, 7 FAIL. The FAILs are V2QP, 3HGA, S0YJ, JKSZ, D278, G4O1 and ERZS.
-  V2QP and S0YJ are FAIL on the brief but rank 3rd and 7th on reading experience. Taste and brief stay separate.
-- Notes were submitted in the one-line format and are kept that way.
+    "and watched the two red lights go."
+- Brief: 30 PASS, 7 FAIL.
+
+**Gemini Neon** (`gemini_neon_*`) — substitute for Gemini Hydrogen
+
+- Own story: 3CKN, **dropped**. Ranked 14th in its raw ranking.
+- Quotes: 86 fragments checked, all 86 match. Its notes use longer quotes and "..." to join separate
+  passages. Each fragment was checked on its own, so the joins are not verified as continuous text.
+- Brief: 21 PASS, 16 FAIL.
+- **Why this judge:** Gemini Hydrogen has been retired from the app. The pre-registered plan named it, so
+  this is a deviation from that plan. The 32-story Gemini Hydrogen run stays archived and is not counted.
 
 ## Agreement
 
 Spearman between judges, over all 37 stories:
 
-| | GLM 5.3 | GPT 6.2 Sol | Muse Spark 1.3 | Grok 4.7 |
-|---|--:|--:|--:|--:|
-| **GLM 5.3** | — | 0.73 | 0.80 | 0.79 |
-| **GPT 6.2 Sol** | 0.73 | — | 0.80 | 0.80 |
-| **Muse Spark 1.3** | 0.80 | 0.80 | — | 0.91 |
-| **Grok 4.7** | 0.79 | 0.80 | 0.91 | — |
+| | Gemini Neon | GLM 5.3 | GPT 6.2 Sol | Muse Spark 1.3 | Grok 4.7 |
+|---|--:|--:|--:|--:|--:|
+| **Gemini Neon** | — | 0.80 | 0.88 | 0.93 | 0.92 |
+| **GLM 5.3** | 0.80 | — | 0.73 | 0.80 | 0.79 |
+| **GPT 6.2 Sol** | 0.88 | 0.73 | — | 0.80 | 0.80 |
+| **Muse Spark 1.3** | 0.93 | 0.80 | 0.80 | — | 0.91 |
+| **Grok 4.7** | 0.92 | 0.79 | 0.80 | 0.91 | — |
 
 For comparison, the archived judges' run-to-run stability on the 32-story set was 0.81 to 0.91.
 
-GPT 6.2 Sol is the least aligned with GLM 5.3 (0.73). Their largest gaps are GPT-6 Astra (GLM 28th,
-Sol 6th), Qwen 4 35B (high reasoning) (GLM 7th, Sol 25th) and GPT 6.1 Sol (GLM 25th, Sol 7th). The GPT-family
-gap is the same direction seen earlier: Sol ranks GPT-family stories high, and GLM ranks them low.
+GLM 5.3 is the least aligned with the rest. Its largest gaps with GPT 6.2 Sol are GPT-6 Astra (GLM 28th,
+Sol 6th), Qwen 4 35B (high reasoning) (GLM 7th, Sol 25th) and GPT 6.1 Sol (GLM 25th, Sol 7th).
 
 ## Still needed
 
-One judge has to run on the 37-story set before a leaderboard can be built: **Gemini Hydrogen**.
-Its 32-story run is archived and cannot be mixed with these.
-
-**`build_leaderboard.py` will fail until then.** Its `JUDGES` list still names the archived
-judges. It has deliberately not been changed: running it against a partial set would overwrite
-a full leaderboard with an incomplete one.
+**`build_leaderboard.py` has not been updated.** Its `JUDGES` list still names the archived judges, and the
+leaderboard has not been rebuilt. All five judges are now in, so the next step is to update that list, apply
+the three own-story drops, build the leaderboard and rewrite the main `README.md`.
 
 ## Open items
 
-- **Possible same-family preference, GPT 6.2 Sol.** It places the nine GPT/Sol/Astra-named stories an
-  average of 3.2 ranks higher than Muse Spark does. The GLM family does not show the same pattern: GLM 5.4
-  (59HU) is ranked 2nd by GLM 5.3 and by Muse Spark, 5th by GPT 6.2 Sol and 13th by Grok 4.7. With
-  four judges and this grouping relying on model names rather than confirmed vendors, the family
-  question stays suggestive only.
-- **Own-story drops.** GPT 6.2 Sol: CSOR. GLM 5.3: V2QP. The protocol drops a judge's own story, and the
-  build step must apply both.
+- **Judge substitution.** Gemini Neon replaces Gemini Hydrogen. The plan named Gemini Hydrogen before any
+  results were in, so this is a change of judge, not a re-run. It is recorded here so the leaderboard can say so.
+- **Own-story drops.** GPT 6.2 Sol: CSOR. GLM 5.3: V2QP. Gemini Neon: 3CKN. Grok 4.7: none.
+- **Possible same-family preference.** GPT 6.2 Sol places the nine GPT/Sol/Astra-named stories an average of
+  3.2 ranks higher than Muse Spark does. GLM 5.4 (59HU) is ranked 2nd by both GLM 5.3 and Muse Spark, 5th by
+  GPT 6.2 Sol and 13th by Grok 4.7. Gemini Neon ranks the two Gemini-named stories (Gemini Argon 15th,
+  Gemini Helium High 13th) in the same range as the other judges. Grouping by model name is suggestive only.
 
 ## Checks on every judgment
 

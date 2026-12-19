@@ -9,7 +9,7 @@ than merged. The judges were: GLM 5.3, Gemini Hydrogen, GPT 6.2 Sol, Meta Muse S
 and Grok 4.7.
 
 GPT 6.2 Sol, Meta Muse Spark 1.3, Grok 4.7 and GLM 5.3 have since re-run on the 37-story set.
-Gemini Hydrogen has not.
+Gemini Hydrogen has been retired from the app and replaced by Gemini Neon, which has run on the 37-story set.
 
 Known caveats, carried over from when these were current:
 
