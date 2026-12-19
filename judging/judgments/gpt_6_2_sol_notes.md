@@ -1,32 +1,37 @@
-QGGU: Absorbed: "There wasn't a single grey one in among them." | Skim: NONE | Surprise: "He slid half under his mother's free hand."
-CQT8: Absorbed: "Dale pulled out his wallet and counted out sixty dollars, holding it out." | Skim: "Dale turned onto Mohawk and settled into the rhythm of the route" | Surprise: NONE
-V2QP: Absorbed: "Please don't call it in." | Skim: "Woz and Ernie, night shift at the plant." | Surprise: "on Centennial—a street that ran south, east of here, nowhere near Barton West."
-3PS6: Absorbed: "Middle of the back window" | Skim: "The stops went by with nobody at them." | Surprise: "He didn't add anything about the money."
-D278: Absorbed: "Can you hold onto this? Just for a little while." | Skim: "The bus hummed under him, the engine a steady growl" | Surprise: "The twenty in his pocket burned."
-C4P6: Absorbed: "My—he took my purse off the table before we left" | Skim: "He knew which manholes sat half an inch too high after the frost heaved them" | Surprise: "No SIM"
-KFEB: Absorbed: "I can see your location." | Skim: "He knew the pauses in the traffic" | Surprise: "I can see your location."
-CSOR: Absorbed: "Is there one that belongs to here?" | Skim: NONE | Surprise: "He opened his wallet again and used the slip with the part numbers to rake the thing toward him."
-KYQJ: Absorbed: "MARA: I can’t do this again." | Skim: "The next two trips went by in wet floors and fogged windows." | Surprise: "Stay there, his daughter wrote."
-CSCE: Absorbed: "She didn't put it in her coat; she put it inside the boy's snowsuit" | Skim: "By Sherman the nurses were gone." | Surprise: "It wasn't for him."
-3CKN: Absorbed: "Dale reached in and pressed the folded six twenties against her bare hand." | Skim: "Eleven years behind the wheel had taught him to break a late shift into pieces he could swallow" | Surprise: NONE
-5864: Absorbed: "When they asked for an address, she gave the hospital’s." | Skim: "By ten-thirty the bus had emptied twice and filled again" | Surprise: "When they asked for an address, she gave the hospital’s."
-JKSZ: Absorbed: "She didn't say thank you, which he was grateful for" | Skim: "The street was quiet." | Surprise: NONE
-3C0G: Absorbed: "Will they let him sleep?" | Skim: NONE | Surprise: "Two stops. Family intake first."
-TE8T: Absorbed: "She wrote, we're here, and Dale saw her erase it in the mirror" | Skim: "He had done the mountain run twice" | Surprise: NONE
-PRFK: Absorbed: "Give it to Nadeem." | Skim: "Dale knew better than to ask people where they were going." | Surprise: "Give it to Nadeem."
-R06I: Absorbed: "My car’s here." | Skim: "On the westbound run, Theo slept against her." | Surprise: "Thought your car was here."
-R4C7: Absorbed: "He pressed the buzzer. No answer." | Skim: "At the next stop, two hospital workers in winter coats boarded" | Surprise: NONE
-AFUH: Absorbed: "Then take it as far as it goes." | Skim: "Near Parkdale the Stelco man had gone" | Surprise: "Then take it as far as it goes."
-SL1O: Absorbed: "Three days" | Skim: "At the Dofasco gate, Pete got on." | Surprise: "Pending review. You know the policy, Dale."
-IUF5: Absorbed: "Side door’s open" | Skim: "Dale thought about Maya, nineteen and at Mohawk" | Surprise: NONE
-C5JB: Absorbed: "It cost him thirty-one dollars." | Skim: "Dale drove with one eye on the road and one on the mirror" | Surprise: NONE
-LD9O: Absorbed: "They gave us a puffer and some pamphlets" | Skim: NONE | Surprise: "They didn't call back."
-RJYZ: Absorbed: "The phone was off." | Skim: "He drives home on the bus now." | Surprise: NONE
-D4DR: Absorbed: "Round the back" | Skim: NONE | Surprise: "You said Sunday"
-7GRG: Absorbed: "Can't read it yet." | Skim: NONE | Surprise: "You," he said. "Him."
-ERZS: Absorbed: "For not driving off." | Skim: "Stop nine. Stop ten." | Surprise: NONE
-3HGA: Absorbed: "That’s not it." | Skim: "There are 2,300 buses in North America" | Surprise: NONE
-OC3L: Absorbed: "How long is almost?" | Skim: "and the bus went on, and the phone light came up on her face again" | Surprise: NONE
-GR42: Absorbed: "Guy says his wife’s on your bus with their kid." | Skim: "Dale drove. The route unspooled the way it always did" | Surprise: "Guy says his wife’s on your bus with their kid."
-G4O1: Absorbed: "Mom, I wanna go back to Nana’s" | Skim: "Hamilton winters had a way of dragging themselves out" | Surprise: NONE
-S0YJ: Absorbed: "She has my number." | Skim: "At 10:02, Carla came in again with the collision on Concession" | Surprise: "I've got a couch on Fennell."
+TE8T: Absorbed: “He put the vault down again.” | Skim: “He had to do the walk-around, the mileage, the farebox pull” | Surprise: “which had been for the landlord on Friday.”
+7GRG: Absorbed: “Is it yours?” Theo said. | Skim: NONE | Surprise: “You,” he said. “Him.”
+X4K3: Absorbed: “She said she'd meet me by the hospital.” | Skim: “At the next stop an old man got on with two bags of groceries” | Surprise: NONE
+C5JB: Absorbed: “I can pay you back. Just—please.” | Skim: “He thought about the repossession.” | Surprise: NONE
+V2QP: Absorbed: “Please don't call it in.” | Skim: “They settled into the front seats and argued about March” | Surprise: “nowhere near Barton West.”
+CSCE: Absorbed: “She didn't put it in her coat; she put it inside the boy's snowsuit” | Skim: “he called the stops one by one the way he always did” | Surprise: “It wasn't for him.”
+3HGA: Absorbed: “That’s not it.” | Skim: “There are 2,300 buses in North America” | Surprise: NONE
+S0YJ: Absorbed: “She has my number.” | Skim: “There was a way this went. He knew the way it went.” | Surprise: “I've got a couch on Fennell.”
+IUF5: Absorbed: “Side door’s open,” he said quietly. | Skim: “Carla was fifty-two and had dispatched the east end” | Surprise: “Don’t be late for your bus.”
+3CKN: Absorbed: “I’m not coming with you,” Dale said | Skim: “He reached for his clipboard and a stub of blue pen.” | Surprise: NONE
+59HU: Absorbed: “That's off the property. You're off the clock at eleven thirty.” | Skim: NONE | Surprise: “Couch in the back room — take the right side, the left's got a spring.”
+R06I: Absorbed: “My car’s here.” The words sat between him and the radio. | Skim: “On the westbound run, Theo slept against her.” | Surprise: “Wouldn’t start.”
+W76U: Absorbed: “I know what’s in the texts.” | Skim: “Seven weeks off the wheel after a meniscus tear in May” | Surprise: “My sister lives out past Grimsby”
+5864: Absorbed: “When they asked for an address, she gave the hospital’s.” | Skim: NONE | Surprise: “Thank you for the fare.”
+LD9O: Absorbed: “They gave us a puffer and some pamphlets” | Skim: “They lost it in the third.” | Surprise: “They didn't call back.”
+R4C7: Absorbed: “He stood with his satchel in his hand while it went by.” | Skim: “The route turned back toward the hospital before running east again.” | Surprise: NONE
+3PS6: Absorbed: “You can tell him where you're going. You don't have to tell me.” | Skim: NONE | Surprise: “Middle of the back window,” she said.
+JKSZ: Absorbed: “She didn't say thank you, which he was grateful for” | Skim: “Then it was the three of them.” | Surprise: NONE
+D278: Absorbed: “Can you do me a favor?” she asked. | Skim: “The route was quiet tonight—just the usual handful of riders” | Surprise: “Can you hold onto this? Just for a little while.”
+KFEB: Absorbed: “Don't put me down,” the boy mumbled. | Skim: “Do you like dinosaurs?” Dale asked. | Surprise: “I can see your location.”
+OC3L: Absorbed: “How long is almost?” | Skim: “The light went off, and then on, and then off, and then on” | Surprise: NONE
+KYQJ: Absorbed: “The car’s gone. It happened in October.” | Skim: “The parcel was a television in a box too wide for the doors.” | Surprise: “Stay there,” his daughter wrote.
+GR42: Absorbed: “The mother had gone very still.” | Skim: “He wondered, the way he sometimes did, what stories the bus carried” | Surprise: “Guy says his wife’s on your bus with their kid.”
+CQT8: Absorbed: “Because I've got it and you need it,” he said | Skim: “The route took them east, away from the downtown towers” | Surprise: NONE
+CSOR: Absorbed: “Is there one that belongs to here?” | Skim: NONE | Surprise: “Theo slapped his other hand down on it.”
+6LYR: Absorbed: “They took the car back, honey,” he said. “I got behind on it.” | Skim: NONE | Surprise: “Dad, I’m going to have to call you back,” his daughter said.
+AFUH: Absorbed: “Then take it as far as it goes.” | Skim: NONE | Surprise: “the man said it wouldn't cover it.”
+QGGU: Absorbed: “There wasn't a single grey one in among them.” | Skim: NONE | Surprise: “He slid half under his mother's free hand.”
+SL1O: Absorbed: “It's the shelter on Victoria. Not my sister's.” | Skim: “The Bulldogs,” Pete said. | Surprise: “Three days,” she said. “Pending review.”
+G4O1: Absorbed: “Mom, I wanna go back to Nana’s,” Theo whined. | Skim: “Hamilton winters had a way of dragging themselves out” | Surprise: NONE
+ERZS: Absorbed: “Where do I go, then?” Ana said. | Skim: “The roads were a mess.” | Surprise: NONE
+PRFK: Absorbed: “Give it to Nadeem.” | Skim: “Dale knew better than to ask people where they were going.” | Surprise: “Log it as passenger assist.”
+C4P6: Absorbed: “Which one do you have ID for?” | Skim: “He knew which manholes sat half an inch too high” | Surprise: “No SIM.”
+RJYZ: Absorbed: “The phone was off.” | Skim: “He drives home on the bus now.” | Surprise: NONE
+3C0G: Absorbed: “Don’t wake him to ask.” | Skim: NONE | Surprise: “Two stops. Family intake first.”
+D4DR: Absorbed: “Round the back,” she said. “Ray's sleeping.” | Skim: NONE | Surprise: “I'm putting you down as a road call.”
+8KLN: Absorbed: “You coming?” Ruth called. | Skim: “At 11:06, Carla called again.” | Surprise: “I don’t know her number by heart.”
