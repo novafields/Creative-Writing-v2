@@ -36,4 +36,4 @@ W76U  Gemini Helium High
 8KLN  Mistral Flash 5 Max
 X4K3  Mistral Nano 5 Max
 59HU  GLM 5.4
-6LYR  GPT 6.3 Astra Medium
+6LYR  6.3 Astra (medium)
