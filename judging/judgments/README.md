@@ -37,12 +37,15 @@ For each judge, named by its slug:
 - No own story in the set. GR42 is Grok 4.2, a different model, so nothing is dropped.
   GR42 is ranked 27th by this judge.
 - Checks: 37 codes present, ranks 1 to 37 unique, all scores within 1 to 7, every brief flag PASS or FAIL.
-- Quotes: 77 quoted passages checked, 75 match the story text. Two do not:
-  - **3CKN, Surprise:** "His hand was on the horn. He took it off". That sentence is in **59HU**
-    (GLM 5.4), not 3CKN. The judge used the same line as 59HU's Absorbed quote. The Surprise
-    note for 3CKN has no support in its story. The rank is not affected, as notes don't set it.
+- Quotes: 77 quoted passages checked. 75 matched as submitted. Two did not:
+  - **3CKN, Surprise: corrected.** The submitted line, "His hand was on the horn. He took it off",
+    is in **59HU** (GLM 5.4), not 3CKN. The judge had used it as 59HU's Absorbed quote too.
+    The replacement, "disappeared west over the slight rise toward the city.", is in 3CKN.
+    **The project owner chose it from a reading of that story; the judge did not re-submit it.**
+    Scores and ranks are unchanged. In `grok_4_7_notes.md` (used for quote checks) the 3CKN line
+    now carries the replacement. `grok_4_7_raw_notes.md` keeps the line as submitted.
   - **CSOR, Surprise:** "Not this one." The story reads "Not this one," she said, and sat down
-    again. The words match; the judge dropped the comma and the attribution.
+    again. The words match; the judge dropped the comma and the attribution. Left as submitted.
 - Brief: 28 PASS, 9 FAIL. The highest PASS count of the three judges on this set.
 - Notes were submitted in the block layout and are kept that way.
 
@@ -71,9 +74,6 @@ a full leaderboard with an incomplete one.
 
 ## Open items
 
-- **Grok 4.7's 3CKN Surprise note** is misattributed, as above. Options: keep it as submitted
-  and record it here, or ask the judge to re-submit the notes. The scores and ranks are not
-  affected by the notes, so the leaderboard can proceed either way.
 - **Possible same-family preference.** GPT 6.2 Sol places the nine GPT/Sol/Astra-named stories
   an average of 3.2 ranks higher than Muse Spark does. Grok 4.7 has no such family in the set
   beyond GR42, which it ranks 27th. With two or three judges and nine stories this is suggestive only, and the

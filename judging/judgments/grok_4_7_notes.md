@@ -7,7 +7,7 @@ CSCE: Absorbed: "Where's your car?" | Skim: NONE | Surprise: "Taking the long wa
 3HGA: Absorbed: "you have no idea what you just did." | Skim: "There are 2,300 buses in North America" | Surprise: NONE
 S0YJ: Absorbed: "Which way," Dale said. | Skim: NONE | Surprise: "In October they took my car."
 IUF5: Absorbed: "the 21 had already pulled the corner" | Skim: "Dale thought about Maya, nineteen and at Mohawk" | Surprise: NONE
-3CKN: Absorbed: "pressed the folded six twenties against her bare hand" | Skim: NONE | Surprise: "His hand was on the horn. He took it off"
+3CKN: Absorbed: "pressed the folded six twenties against her bare hand" | Skim: NONE | Surprise: "disappeared west over the slight rise toward the city."
 59HU: Absorbed: "His hand was on the horn. He took it off" | Skim: NONE | Surprise: "That'll do me."
 R06I: Absorbed: "Not tonight," Dale said. | Skim: NONE | Surprise: "then climbed."
 W76U: Absorbed: "Doesn't matter," Dale said. | Skim: NONE | Surprise: "Red taillights flashed once across the frozen puddle"
