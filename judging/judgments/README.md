@@ -36,7 +36,7 @@ Four of the five judges have run on the 37-story set. Gemini Hydrogen has not.
 
 **Grok 4.7** (`grok_4_7_*`)
 
-- No own story in the set. GR42 is Grok 4.2, a different model, so nothing is dropped. Ranked 17th... see the CSV: GR42 is ranked 17 by this judge.
+- No own story in the set. GR42 is Grok 4.2, a different model, so nothing is dropped. This judge ranks GR42 27th.
 - Checks: all pass.
 - Quotes: 77 checked, 76 match in the normalised notes after correction. One does not: CSOR, where the judge
   dropped the comma and attribution in "Not this one," she said. Left as submitted.
@@ -75,8 +75,9 @@ Spearman between judges, over all 37 stories:
 
 For comparison, the archived judges' run-to-run stability on the 32-story set was 0.81 to 0.91.
 
-GPT 6.2 Sol is the least aligned with GLM 5.3 (0.73). The two judges' biggest gap is the 6.3 Astra
-(medium) story: see the rank tables if needed.
+GPT 6.2 Sol is the least aligned with GLM 5.3 (0.73). Their largest gaps are GPT-6 Astra (GLM 28th,
+Sol 6th), Qwen 4 35B (high reasoning) (GLM 7th, Sol 25th) and GPT 6.1 Sol (GLM 25th, Sol 7th). The GPT-family
+gap is the same direction seen earlier: Sol ranks GPT-family stories high, and GLM ranks them low.
 
 ## Still needed
 
