@@ -8,8 +8,8 @@ rank out of 32 is not comparable with a rank out of 37, so these runs were archi
 than merged. The judges were: GLM 5.3, Gemini Hydrogen, GPT 6.2 Sol, Meta Muse Spark 1.3
 and Grok 4.7.
 
-GPT 6.2 Sol, Meta Muse Spark 1.3 and Grok 4.7 have since re-run on the 37-story set.
-GLM 5.3 and Gemini Hydrogen have not.
+GPT 6.2 Sol, Meta Muse Spark 1.3, Grok 4.7 and GLM 5.3 have since re-run on the 37-story set.
+Gemini Hydrogen has not.
 
 Known caveats, carried over from when these were current:
 
