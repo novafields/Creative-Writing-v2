@@ -32,29 +32,52 @@ For each judge, named by its slug:
   protocol allows: the brief check is kept separate from taste and does not affect the rank.
 - Notes were submitted in the block layout and are kept that way.
 
+**Grok 4.7** (`grok_4_7_*`, first run on the 37-story set)
+
+- No own story in the set. GR42 is Grok 4.2, a different model, so nothing is dropped.
+  GR42 is ranked 27th by this judge.
+- Checks: 37 codes present, ranks 1 to 37 unique, all scores within 1 to 7, every brief flag PASS or FAIL.
+- Quotes: 77 quoted passages checked, 75 match the story text. Two do not:
+  - **3CKN, Surprise:** "His hand was on the horn. He took it off". That sentence is in **59HU**
+    (GLM 5.4), not 3CKN. The judge used the same line as 59HU's Absorbed quote. The Surprise
+    note for 3CKN has no support in its story. The rank is not affected, as notes don't set it.
+  - **CSOR, Surprise:** "Not this one." The story reads "Not this one," she said, and sat down
+    again. The words match; the judge dropped the comma and the attribution.
+- Brief: 28 PASS, 9 FAIL. The highest PASS count of the three judges on this set.
+- Notes were submitted in the block layout and are kept that way.
+
 ## Agreement so far
 
-Spearman between the two judges, over all 37 stories: **0.80**. For comparison, the archived
-judges' run-to-run stability on the 32-story set was 0.81 to 0.91.
+Spearman between the three judges, over all 37 stories:
 
-Their five largest disagreements, as rank gaps: GPT-6 Astra (6 vs 22), Gemini Neon (23 vs 9),
-GPT 6.1 Sol (7 vs 19), Mistral Flash 5 Max (16 vs 28), GPT 5.5 (21 vs 10).
+| | GPT 6.2 Sol | Muse Spark 1.3 | Grok 4.7 |
+|---|--:|--:|--:|
+| **GPT 6.2 Sol** | — | 0.80 | 0.80 |
+| **Muse Spark 1.3** | 0.80 | — | 0.91 |
+| **Grok 4.7** | 0.80 | 0.91 | — |
+
+For comparison, the archived judges' run-to-run stability on the 32-story set was 0.81 to 0.91.
+
+The largest disagreement between GPT 6.2 Sol and Muse Spark 1.3 was GPT-6 Astra (6 vs 22).
 
 ## Still needed
 
-Three more judges have to re-run on the 37-story set before a leaderboard can be built.
-Their 32-story runs are archived and cannot be mixed with these.
+Two more judges have to run on the 37-story set before a leaderboard can be built:
+**GLM 5.3** and **Gemini Hydrogen**. Their 32-story runs are archived and cannot be mixed with these.
 
-**`build_leaderboard.py` will fail until then.** Its `JUDGES` list still names the four
-archived judges. It has deliberately not been changed: running it against a single judge
-would overwrite a five-judge leaderboard with a one-judge one.
+**`build_leaderboard.py` will fail until then.** Its `JUDGES` list still names the archived
+judges. It has deliberately not been changed: running it against a partial set would overwrite
+a full leaderboard with an incomplete one.
 
 ## Open items
 
+- **Grok 4.7's 3CKN Surprise note** is misattributed, as above. Options: keep it as submitted
+  and record it here, or ask the judge to re-submit the notes. The scores and ranks are not
+  affected by the notes, so the leaderboard can proceed either way.
 - **Possible same-family preference.** GPT 6.2 Sol places the nine GPT/Sol/Astra-named stories
-  an average of 3.2 ranks higher than Muse Spark does, while placing the other 28 one rank lower.
-  With two judges and nine stories this is suggestive only, and the grouping leans on model names
-  rather than confirmed vendors. Worth re-checking as more judges report.
+  an average of 3.2 ranks higher than Muse Spark does. Grok 4.7 has no such family in the set
+  beyond GR42, which it ranks 27th. With two or three judges and nine stories this is suggestive only, and the
+  grouping leans on model names rather than confirmed vendors.
 - The no-self-judging rule covers a judge's own model, not its family. Only CSOR is dropped for
   GPT 6.2 Sol.
 
