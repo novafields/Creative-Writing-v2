@@ -32,3 +32,8 @@ OC3L  Qwen 3.8 27B Trained (fiction craft skill)
 GR42  Grok 4.2
 G4O1  GPT-4o (2024-11-20 build)
 S0YJ  Qwen 4 35B (high reasoning)
+W76U  Gemini Helium High
+8KLN  Mistral Flash 5 Max
+X4K3  Mistral Nano 5 Max
+59HU  GLM 5.4
+6LYR  GPT 6.3 Astra Medium
