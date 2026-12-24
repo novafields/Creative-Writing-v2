@@ -51,7 +51,7 @@ For each judge, named by its slug:
 - No own story in the set.
 - Quotes: 103 checked, 101 match. Two do not, both left as submitted:
   - **IUF5, Skim:** "He thought about Maya" where the story has "Dale thought about Maya".
-  - **CQT8, Absorbed:** the line as quoted is not in the story. It opens like a real sentence there and then differs.
+  - **CQT8, Absorbed:** two sentences from different parts of the story, joined into one.
 - Brief: 15 PASS, 24 FAIL. It ranked 1HF4 first while marking it FAIL on the brief. Allowed: the brief check is
   kept separate from taste and does not affect the rank.
 
