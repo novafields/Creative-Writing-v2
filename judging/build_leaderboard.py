@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 KEY = dict(re.findall(r"^([A-Z0-9]{4})  (.+)$", (ROOT / "source/story_key.txt").read_text(encoding="utf-8"), re.M))
 JUDGES = {"GLM 5.3": "glm_5_3", "GPT 6.2 Sol": "gpt_6_2_sol", "Meta Muse Spark 1.3": "muse_spark_1_3",
-          "Grok 4.7": "grok_4_7", "Gemini Neon": "gemini_neon", "Opus 5.5": "opus_5_5"}
+          "Grok 4.7": "grok_4_7", "Qwen 4 Max": "qwen_4_max", "Opus 5.5": "opus_5_5"}
 # A judge's own story is the key entry with the judge's name, or with the name given here when the two differ.
 OWN_NAME = {"GPT 6.2 Sol": "6.2 Sol"}
 SCORES = ["Attention", "World", "Picture", "Feeling", "Drive", "Suspense", "Progress",
@@ -72,9 +72,9 @@ for s in stories:
 table = "\n".join(lines)
 (ROOT / "judging/leaderboard.md").write_text(
     "# Leaderboard (preliminary)\n\n"
-    "Six judges, one run each on the 37-story set, using the research-based prompt. Gemini Neon replaces Gemini Hydrogen, which has been retired from the app. "
-    "Earlier 32-story and 31-story runs are archived and not counted. A judge's own story is left out of its ranking: the exact model only, not other versions or the same family. "
-    "The stories were shuffled once and every judge read that same order, recorded in [reading_order_37.txt](reading_order_37.txt), rather than a different order each.\n\n"
+    "Six judges, one run each on the 39-story set, using the research-based prompt. Qwen 4 Max replaces Gemini Neon, which judged the 37-story set. "
+    "Earlier 37-story, 32-story and 31-story runs are archived and not counted. A judge's own story is left out of its ranking: the exact model only, not other versions or the same family. "
+    "The stories were shuffled once and every judge read that same order, recorded in [reading_order.txt](reading_order.txt), rather than a different order each.\n\n"
     "Ranked by median counted rank. Each judge's own story is left out and its ranks are recounted. Ties on the median go to the "
     f"mean rank. Average agreement between judges (Pearson on ranks, pairwise): {agree:.2f}.\n\n"
     + table + "\n\n[Back to the judging README](README.md)\n", encoding="utf-8")
