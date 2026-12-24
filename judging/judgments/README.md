@@ -42,7 +42,7 @@ For each judge, named by its slug:
 
 - No own story in the set. GR42 is Grok 4.2, a different model, so nothing is dropped. It is ranked 30th.
 - Quotes: 95 fragments checked, 93 match. Two do not, both left as submitted:
-  - **IUF5, Skim:** "He thought about Maya, nineteen" is not a line in the story, or in any other.
+  - **IUF5, Skim:** misquoted. "Maya, nineteen" is in the story, but "He thought about" does not come before it.
   - **W76U, Absorbed:** two lines joined, with the word "Quiet." between them left out.
 - Brief: 30 PASS, 9 FAIL.
 
