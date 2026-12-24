@@ -8,6 +8,7 @@ The first comparison, with seven judges, 29 stories and a 22-trait rubric, is in
 
 - **Previous results:** archived in [archive/judgments-31-story-set](archive/judgments-31-story-set/) and [archive/judgments-32-story-set](archive/judgments-32-story-set/). They covered 31 and 32 stories and are not counted. The earlier prompt is kept in [archive/previous_judge_prompt.txt](archive/previous_judge_prompt.txt).
 - **Current rubric:** the [reader rubric](judging/rubric.md), a research-based set of twelve reader traits, with a fixed protocol. Six judges have ranked all 37 stories, one run each. Each judge's own story is left out of its ranking. Gemini Neon replaces Gemini Hydrogen, which has been retired from the app. The leaderboard is preliminary: one run per judge. The stories were shuffled once and every judge read that same order, which is recorded in [judging/reading_order_37.txt](judging/reading_order_37.txt). See [judging/leaderboard.md](judging/leaderboard.md).
+- **In progress:** Opus 5.6 and Sonnet 5.6 have been added, taking the set to 39 stories. All six judges have to re-run. The leaderboard below still shows the [37-story judgments](archive/judgments-37-story-set/).
 
 ## Preliminary leaderboard
 
