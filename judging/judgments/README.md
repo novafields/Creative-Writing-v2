@@ -99,7 +99,7 @@ Over the 37 stories, using each story's median counted rank:
 
 - **Position in the reading pack:** Spearman **+0.06**. Where a story sat in the pack is essentially
   unrelated to how it ranked. The earlier, unshuffled 32-story run showed +0.28. The order every judge
-  read is in [../reading_order.txt](../reading_order.txt).
+  read is in [../reading_order_37.txt](../reading_order_37.txt).
 - **Word count:** Spearman **-0.35**. Longer stories rank somewhat better. The brief asked for
   1,700 to 2,300 words and eight stories exceed that ceiling, the longest at 3,670 words. The judge
   prompt tells judges that length is not a quality, so this is worth watching rather than correcting for.

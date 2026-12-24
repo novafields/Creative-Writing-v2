@@ -4,7 +4,7 @@ The reader rubric the judges use. The wording below is taken from the [judge pro
 
 ## Ranking
 
-Each judge ranks all 37 stories from 1 to 37 with no ties. The ranking sets the leaderboard.
+Each judge ranks all 39 stories from 1 to 39 with no ties. The ranking sets the leaderboard.
 
 ## Before scoring
 

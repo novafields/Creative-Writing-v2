@@ -37,3 +37,5 @@ W76U  Gemini Helium High
 X4K3  Mistral Nano 5 Max
 59HU  GLM 5.4
 6LYR  6.3 Astra (medium)
+1HF4  Opus 5.6
+G66Q  Sonnet 5.6
