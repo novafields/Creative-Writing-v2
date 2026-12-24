@@ -42,13 +42,22 @@ For each judge, named by its slug:
 
 - No own story in the set. GR42 is Grok 4.2, a different model, so nothing is dropped. It is ranked 30th.
 - Quotes: 95 fragments checked, 93 match. Two do not, both left as submitted:
-  - **IUF5, Skim:** misquoted. "Maya, nineteen" is in the story, but "He thought about" does not come before it.
+  - **IUF5, Skim:** the judge wrote "He thought about Maya, nineteen". The story has "Dale thought about".
   - **W76U, Absorbed:** two lines joined, with the word "Quiet." between them left out.
 - Brief: 30 PASS, 9 FAIL.
 
+**Meta Muse Spark 1.3** (`muse_spark_1_3_*`)
+
+- No own story in the set.
+- Quotes: 103 checked, 101 match. Two do not, both left as submitted:
+  - **IUF5, Skim:** "He thought about Maya" where the story has "Dale thought about Maya".
+  - **CQT8, Absorbed:** the line as quoted is not in the story. It opens like a real sentence there and then differs.
+- Brief: 15 PASS, 24 FAIL. It ranked 1HF4 first while marking it FAIL on the brief. Allowed: the brief check is
+  kept separate from taste and does not affect the rank.
+
 ## Still needed
 
-Two more judges have to run on the 39-story set: Meta Muse Spark 1.3 and Gemini Neon.
+One more judge has to run on the 39-story set: Gemini Neon.
 
 **`build_leaderboard.py` will fail until then.** Its `JUDGES` list names all six judges, so it stops rather than
 replacing a six-judge leaderboard with a partial one. The leaderboard still shows the 37-story results.
