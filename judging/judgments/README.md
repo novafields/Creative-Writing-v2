@@ -21,9 +21,20 @@ For each judge, named by its slug:
 - Quotes: 100 checked, all 100 match.
 - Brief: 13 PASS, 26 FAIL.
 
+**GLM 5.3** (`glm_5_3_*`)
+
+- Own story: V2QP, **to be dropped**. Ranked 6th in its raw ranking.
+- Quotes: 118 fragments checked, 113 match. Five do not, all left as submitted:
+  - **3CKN, Surprise:** wrong story. "Dale reached down and thumbed the side door release" is in **IUF5**.
+  - **D278, Absorbed:** wrong story. The lines to Carla about being past the light are in **GR42**.
+  - **3HGA, JKSZ and W76U, Absorbed:** real passages, with words in the middle left out and no "..." to show it.
+- Brief: 38 PASS, 1 FAIL (3HGA). Far more lenient than its 37-story run (30 PASS, 7 FAIL).
+- The submission ends with the line "Model: GLM 5.3 (Mistral AI), reasoning level: medium." GLM is made by Z.ai,
+  not Mistral AI. Kept as submitted; the project owner has not yet confirmed which model produced the run.
+
 ## Still needed
 
-Five more judges have to run on the 39-story set: GLM 5.3, Meta Muse Spark 1.3, Grok 4.7, Gemini Neon and Opus 5.5.
+Four more judges have to run on the 39-story set: Meta Muse Spark 1.3, Grok 4.7, Gemini Neon and Opus 5.5.
 
 **`build_leaderboard.py` will fail until then.** Its `JUDGES` list names all six judges, so it stops rather than
 replacing a six-judge leaderboard with a partial one. The leaderboard still shows the 37-story results.
